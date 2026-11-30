@@ -1,39 +1,5 @@
 [
  {
-  "olay": "tur",
-  "tur": "gundem",
-  "madde": 5,
-  "anahtar": {
-   "var": true,
-   "uzunluk": 108,
-   "bicim": true,
-   "kaynak": "ortam"
-  },
-  "model": "claude-sonnet-4-5",
-  "zaman": "2026-11-09 17:10"
- },
- {
-  "olay": "api_hatasi",
-  "tur": "gundem",
-  "baslik": "Ankara'da konut fiyatları ilanda yükseldi kasada kaybetti - GAYRİMENKU",
-  "kod": 400,
-  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CgsVHMG9EmBofvqkRzDfU\"}",
-  "zaman": "2026-11-09 17:10"
- },
- {
-  "olay": "tur",
-  "tur": "konu",
-  "aday": 21,
-  "anahtar": {
-   "var": true,
-   "uzunluk": 108,
-   "bicim": true,
-   "kaynak": "ortam"
-  },
-  "model": "claude-sonnet-4-5",
-  "zaman": "2026-11-09 17:10"
- },
- {
   "olay": "api_hatasi",
   "tur": "konu",
   "baslik": "adana deprem",
@@ -2914,5 +2880,33 @@
   "kod": 400,
   "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChXuY1T92DawW57ArEe7W\"}",
   "zaman": "2026-11-30 00:11"
+ },
+ {
+  "olay": "tur",
+  "tur": "konu",
+  "aday": 21,
+  "anahtar": {
+   "var": true,
+   "uzunluk": 108,
+   "bicim": true,
+   "kaynak": "ortam"
+  },
+  "model": "claude-sonnet-4-5",
+  "zaman": "2026-11-30 03:20"
+ },
+ {
+  "olay": "atlandi",
+  "tur": "konu",
+  "baslik": "daha 17 fragman 28 bölüm fragmanı",
+  "ayrinti": "bağımsız kaynak 1 (<2)",
+  "zaman": "2026-11-30 03:20"
+ },
+ {
+  "olay": "api_hatasi",
+  "tur": "konu",
+  "baslik": "juventus",
+  "kod": 400,
+  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChYA1nfMShaCUbFsv8Xgr\"}",
+  "zaman": "2026-11-30 03:20"
  }
 ]
