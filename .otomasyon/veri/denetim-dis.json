@@ -1,14 +1,14 @@
 {
- "tarih": "2026-11-23T20:24:43",
+ "tarih": "2026-11-30T21:23:40",
  "site": "https://trendsaphiens.com",
  "canli": {
-  "tarih": "2026-11-23T20:24:43",
+  "tarih": "2026-11-30T21:23:40",
   "adres": 0,
   "iyi": 0,
   "sorun": [
    {
     "adres": "/sitemap.xml",
-    "durum": "okunamadı: HTTP Error 410: Gone"
+    "durum": "okunamadı: <urlopen error [Errno -2] Name or service not known>"
    }
   ]
  },
