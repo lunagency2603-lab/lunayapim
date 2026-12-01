@@ -1,19 +1,5 @@
 [
  {
-  "olay": "atlandi",
-  "tur": "konu",
-  "baslik": "kayseri olay haber",
-  "ayrinti": "bağımsız kaynak 0 (<2)",
-  "zaman": "2026-11-10 06:35"
- },
- {
-  "olay": "atlandi",
-  "tur": "konu",
-  "baslik": "uzak şehir son bölüm izle",
-  "ayrinti": "bağımsız kaynak 1 (<2)",
-  "zaman": "2026-11-10 06:35"
- },
- {
   "olay": "api_hatasi",
   "tur": "konu",
   "baslik": "ekonomi",
@@ -2908,5 +2894,26 @@
   "kod": 400,
   "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChZVRyrBY5opbgToLmBve\"}",
   "zaman": "2026-11-30 20:16"
+ },
+ {
+  "olay": "tur",
+  "tur": "konu",
+  "aday": 21,
+  "anahtar": {
+   "var": true,
+   "uzunluk": 108,
+   "bicim": true,
+   "kaynak": "ortam"
+  },
+  "model": "claude-sonnet-4-5",
+  "zaman": "2026-12-01 06:37"
+ },
+ {
+  "olay": "api_hatasi",
+  "tur": "konu",
+  "baslik": "chiapas",
+  "kod": 400,
+  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChaJnwnjBqsJau2jeFk1a\"}",
+  "zaman": "2026-12-01 06:37"
  }
 ]
