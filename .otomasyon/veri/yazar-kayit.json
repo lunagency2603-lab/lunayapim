@@ -1,25 +1,5 @@
 [
  {
-  "olay": "tur",
-  "tur": "konu",
-  "aday": 10,
-  "anahtar": {
-   "var": true,
-   "uzunluk": 108,
-   "bicim": true,
-   "kaynak": "ortam"
-  },
-  "model": "claude-sonnet-4-5",
-  "zaman": "2026-11-12 14:19"
- },
- {
-  "olay": "atlandi",
-  "tur": "konu",
-  "baslik": "memur maaşları",
-  "ayrinti": "bağımsız kaynak 0 (<2)",
-  "zaman": "2026-11-12 14:19"
- },
- {
   "olay": "atlandi",
   "tur": "konu",
   "baslik": "fiyat",
@@ -2864,5 +2844,26 @@
   "baslik": "Siber suç operasyonlarında 368 şüpheli yakalandı",
   "ayrinti": "bağımsız kaynak 0 (<2)",
   "zaman": "2026-12-02 05:40"
+ },
+ {
+  "olay": "tur",
+  "tur": "konu",
+  "aday": 20,
+  "anahtar": {
+   "var": true,
+   "uzunluk": 108,
+   "bicim": true,
+   "kaynak": "ortam"
+  },
+  "model": "claude-sonnet-4-5",
+  "zaman": "2026-12-02 14:37"
+ },
+ {
+  "olay": "api_hatasi",
+  "tur": "konu",
+  "baslik": "kahramanmaraş istiklal spor",
+  "kod": 400,
+  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChcqDATtXc6YAf3G68RcL\"}",
+  "zaman": "2026-12-02 14:37"
  }
 ]
