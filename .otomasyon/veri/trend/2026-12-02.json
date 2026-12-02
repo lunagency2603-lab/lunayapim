@@ -2,12 +2,57 @@
  "tarih": "2026-12-02",
  "aranan": [
   {
+   "baslik": "rockets - raptors",
+   "hacim": "500+",
+   "haber_baslik": "Today's top games to watch, best bets, odds: Raptors vs. Rockets, Texas vs. Louisville and more",
+   "haber_url": "https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-raptors-vs-rockets-texas-vs-louisville-and-more/",
+   "haber_kaynak": "CBS Sports",
+   "resim": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRIjeBvsqU9c8G4Fl9P918vPeET-tPc395awdCtQWE2CgQKMXiNq5zphqUL2NY",
+   "bolum": "haber"
+  },
+  {
+   "baslik": "travel",
+   "hacim": "100+",
+   "haber_baslik": "The 61 best Travel Tuesday of 2026, including 65% off all-inclusive stays, 50% of flights, 60% off cruises and more",
+   "haber_url": "https://travel.yahoo.com/travel-deals/live/the-61-best-travel-tuesday-of-2026-including-65-off-all-inclusive-stays-50-of-flights-60-off-cruises-and-more-184806398.html",
+   "haber_kaynak": "Yahoo",
+   "resim": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTpzwdNqEQhcixTS_UXwZRct4rTwJSZYEpOtMDoE9MfwhwYG_XnAX2VnwmJNSw",
+   "bolum": "haber"
+  },
+  {
+   "baslik": "eskişehir hava durumu",
+   "hacim": "100+",
+   "haber_baslik": "Eskişehir'in kent merkezinde mevsimin ilk kar yağışı başladı",
+   "haber_url": "https://yerel-haberler.haberturk.com/eskisehir-haberleri/eskisehirin-kent-merkezinde-mevsimin-ilk-kar-yagisi-basladi-119538372",
+   "haber_kaynak": "Habertürk",
+   "resim": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTRR5Aug_x11uAS2ByzXTGNpD5IWDgeQPDWWOQmVjfwsh-JX7xOFx4quhUH1E4",
+   "bolum": "haber"
+  },
+  {
+   "baslik": "jobs",
+   "hacim": "100+",
+   "haber_baslik": "Job openings rose in October to highest level in more than two years",
+   "haber_url": "https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html",
+   "haber_kaynak": "CNBC",
+   "resim": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ287ojP1AV-fQ9yYsrpKYeGWlC72ddEgyeRLKsqJ_ryY6UXP99btZkBV--VuY",
+   "bolum": "haber"
+  },
+  {
+   "baslik": "test",
+   "hacim": "200+",
+   "haber_baslik": "Trump touts US space tests after report of Chinese anti-satellite weapon",
+   "haber_url": "https://www.scmp.com/news/china/diplomacy/article/3376492/trump-touts-us-space-tests-after-report-chinese-anti-satellite-weapon",
+   "haber_kaynak": "South China Morning Post",
+   "resim": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSLrIlxe-yqHoDZxniwFJ1jP1E3pSAO7LkhqVyLSTha--uaCTjbbrOxT-Kw63g",
+   "bolum": "haber"
+  },
+  {
    "baslik": "warren buffett",
-   "hacim": "2000+",
+   "hacim": "5000+",
    "haber_baslik": "US billionaire investing magnate Warren Buffett dies aged 96",
    "haber_url": "https://www.bbc.com/news/live/cq62p4jm5nmrt",
    "haber_kaynak": "BBC",
-   "resim": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSYFBxPlpINvkLpk9_pEs2Ky43PSADNxL4sCmzBlrB79rpVnPtHHwEfB4i_EsA",
+   "resim": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRptCPwGEmiOYDBxmLLzrGfuV-22ahe0wpBFSLxVgyY3i-zppY7l0cMo5P8Y6A",
    "bolum": "haber"
   },
   {
@@ -45,51 +90,6 @@
    "haber_kaynak": "About Amazon",
    "resim": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQlrchC6B-EGF_0ECagisNdyujM5r6Mu7cp1RUy9_ORtgQDPtwSQ4ejj18YG7s",
    "bolum": "haber"
-  },
-  {
-   "baslik": "silivri hava durumu",
-   "hacim": "1000+",
-   "haber_baslik": "İstanbul'un iki ilçesinde kar etkili oldu",
-   "haber_url": "https://www.sozcu.com.tr/istanbulun-iki-ilcesinde-kar-etkili-oldu-p385999",
-   "haber_kaynak": "Sözcü Gazetesi",
-   "resim": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTpIBQx0S09HJBdcYkVCIBCTay0SbLlsOhBCmF9-Kn0soKS98nYR1v5iW2Mkmc",
-   "bolum": "haber"
-  },
-  {
-   "baslik": "konya hava durumu",
-   "hacim": "2000+",
-   "haber_baslik": "Antalya-Konya karayolunda kar yağışı başladı, ekipler seferber oldu Kar kalınlığı 5 santimetreye ulaştı",
-   "haber_url": "https://yerel-haberler.haberturk.com/antalya-haberleri/antalya-konya-karayolunda-kar-yagisi-basladi-ekipler-seferber-oldu-kar-kalinligi-5-119538319",
-   "haber_kaynak": "Habertürk",
-   "resim": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1mQsar1T5Iny3S8q4GxhhZ2EL8HizjIA7bXHU6Yq2YAPBrMaMrxDywEYcXkI",
-   "bolum": "haber"
-  },
-  {
-   "baslik": "john wick",
-   "hacim": "100+",
-   "haber_baslik": "Keanu Reeves’ $1.7 Billion Action Franchise Officially Finds New Home",
-   "haber_url": "https://collider.com/keanu-reeves-john-wick-franchise-streaming-peacock-december-2026/",
-   "haber_kaynak": "Collider",
-   "resim": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7iVkTgT_3mGbqfrvP_MSeGn2uYToyEkPUAA7aiJlZ-1U2u837gpHM9bFtX1k",
-   "bolum": "haber"
-  },
-  {
-   "baslik": "palamut",
-   "hacim": "2000+",
-   "haber_baslik": "Hem palamut bitiyor hem hamsi az çıkıyor: Tezgahın yıldızı değişiyor! Kilosu 150 TL...",
-   "haber_url": "https://www.cumhuriyet.com.tr/yasam/hem-palamut-bitiyor-hem-hamsi-az-cikiyor-tezgahin-yildizi-degisiyor-kilosu-150-tl-2561171",
-   "haber_kaynak": "Cumhuriyet",
-   "resim": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQp4IoH3MyJEJnDNU5O0PQ85ZX5aGr2EdFJRZEftFsHl3hrl_UKVjkUuLMwiMA",
-   "bolum": "haber"
-  },
-  {
-   "baslik": "konya okullar tatil mi",
-   "hacim": "2000+",
-   "haber_baslik": "Beş ilde kar ve buzlanma nedeniyle eğitime ara",
-   "haber_url": "https://www.sozcu.com.tr/dort-ilde-kar-ve-buzlanma-nedeniyle-egitime-ara-p386007",
-   "haber_kaynak": "Sözcü Gazetesi",
-   "resim": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTPoRsOuNnWAz_xvGi_zLFBUYNnygVr1Ap58eRKOLJCcdTDA-cNS4BWhGAqljY",
-   "bolum": "haber"
   }
  ],
  "bolumler": {
@@ -109,6 +109,13 @@
     "ozet": "Borsa günü yükselişle tamamladı Anadolu Ajansı"
    },
    {
+    "baslik": "Fed faiz artırmaya hazırlanıyor, yatırımcılar 2027'de rotanın değişeceğine oynuyor - Foreks.com",
+    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPdW5UczE2WVdoa0JQM2g2b2ljbXNNV0NfRzl6SmRSRmU4TDI3WllzeFA3eFVhN2JuZ0Voc0NEVzM2bmhXOEVSZEhsZXRyTG81dFJJZEZab1NUN3g5UmZuZDNESlRzRVE0bTcwVWk2bFQ1bmR5SW5uY3FiSjhkN1BTdjVHSk1ybk45cTUxQ25Bd3I2TUF0cWE2M1k0N0dWN3kxX3lhd3ZTeVpPRURhazA0YjhTS1Z6U3lORC04Y2RBNVRLLTVyNERtQ25HM0dIMEx5RWhhUlgzbXViS29CLXhhaEp6MFp0MG90cDY2cDJHS0IyRjk1?oc=5",
+    "kaynak": "Foreks.com",
+    "tarih": "Wed, 02 Dec 2026 00:11:07 GMT",
+    "ozet": "Fed faiz artırmaya hazırlanıyor, yatırımcılar 2027'de rotanın değişeceğine oynuyor Foreks.com"
+   },
+   {
     "baslik": "YILIN SON FED FAİZ KARARI BEKLENİYOR! FED Aralık ayı toplantısı ne zaman, faiz kararı hangi gün saat kaçta açıklanacak? FED Aralık ayı toplantı tarihi... - Uzmanpara",
     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNWVdlRnMxNmp5R2Jsa09EVTNmc2pYWVpucjVaRGNnLUo1RlBCRkswaFNjYWZmVndIV0d2TlBXclU2X0treExHbFhaWGpqZzRGVkNzVDc3RFNRR2ZDTHI4bkZpUVhKdHRPOUNQN1Z2UlBiNWVVVEFKbUVVRTNSUzlJR01BaEphNWFQUVppSmhkRXZCZG1kaWc4TUJUVm5hM0kzbldWZS1hTGJ4cEdieUNuV1N1dVhWZHRDaG5weWxxazRvWjhJUVA1UlpHWklFcGxyV1E5WVhjSldIV0hJb3AwUUJnWGpja1lBZ1JhLW43TDJHYkE?oc=5",
     "kaynak": "Uzmanpara",
@@ -123,13 +130,6 @@
     "ozet": "Garanti BBVA, Türkiye'nin büyüme tahminini düşürdü! Faiz beklentisini açıkladı Ekonomim"
    },
    {
-    "baslik": "PİYASAYA BAKIŞ- Borsa günü yükselişle kapattı - Foreks.com",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVnhzdjZOR1VsZS0xbUEtVXd5dDB0YUVSN2lwWjZCUUJhdk1QM0ZrN1VaRnBJSUlTWnBXaktYRUxnU0JPSXNUMG5pcjNMMXYybWhJUjJnc2w0Sl94MnlHY1ZqRkJ3Nk9POFl2R0tmZm9HNlZuMm53cmV4RldRVmNxZU9HMDJybjlXQUNON1lXa1kzWlBnUXBHUm9pUzRlQ3UtZDluZm9kTVhkbWNaZmdlVEZpRDFSdHRYMC1XeDd2OGw4bjQ?oc=5",
-    "kaynak": "Foreks.com",
-    "tarih": "Tue, 01 Dec 2026 15:11:42 GMT",
-    "ozet": "PİYASAYA BAKIŞ- Borsa günü yükselişle kapattı Foreks.com"
-   },
-   {
     "baslik": "Borsa İstanbul’dan VİOP düzenlemesi: Hatalı işlemlerin iptalinde yeni dönem başlıyor - Gazete Oksijen",
     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVXNwZTd4aXozYTNZRVNDS09ycXJJN3lSRXRsYUtPc0MzVlRNQlkzb2RTd2lYNEFTQTB2VjQ2RlU5OEpzekJfQmF2NWl2SUVVZUNLOEFmb1ZpOWRaTzJZa0pqUFcybm1OYUpheW85aFBvY0pyZHFxNmxBRGxFaDFuRFNwTnZuZkwzSDJyUDcwbVZxT2M1MDV5MVRsZHNPQ0VPb0wwa1pIRjBqN0c2SE9XM1gzR2U2UFJTamljbDlsUlg?oc=5",
     "kaynak": "Gazete Oksijen",
@@ -137,11 +137,18 @@
     "ozet": "Borsa İstanbul’dan VİOP düzenlemesi: Hatalı işlemlerin iptalinde yeni dönem başlıyor Gazete Oksijen"
    },
    {
-    "baslik": "Borsa İstanbul'da 12,7 milyon lotluk hamle: 18 şirket kendi hissesini topladı - CNBC-e",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaTRVS2JrLUNPd3dZUVhBSjdteHFIcEtBTDJndEg3NDFVaTZVYmFETjV3WG1xaG1vRU1xbG90amdLNS1jQTA0YU5INXh6RHgyNUtCd3dQV2FWSkJFMEFVLUhGRWNld0RVaUdZS1RfQ0pMRUFnektjbVJ0c3ZKcGh5emxlWUJ4TVV2M0taWGlnSDNHQXJzcThSV1gwR0REZ3Q2VmNnMVhkUkl0RmFfZFE?oc=5",
+    "baslik": "Borsa İstanbul'dan KTLEV hisselerine tedbir: 1 ay boyunca kredili işlem yapılamayacak - CNBC-e",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObDRQMFlTMXA2S1liQTQwZWlIakpUc0ozay1lelAzLVRsRnVjZG9hX0FDN2tRY3FjSXhuYkVoeG5nUHA5a2tEN0hJbUItaHA5YzdmMm1xVHhGOE5mUVpwVUxYSjUxakg2bEtOWEtINE9rLWdQTzkzWUVTX1BUQmJNX295ZmpvNzVudmMwa29EMkhnQXphN2dZOXJtMG9scXlEZTVRVzdvcG5ROE01MDY5LTd1RmwtbXIwR3c?oc=5",
     "kaynak": "CNBC-e",
-    "tarih": "Tue, 01 Dec 2026 19:05:28 GMT",
-    "ozet": "Borsa İstanbul'da 12,7 milyon lotluk hamle: 18 şirket kendi hissesini topladı CNBC-e"
+    "tarih": "Tue, 01 Dec 2026 16:05:00 GMT",
+    "ozet": "Borsa İstanbul'dan KTLEV hisselerine tedbir: 1 ay boyunca kredili işlem yapılamayacak CNBC-e"
+   },
+   {
+    "baslik": "2027’de Borsa İstanbul ve altın sürpriz yapabilir - Paratic Haber",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5EaTJtOEtzdnl3WmxZUEMxclhPVVl4cjFsSUFIXzBlYlgtLUhGWmFjb0U5eTdpS0JINjl4WXhOOGJ1RzUtb01Lc05QbEpRTDhXUlpEcDJwakRuSmVKWi1tcGhHeTZVOXVZSGV1WFpOajNHajhCbnlyZQ?oc=5",
+    "kaynak": "Paratic Haber",
+    "tarih": "Tue, 01 Dec 2026 18:58:14 GMT",
+    "ozet": "2027’de Borsa İstanbul ve altın sürpriz yapabilir Paratic Haber"
    },
    {
     "baslik": "MB'nin Faiz Kararı Banka Hisselerini Nasıl Etkileyecek? - Piyasa Gündemi | A Para - A Para",
@@ -151,18 +158,11 @@
     "ozet": "MB'nin Faiz Kararı Banka Hisselerini Nasıl Etkileyecek? - Piyasa Gündemi | A Para A Para"
    },
    {
-    "baslik": "Dikkat! 5’e Al 15’e Sat Dönemi ! Dolar, Altın, Gümüş, Borsa, Ekonomi - Investing.com Türkiye",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSk1nYTRCV1FrcDNBNDUxQTZEd3BjSWNwYnh2ZU1wX0RqQU5KLW4tb0VMZ2VDNHVCUnhxZU9YMG44ZWt0Z0hheHV6SjR1cTM4bU5BRVcxUk8zek15djREX1FKeVpBalVmaGtqUTNWeHNFVFR5U3JNLUtNVERSYTNqQ3lDX3NzbW5URWd5TXpXcnVQTEtyOHdOOFRLM0NMVnRRbGdycHY3SQ?oc=5",
-    "kaynak": "Investing.com Türkiye",
-    "tarih": "Tue, 01 Dec 2026 11:32:19 GMT",
-    "ozet": "Dikkat! 5’e Al 15’e Sat Dönemi ! Dolar, Altın, Gümüş, Borsa, Ekonomi Investing.com Türkiye"
-   },
-   {
-    "baslik": "2027’de Borsa İstanbul ve altın sürpriz yapabilir - Paratic Haber",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5EaTJtOEtzdnl3WmxZUEMxclhPVVl4cjFsSUFIXzBlYlgtLUhGWmFjb0U5eTdpS0JINjl4WXhOOGJ1RzUtb01Lc05QbEpRTDhXUlpEcDJwakRuSmVKWi1tcGhHeTZVOXVZSGV1WFpOajNHajhCbnlyZQ?oc=5",
-    "kaynak": "Paratic Haber",
-    "tarih": "Tue, 01 Dec 2026 18:58:14 GMT",
-    "ozet": "2027’de Borsa İstanbul ve altın sürpriz yapabilir Paratic Haber"
+    "baslik": "Piyasa özeti: 1 Aralık 2026 Borsa, Döviz, Altın ve Kripto piyasalarındaki son durum - Bloomberght",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWHJYeWszSEItYml4eGFHTGF2QmVzTEN0V2F5ZmM0U1JPTjBUenpNakFuV2pMLW1vaFdkR2pUUmJTT0NrbEZDOTFweklUaG5URHBCZ1A5d2tydnd2VW9VOV94eXpuRmFISl9JTVR2am8zSk9Fbno1clRCVk1sa2dHMHpjS3VveFgtMVVRaW9MUnE2bjdFc0ZZTFBYV0E0Vk90S3JEM0d0V3ZuVWdOTUhIaURpU3pURUpIZU44Ng?oc=5",
+    "kaynak": "Bloomberght",
+    "tarih": "Tue, 01 Dec 2026 15:30:13 GMT",
+    "ozet": "Piyasa özeti: 1 Aralık 2026 Borsa, Döviz, Altın ve Kripto piyasalarındaki son durum Bloomberght"
    }
   ],
   "ekran": [
@@ -186,13 +186,6 @@
     "kaynak": "Kanal D",
     "tarih": "Sat, 28 Nov 2026 08:48:44 GMT",
     "ozet": "Hasan karakteriyle ezber bozacak! - Susuz Yaz - Özel Klipler Kanal D"
-   },
-   {
-    "baslik": "Yalova’da Bu Hafta Vizyonda Neler Var - Yalova Gazetesi",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9Cc3FxaG9fQ0xGVXJIQ1hnbVljM1huSmJkWGxzM1hMeGRBeGoxUFlOTVpqYXBFWk1NZXhYdDdkdldsRkJFTTRXT0tTa01SeWRXTVJqUUszbkhfcENucHd2djM5cEFYYTkySkx6bElHZ2ZKVzdUZThSeg?oc=5",
-    "kaynak": "Yalova Gazetesi",
-    "tarih": "Sun, 29 Nov 2026 21:01:00 GMT",
-    "ozet": "Yalova’da Bu Hafta Vizyonda Neler Var Yalova Gazetesi"
    },
    {
     "baslik": "Asteriks, Behemoth! ve Spider-Man: bir sonraki film geceniz için on iki öneri - Sortir à Paris",
@@ -235,29 +228,22 @@
     "kaynak": "Episode Dergi",
     "tarih": "Thu, 26 Nov 2026 09:51:10 GMT",
     "ozet": "27 Kasım'da Vizyona Giren Filmler Episode Dergi"
+   },
+   {
+    "baslik": "Hasan'dan şeytani plan! - Susuz Yaz - Özel Klipler - Kanal D",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAyQ2VrWkpWRFRSamJJbHRETVdXSzVMUjhqSWVyTG9STTVFdF9sRWlOa2FNcTRyMzNQN2o5YTB1YTlfbWFBdG1mYTYyeThsaWFTUHRicGZjSk5sSlFJemhWcFMyQWI3U2JacHhtcERIS0JZTjZGNkJSalhn?oc=5",
+    "kaynak": "Kanal D",
+    "tarih": "Tue, 01 Dec 2026 19:40:53 GMT",
+    "ozet": "Hasan'dan şeytani plan! - Susuz Yaz - Özel Klipler Kanal D"
    }
   ],
   "spor": [
    {
-    "baslik": "Süper Lig'de Beşiktaş ve Galatasaray derbi sonrası PFDK'ye sevk edildi! - Futbol - Spor Haberleri - Milliyet",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcmVaYmZYRmpGU0FKVGh4eGZYWUU4OUZ2RXpOWk4yc1QwdEtSQkRHVW5KTTlvcGtqV2Q5eE5QcnVkdjhvS0FtMVo0bEd3dFZlQzFZazF1UDNhU0tDY3AtZHlHTEUyTG82TWNNaDItUGl6TkJrYlpiMnJrbTU4VnhSTUZ3OTRXbE5ZeXpvZDJYWHhVRnBPSmVyWmtYTmhKTnJfU3BibUphZFdzZkdyZVNxcw?oc=5",
+    "baslik": "BJK - GS MAÇ SONUCU: Beşiktaş Galatasaray maçı kaç kaç bitti? Dev derbi nasıl sonuçlandı? İşte BJK - GS derbi maçı sonucu - Milliyet",
+    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNQ0pGTmFtNURtSHVZZW5wa0t2Wlhlc3BrLTRDMGktTU1TUjJ1dWE2WHRPa09kSWMtUWZPcnhVaG9jMHNYbHlpam11NmtlN2swMWIwSWt5N1BHUXZtd2hIZ2Q4UGtqQ0lEeVU0WEVyek5SS3FubkNHdXRoWWFFd0ZZMEZEcTc4MC0weUQtZkVGaVVaVkFuLUYyenoxcVdmR3BiR0hSOHhHUDBETHdFV25PMTVpZF9ka3M4RmlqcFFLWlNEYlByRl9mSDlCem1YV1I1OU1tWDBNd0RhUWFfZXpWU3Y0cU5IMHF2RG9VWnJ3?oc=5",
     "kaynak": "Milliyet",
-    "tarih": "Tue, 01 Dec 2026 17:12:22 GMT",
-    "ozet": "Süper Lig'de Beşiktaş ve Galatasaray derbi sonrası PFDK'ye sevk edildi! - Futbol - Spor Haberleri Milliyet"
-   },
-   {
-    "baslik": "Beşiktaş-Galatasaray derbisi ne zaman, saat kaçta ve hangi kanalda? Zirvede kritik maç - NTV Haber",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRDhRbzRod3NROW5GR045Y1o0N1pvaHNiXy1SWDBBaDRObThYODNYY21EOUhpRHpGTy0zWEluQWg2VlRyTGhLMThQVE0xU20xOGE2Z2hudGJVaW9qZjdhRm1udmEtVklZQk1wWUZGVXpDd3RfQlprZTRhS3k2NzhlUENKMmtWUDJxWXRMTmxtTy1KcWJFT05pcTBaVTYzR3A3em82ZDRTSTdnVEV1MkQ3bWhKX0p2T01CYXZjVFVxQ1c2NjdySVVxQ2ZXMA?oc=5",
-    "kaynak": "NTV Haber",
-    "tarih": "Mon, 30 Nov 2026 09:00:35 GMT",
-    "ozet": "Beşiktaş-Galatasaray derbisi ne zaman, saat kaçta ve hangi kanalda? Zirvede kritik maç NTV Haber"
-   },
-   {
-    "baslik": "Bugün hangi maçlar var, saat kaçta, hangi kanalda? 1 Aralık Salı günü maç programı... - Cumhuriyet",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPYWNHQS1NNEVUOThfZ3NlNExzVXJOa0JyY1NWQTNub1NTRVk4a0gyZzh2UFRSa1BhT3EwSFZ5UFBzVkQ1eVlfNU4tWHNLdWl2ZWtBNW5FS1pHcG9tUDlmeERsaTY2NnozX0lFMjlpUmV6aTMybkNvMHBCYzhTYWtZQWpkblpMVjFpb0ZFQnBQWGs0UFc3MDVmNkk1NUtZUklDOE11dU85UTNGM1BBWDhSRjd1dV81M3I2ekJCZDhtWQ?oc=5",
-    "kaynak": "Cumhuriyet",
-    "tarih": "Tue, 01 Dec 2026 13:50:00 GMT",
-    "ozet": "Bugün hangi maçlar var, saat kaçta, hangi kanalda? 1 Aralık Salı günü maç programı... Cumhuriyet"
+    "tarih": "Mon, 30 Nov 2026 19:58:31 GMT",
+    "ozet": "BJK - GS MAÇ SONUCU: Beşiktaş Galatasaray maçı kaç kaç bitti? Dev derbi nasıl sonuçlandı? İşte BJK - GS derbi maçı sonucu Milliyet"
    },
    {
     "baslik": "BJK-GS DERBİ KANALI-SAATİ: Beşiktaş-Galatasaray maçı hangi kanalda, şifresiz nereden izlenir? Beşiktaş-Galatasaray maçı canlı yayın izleme bilgileri: Beşiktaş Galatasaray maç kadrosu-ilk 11! - CNN Türk",
@@ -267,25 +253,18 @@
     "ozet": "BJK-GS DERBİ KANALI-SAATİ: Beşiktaş-Galatasaray maçı hangi kanalda, şifresiz nereden izlenir? Beşiktaş-Galatasaray maçı canlı yayın izleme bilgileri: Beşiktaş Galatasaray maç kadrosu-ilk 11! CNN Türk"
    },
    {
+    "baslik": "Bugün hangi maçlar var, saat kaçta, hangi kanalda? 1 Aralık Salı günü maç programı... - Cumhuriyet",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPYWNHQS1NNEVUOThfZ3NlNExzVXJOa0JyY1NWQTNub1NTRVk4a0gyZzh2UFRSa1BhT3EwSFZ5UFBzVkQ1eVlfNU4tWHNLdWl2ZWtBNW5FS1pHcG9tUDlmeERsaTY2NnozX0lFMjlpUmV6aTMybkNvMHBCYzhTYWtZQWpkblpMVjFpb0ZFQnBQWGs0UFc3MDVmNkk1NUtZUklDOE11dU85UTNGM1BBWDhSRjd1dV81M3I2ekJCZDhtWQ?oc=5",
+    "kaynak": "Cumhuriyet",
+    "tarih": "Tue, 01 Dec 2026 13:50:00 GMT",
+    "ozet": "Bugün hangi maçlar var, saat kaçta, hangi kanalda? 1 Aralık Salı günü maç programı... Cumhuriyet"
+   },
+   {
     "baslik": "2026 Abu Dabi GP ne zaman, saat kaçta, hangi kanalda? - Motorsport.com - Türkiye",
     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWXNLUnVDRXRWNm5hYW5rX1JJN04tZkxtSmd3RVNnZjl3LVhXZjdnMGhLRURpMVAwMUphc1A4aUFqVFpWQXhzY0xscVVqQ0hGWXNPaGFOUGV4VnkzWS1GeHJVNTc4SEpBdFdXeV90dVVXV3JlUElWTEpDY2dRdFo0LTBiWXBLNmg0VXFxLS1Xd2FXOFZsZGtuLW93?oc=5",
     "kaynak": "Motorsport.com - Türkiye",
     "tarih": "Tue, 01 Dec 2026 15:30:05 GMT",
     "ozet": "2026 Abu Dabi GP ne zaman, saat kaçta, hangi kanalda? Motorsport.com - Türkiye"
-   },
-   {
-    "baslik": "Inter-Genoa maçı saat kaçta, hangi kanalda? - BirGün Gazetesi",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTGhHTkRlMElnRGlJSTVHRXlPcEJmMU0tZnpEQWxVVmpObXVvcHNKZXRTUkVhQXh0M180aDd5VXN1U0dBMnNENmlyVUlkd3Y2aDF1UFo0V0NoMWtwQVpxaVJ4UjBXSHE4cm1YcEk2OW5sNFUyWTlfWHp1dmRudFdEVHNpaw?oc=5",
-    "kaynak": "BirGün Gazetesi",
-    "tarih": "Tue, 01 Dec 2026 18:00:00 GMT",
-    "ozet": "Inter-Genoa maçı saat kaçta, hangi kanalda? BirGün Gazetesi"
-   },
-   {
-    "baslik": "Bakan Çiftçi, derbi izleyen Erdal Karagöz’ü İstanbul’da ağırladı - Canlı Gaste",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdXdTLXlOdTRBaDRqOFZaNTJYM293bVIxeVQycElrNFBSNE14ZkZmWTNqbzNKUG52eTNnMzQ1TFo5N1VMcnZncm9mSGpxS2xFRC1QZlJDdDdjaDdSZU5WMk9JSm1QcUk1dkdac3NDdDFCZ0xfN3k5XzRYMHgtUTZuSFE5QkRhVC1kRnhGTFBiZUxyLXFLZlE2SVRwWnpYWXM?oc=5",
-    "kaynak": "Canlı Gaste",
-    "tarih": "Tue, 01 Dec 2026 16:59:17 GMT",
-    "ozet": "Bakan Çiftçi, derbi izleyen Erdal Karagöz’ü İstanbul’da ağırladı Canlı Gaste"
    },
    {
     "baslik": "Esra Erol derbi coşkusunu oğluyla tribünde yaşadı - Ege Alternatif",
@@ -295,6 +274,27 @@
     "ozet": "Esra Erol derbi coşkusunu oğluyla tribünde yaşadı Ege Alternatif"
    },
    {
+    "baslik": "Bakan Çiftçi, derbi izleyen Erdal Karagöz’ü İstanbul’da ağırladı - Canlı Gaste",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdXdTLXlOdTRBaDRqOFZaNTJYM293bVIxeVQycElrNFBSNE14ZkZmWTNqbzNKUG52eTNnMzQ1TFo5N1VMcnZncm9mSGpxS2xFRC1QZlJDdDdjaDdSZU5WMk9JSm1QcUk1dkdac3NDdDFCZ0xfN3k5XzRYMHgtUTZuSFE5QkRhVC1kRnhGTFBiZUxyLXFLZlE2SVRwWnpYWXM?oc=5",
+    "kaynak": "Canlı Gaste",
+    "tarih": "Tue, 01 Dec 2026 16:59:17 GMT",
+    "ozet": "Bakan Çiftçi, derbi izleyen Erdal Karagöz’ü İstanbul’da ağırladı Canlı Gaste"
+   },
+   {
+    "baslik": "Inter-Genoa maçı saat kaçta, hangi kanalda? - BirGün Gazetesi",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTGhHTkRlMElnRGlJSTVHRXlPcEJmMU0tZnpEQWxVVmpObXVvcHNKZXRTUkVhQXh0M180aDd5VXN1U0dBMnNENmlyVUlkd3Y2aDF1UFo0V0NoMWtwQVpxaVJ4UjBXSHE4cm1YcEk2OW5sNFUyWTlfWHp1dmRudFdEVHNpaw?oc=5",
+    "kaynak": "BirGün Gazetesi",
+    "tarih": "Tue, 01 Dec 2026 18:00:00 GMT",
+    "ozet": "Inter-Genoa maçı saat kaçta, hangi kanalda? BirGün Gazetesi"
+   },
+   {
+    "baslik": "Gazetelerin derbi manşetleri (1 Aralık 2026 spor haberleri) - NTV Haber",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdmVna2xYNDZKZU5sQzN4WVBhZDJPdnNwQjlvajVhU0pXcVZMbk5HQzhOcHBZczFCUmN5c1FhUklrZFhqWlZqSXpKaGV3M3AzcDJtdXJUVUp5cUVqYnBqTzdaQ1p6SHBFVzNPYXJhRmJYcmtqWnlidzZ0LUMwRUFIQWlHREE4a3M1M3A5M00yaDFQSkdiaGdBQjRJT2Vxdmc?oc=5",
+    "kaynak": "NTV Haber",
+    "tarih": "Tue, 01 Dec 2026 03:19:16 GMT",
+    "ozet": "Gazetelerin derbi manşetleri (1 Aralık 2026 spor haberleri) NTV Haber"
+   },
+   {
     "baslik": "Bitlis 1916 - Kasımpaşa maçı saat kaçta, hangi kanalda? - Haberci TV",
     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdWV6Rmc2QmdZa1lzSFFhTUU0VGVOb1FvM1BkZU5fSXpMdVFTaElWR0JOQkx2bldYajViMHh2QTdPbVFTamRKTHpOUTJ2S3RxTE0wNWZmVXgxR3NGRFc4VzlrLTJMVnFnYUhrdVBseXlSeFk3OGdmcndwLV9MNUJCekJ5TzRSMFk?oc=5",
     "kaynak": "Haberci TV",
@@ -302,11 +302,11 @@
     "ozet": "Bitlis 1916 - Kasımpaşa maçı saat kaçta, hangi kanalda? Haberci TV"
    },
    {
-    "baslik": "Galatasaray'ın derbi avantajı: Trabzonspor ve Beşiktaş - Fotospor",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZ1Z2N0UzVVFQbHVsemlkMHc0cWx2VWhWVi1EaWt6OWsxd1ppb3RqU1RHeUU4R3F5ZDBwM0U2b0VxZTBKMDdMRU5rZTF0WUo1WG1lTFpfVlI5OHNYcHl0SUlZSGt5cUZnV1JYa3dhX3NFVGZnN2ZWak95dG9LWFBUbTAtcGhfQ1EyM21FcHJMR2hBS1pLeFFocU5wTnAxMnhQ?oc=5",
-    "kaynak": "Fotospor",
-    "tarih": "Tue, 01 Dec 2026 09:03:01 GMT",
-    "ozet": "Galatasaray'ın derbi avantajı: Trabzonspor ve Beşiktaş Fotospor"
+    "baslik": "Derbi öncesi acı kayıp: Galatasaray ve TFF’den başsağlığı - Ege Saati",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdHl6a0JQMTc0YU5ZbHlfZ1NNeVRyMExEVm9PMzg3WlpCbW1nZWFIRUNVcmJuS0dZRlcxOUgzcjhoY1QyRXlRdm91ckpyS1pRQ3JOU3c2SlM3empHd2lQcC1hYTNCaUxiQUQ1Vlo4My1TTTZpRkx2djhiN1IwNy1UU0VoYk5xVFcwU3ZB?oc=5",
+    "kaynak": "Ege Saati",
+    "tarih": "Tue, 01 Dec 2026 10:07:00 GMT",
+    "ozet": "Derbi öncesi acı kayıp: Galatasaray ve TFF’den başsağlığı Ege Saati"
    }
   ],
   "sanat": [
@@ -346,11 +346,25 @@
     "ozet": "KüçükÇiftlik Park’ta üç günde beş konser BirGün Gazetesi"
    },
    {
+    "baslik": "Yunanistan Cumhurbaşkanı Tasulas, İstanbul’da sergi açılışına katıldı - Hürriyet",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPampMS29QMEFzdm1XR2J5M005dGh5dU94ejFpR21sWWk2YUV4b0pmR0M2OFF3M2dqdng0WXcta2cxYTR5OWlRV2c4QkxsYmpwdmhpSkFja3JsYTlRVlFXd1cxYmFtWExMUTNDejhsb05odW9MbFc4N3pNTGptbzF6S3ExTnZoTlB2cFpmRms4ZHRuVHNueEdXbUxzeEhPY2QzSEgtMy1EZC0zX2pHTW1RbQ?oc=5",
+    "kaynak": "Hürriyet",
+    "tarih": "Sun, 29 Nov 2026 17:48:54 GMT",
+    "ozet": "Yunanistan Cumhurbaşkanı Tasulas, İstanbul’da sergi açılışına katıldı Hürriyet"
+   },
+   {
     "baslik": "Tarkan Abu Dabi'de 12 bin kişiye konser verdi: Sahne tarzıyla göz kamaştırdı - Sözcü Gazetesi",
     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdnpmcEEwZ3did1hZeTJEeGcwYnpkbkQzWTR5ZWdSSWZYVlc3Wi1UU2p6a1MtZ1RxbTZwX19qZkxhbW9fZW5sYmJJb3Rkd19zNXdELWVjTTJzS1l0Ym1HUVpvQTRLVWQySThaRlg5aW9sa3JNTGt3Z0llN05YNUYyZU1QUlNzSGdZVjVUd0M3Ylh4Q2I5ZkJzdzlkelhzc1RYNDExUFRLSnhoT01R?oc=5",
     "kaynak": "Sözcü Gazetesi",
     "tarih": "Mon, 30 Nov 2026 11:56:00 GMT",
     "ozet": "Tarkan Abu Dabi'de 12 bin kişiye konser verdi: Sahne tarzıyla göz kamaştırdı Sözcü Gazetesi"
+   },
+   {
+    "baslik": "Kayseri’de sanat galerisi rekor kırdı! 248 bin 800 kişi ziyaret etti - Kayseri Haber",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVnVMUVc5dkdYVWF1RHUzcndic2p4aFJtNEpGYWowSG9vN2w4MW1sVVlwbUo2aERCcjJaOUdCR2xxVW1kZE1Nbl9RdDlxUHRReUZtNkdENVNseUlYcFZnWVIxQW5xanFxaGs1Nm9PSnQyQ0xHYWlwYmZfb05LaTBFLXFHTktQYm1scTk2TXpkSW4zTXNrVFcwNHJfSDVQdjA?oc=5",
+    "kaynak": "Kayseri Haber",
+    "tarih": "Tue, 01 Dec 2026 09:26:00 GMT",
+    "ozet": "Kayseri’de sanat galerisi rekor kırdı! 248 bin 800 kişi ziyaret etti Kayseri Haber"
    },
    {
     "baslik": "İTÜ Mimarlık Tarihi Konuşmaları XVII – Sergi Söyleşisi: Ahmet Ersoy - Arkitera",
@@ -360,41 +374,27 @@
     "ozet": "İTÜ Mimarlık Tarihi Konuşmaları XVII – Sergi Söyleşisi: Ahmet Ersoy Arkitera"
    },
    {
-    "baslik": "Yunanistan Cumhurbaşkanı Tasulas, İstanbul’da sergi açılışına katıldı - Hürriyet",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPampMS29QMEFzdm1XR2J5M005dGh5dU94ejFpR21sWWk2YUV4b0pmR0M2OFF3M2dqdng0WXcta2cxYTR5OWlRV2c4QkxsYmpwdmhpSkFja3JsYTlRVlFXd1cxYmFtWExMUTNDejhsb05odW9MbFc4N3pNTGptbzF6S3ExTnZoTlB2cFpmRms4ZHRuVHNueEdXbUxzeEhPY2QzSEgtMy1EZC0zX2pHTW1RbQ?oc=5",
-    "kaynak": "Hürriyet",
-    "tarih": "Sun, 29 Nov 2026 17:48:54 GMT",
-    "ozet": "Yunanistan Cumhurbaşkanı Tasulas, İstanbul’da sergi açılışına katıldı Hürriyet"
-   },
-   {
     "baslik": "Antalya Barosu'ndan 100. yıla özel konser! - Antalya Ekspres",
     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4xNVJvbVNZLVRSZzh0OVFtcDhXWGZuN3lOcnRtTDV2YlVDWHRtaGh6VTg5QXBtLXBwd2RfdGVFYUo4aWZyYXZzLWFYb1p4VU5wUWRPanBXM0V0U2xfMGJ3UDFCbnBDUDZtQVZGZkFtVEdfQTA5OGNiV3k0S0M0Zw?oc=5",
     "kaynak": "Antalya Ekspres",
     "tarih": "Tue, 01 Dec 2026 11:23:00 GMT",
     "ozet": "Antalya Barosu'ndan 100. yıla özel konser! Antalya Ekspres"
-   },
-   {
-    "baslik": "Kayseri’de sanat galerisi rekor kırdı! 248 bin 800 kişi ziyaret etti - Kayseri Haber",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVnVMUVc5dkdYVWF1RHUzcndic2p4aFJtNEpGYWowSG9vN2w4MW1sVVlwbUo2aERCcjJaOUdCR2xxVW1kZE1Nbl9RdDlxUHRReUZtNkdENVNseUlYcFZnWVIxQW5xanFxaGs1Nm9PSnQyQ0xHYWlwYmZfb05LaTBFLXFHTktQYm1scTk2TXpkSW4zTXNrVFcwNHJfSDVQdjA?oc=5",
-    "kaynak": "Kayseri Haber",
-    "tarih": "Tue, 01 Dec 2026 09:26:00 GMT",
-    "ozet": "Kayseri’de sanat galerisi rekor kırdı! 248 bin 800 kişi ziyaret etti Kayseri Haber"
    }
   ],
   "yapay-zeka": [
-   {
-    "baslik": "Soykırımcı İsrail ordusu, yapay zeka sistemleri ile Gazze'deki kitlesel yıkımını sistematik hale getirdi - TRT Haber",
-    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOSk1fQkVNUkdjMEgxZktFa2hGemFjR0QwZDNYRjVGUTgteG8yVzRxZ2doR1ZJUWc3Y3lrSjR2MW56S3d5N044VVlsUWp6MDRzQnc2NnRzZ0sxaFgxM0RBc2p0VnUwX2RVM0pPNG5Lb19CeUZVTWNzYVZ3azlORUtkazdEeC0xTVY5MjI5ZGswM1JOT1M2RFo3aV9RY1g0M0RIM1hxVnBoWmdOU0oySDVKTVJabHMyQ29IS0Jqeks1eC1feFBXdjZHX1MyTFZaQTFScFpHSzBxLVNIVXZLQVdtX1dpcU9WZw?oc=5",
-    "kaynak": "TRT Haber",
-    "tarih": "Tue, 01 Dec 2026 18:40:00 GMT",
-    "ozet": "Soykırımcı İsrail ordusu, yapay zeka sistemleri ile Gazze'deki kitlesel yıkımını sistematik hale getirdi TRT Haber"
-   },
    {
     "baslik": "Google'a Gemini davası: Veliler yapay zekanın okullardan kaldırılmasını istiyor - Foreks.com",
     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNd2duMnl4NEhIbVhrSWNVOXh6ZThzRGNjQWdNYzNOMGZES1BzRTdGOXIybHhKZ0NOYUI1UV9lN2VGZmhmVWp5V0Y0SU5UbUJ1UzBCWU9kU3lfSjE2UFZFNEVYdHdWU0FHVVIzWXNoNmlCeXRfZnlJeHY3M2stVUhiLTRuamU3d0o3dlQ2Vy13RjJCaEhRQXFLaFcycGpJb0V1ZjhWOWN4WXgxdEdUdXhMWDdhSDJJZHh3SXQySWZCUXNBQUNSc28tYjRCS1BCZzFlVGJ4LXlKWUxwZTJMWG9SUlpVR1ZkcXdiaFlBSFRTbDg?oc=5",
     "kaynak": "Foreks.com",
     "tarih": "Tue, 01 Dec 2026 23:32:42 GMT",
     "ozet": "Google'a Gemini davası: Veliler yapay zekanın okullardan kaldırılmasını istiyor Foreks.com"
+   },
+   {
+    "baslik": "İletişim Başkanlığınca \"Yapay Zeka ve İletişim Forumu\" düzenlendi - TRT Haber",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWEZwN3FBTHR4MUVhT19FYUhvRkZXT0JyV1hMdlo0MWJreUFScHhGZ09VMWlha3VQTUJ5OGllbDZUOVJRa3V4Tzk0ZXkxd3ZVeWctTzk5dW5reVhYY081dGlJcVZzaWpZVldEeC1DcnFJYzFlSi00TUZxbkpXMmJkRkloTWxMNVlLSG9qWmlIWjBtUlpuV0RXeTJySjE4MmVLN0hCdk93TzdzOGZnajk2bGdacw?oc=5",
+    "kaynak": "TRT Haber",
+    "tarih": "Tue, 01 Dec 2026 14:08:00 GMT",
+    "ozet": "İletişim Başkanlığınca \"Yapay Zeka ve İletişim Forumu\" düzenlendi TRT Haber"
    },
    {
     "baslik": "Beş ayda hazırladılar, yapay zeka beş saatte aştı - NTV Haber",
@@ -418,11 +418,18 @@
     "ozet": "OpenAI'dan yapay zeka yarışına tarihi rest: İnsanlığın kontrolünü kaybettirecekse geliştirmemeyi tercih ederiz Gazete Oksijen"
    },
    {
-    "baslik": "Tahvil Piyasasından Yapay Zeka Hisselerine Uyarı: 2000 Yılı Hatırlatması - BeInCrypto",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZS03VWI3c2x5Z21MNGlKTC03RFlFbWlreWlNWWU4bGZOR0dVMEJIVURSY3k4SmpVTWQ1QzFXTTJLVllLQUxDWU1veTFrQzlxcFY1OXNMR0dDRGwzcm9Qa1ZCcThSU2cyQ3NNeG9zM0RKR2pqMWEtc1JGY09qVHZxUTJ2aXlfWWFCcHVycFdQWQ?oc=5",
-    "kaynak": "BeInCrypto",
-    "tarih": "Tue, 01 Dec 2026 21:42:29 GMT",
-    "ozet": "Tahvil Piyasasından Yapay Zeka Hisselerine Uyarı: 2000 Yılı Hatırlatması BeInCrypto"
+    "baslik": "Kanada’da yapay zeka destekli siber saldırı: Bazı hükümet verileri ele geçirildi - Ekonomim",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcW9KdmlQRUZ5YkVlejc3R0hEQUZrSm0xNmFYbWVEZEdQbVFPZ2M2bzBCdUY2WmcxMmZmaGdxSWpzdWtPYjY0OUt2WTc4RFYxN3JYVFBOblQ2U3B2d1JyRHhod2lhVlpyeU1IdFZJT3FWNExkRW51b0ZfSzFoY3R3M0o0WnFTZ20xVHpDSVg5bXYzajJBS3BTWGo1QS1HMFNIdTQ5b2pwd2ZDMmZacVkzQmVIa2R6TjltTVVBY09ORDc?oc=5",
+    "kaynak": "Ekonomim",
+    "tarih": "Tue, 01 Dec 2026 23:11:00 GMT",
+    "ozet": "Kanada’da yapay zeka destekli siber saldırı: Bazı hükümet verileri ele geçirildi Ekonomim"
+   },
+   {
+    "baslik": "Üretken Yapay Zeka Destekli Müşteri Hizmetleri ile Verimliliği Dönüştürmek - Concentrix",
+    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOTEQ4QjU0UE42Q1Q5VTNibFZ2OS1rUy1GNGpBTUtHSnFvVm5ZM3hObGhrSzdES01udjYyM0tBYmh4WTdWa2FiRk9zSWpfTF9aXzhFRGpNMzdTZ0RVSXVpVktjcjZIcUNHS0FkdVdOYkd4dEdMUkNqWEpmdkJBNDNrMVdBcTNBSEtmS2toSnpGMy1fRF9ndkpmYk16NExBRFFmeE00U05MZXRRb1d2VXR1TkFVR2ZlOG1Da1lIamNxM1RwV2E4aFlEOXc4UVo4ZXBFZElzWDFBcDJhOHE3UDN0Sk03ZlpZMlN5TXc?oc=5",
+    "kaynak": "Concentrix",
+    "tarih": "Tue, 01 Dec 2026 18:00:50 GMT",
+    "ozet": "Üretken Yapay Zeka Destekli Müşteri Hizmetleri ile Verimliliği Dönüştürmek Concentrix"
    },
    {
     "baslik": "Anthropic'in Claude modeli: karmaşık veri şifrelemesini teoride aşan yöntem - Euronews.com",
@@ -432,25 +439,18 @@
     "ozet": "Anthropic'in Claude modeli: karmaşık veri şifrelemesini teoride aşan yöntem Euronews.com"
    },
    {
-    "baslik": "GTC Washington 2026: NVIDIA yapay zeka altyapısını genişletiyor - Investing.com Türkiye",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaHBmZ0I2UjQxLXh6UEx5dGp1WEQ0ZTBYLUNwQmtmb2tiZTVabDVaY0VPRThNTkdYRDZxaGZ1enNQcmpIMnJoN0QxOVhkM29Wa2d3YlBzOUFDUzNoRXgtS2w2SVIzSDJEOVVZRXhlbVh0YzY3Um8wZXY1U0FYcmhNNXlBZ29yenB5MlR5bEhrX0Q5VE53MHVQbG5nOVVlMmM1MWJhUkFvM1pHcUlBVnM5OE9ESDc?oc=5",
-    "kaynak": "Investing.com Türkiye",
-    "tarih": "Tue, 01 Dec 2026 23:26:10 GMT",
-    "ozet": "GTC Washington 2026: NVIDIA yapay zeka altyapısını genişletiyor Investing.com Türkiye"
+    "baslik": "İnsanı merkeze almayan yapay zeka teknolojisi insanlığın hayrına sonuç üretemez - ssbulten.com.tr",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZlhlTnluMW1sMjJ2WkpZVDh0NGJHRTRraF9EaGFIWmdZY2lZTEk4Y0ttWXE1YUhyemF4b2VuQWFZTTM3NllNM0w1QW9USGZYTzR6OWt3SkRla0d5U0llWHZOalBlLUgzZFJqVmZCbzVwaUNpVnBOejdWWjdtbXBRRUpGdnVxUExqX1NoYjFSem1kVDVjU1FvYXl6WU4wTUdRcFR4cjRDbk5qYXFzLWtSS3lpajRhTVlTY0psa0JocEw?oc=5",
+    "kaynak": "ssbulten.com.tr",
+    "tarih": "Wed, 02 Dec 2026 00:02:38 GMT",
+    "ozet": "İnsanı merkeze almayan yapay zeka teknolojisi insanlığın hayrına sonuç üretemez ssbulten.com.tr"
    },
    {
-    "baslik": "OpenAI'ın yeni yapay zeka modeli 200 yıllık tarihi gizemi 20 dakikada çözdü - DonanımHaber",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMnNHSVp1ckh0UFNsRFhuMkZGODR3Ti1DMlptME5EdjluQ2RsX040WjJQazd3VEdzM3o0bkVob1Voakk0MEZSbEtTTDBBNlBoN0VFZHlkNWRMdjhfclNqRWh3OU9PYTRnSFIta0N3LVQ4Mm5oVVNZQjVHTndmTDFOdnhSQVdFOTJReTctcTFJOFZuY1Rtd0t2bXdsRkw4bko5RjNz?oc=5",
-    "kaynak": "DonanımHaber",
-    "tarih": "Tue, 01 Dec 2026 21:15:00 GMT",
-    "ozet": "OpenAI'ın yeni yapay zeka modeli 200 yıllık tarihi gizemi 20 dakikada çözdü DonanımHaber"
-   },
-   {
-    "baslik": "Yeni Claude Modeli Ertelendi: Peki Neden? - Webtekno",
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1PcjFKbDMxcTVJRzZqXy0zUEtEN003bjhlVTZIZFBsT2xUcUFlN2VEUW4wMVVYQTRvX2Z2Zm95YWxVc1NPSGU3TVY2d2NnS0FWOTBzU3hjWkZMVnVHcTdMMTg3dWpuRERuOE9OdnNGNVEzZ2ln?oc=5",
-    "kaynak": "Webtekno",
-    "tarih": "Tue, 01 Dec 2026 06:46:26 GMT",
-    "ozet": "Yeni Claude Modeli Ertelendi: Peki Neden? Webtekno"
+    "baslik": "Tahvil Piyasasından Yapay Zeka Hisselerine Uyarı: 2000 Yılı Hatırlatması - BeInCrypto",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZS03VWI3c2x5Z21MNGlKTC03RFlFbWlreWlNWWU4bGZOR0dVMEJIVURSY3k4SmpVTWQ1QzFXTTJLVllLQUxDWU1veTFrQzlxcFY1OXNMR0dDRGwzcm9Qa1ZCcThSU2cyQ3NNeG9zM0RKR2pqMWEtc1JGY09qVHZxUTJ2aXlfWWFCcHVycFdQWQ?oc=5",
+    "kaynak": "BeInCrypto",
+    "tarih": "Tue, 01 Dec 2026 21:42:29 GMT",
+    "ozet": "Tahvil Piyasasından Yapay Zeka Hisselerine Uyarı: 2000 Yılı Hatırlatması BeInCrypto"
    }
   ],
   "yazilim": [
@@ -462,6 +462,13 @@
     "ozet": "Siber suç operasyonlarında 368 şüpheli yakalandı TRT Haber"
    },
    {
+    "baslik": "Kanada’da yapay zeka destekli siber saldırı: Bazı hükümet verileri ele geçirildi - Ekonomim",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcW9KdmlQRUZ5YkVlejc3R0hEQUZrSm0xNmFYbWVEZEdQbVFPZ2M2bzBCdUY2WmcxMmZmaGdxSWpzdWtPYjY0OUt2WTc4RFYxN3JYVFBOblQ2U3B2d1JyRHhod2lhVlpyeU1IdFZJT3FWNExkRW51b0ZfSzFoY3R3M0o0WnFTZ20xVHpDSVg5bXYzajJBS3BTWGo1QS1HMFNIdTQ5b2pwd2ZDMmZacVkzQmVIa2R6TjltTVVBY09ORDc?oc=5",
+    "kaynak": "Ekonomim",
+    "tarih": "Tue, 01 Dec 2026 23:11:00 GMT",
+    "ozet": "Kanada’da yapay zeka destekli siber saldırı: Bazı hükümet verileri ele geçirildi Ekonomim"
+   },
+   {
     "baslik": "BİLİM ÜMRANİYE’DE SİBER GÜVENLİK SÖYLEŞİSİ DÜZENLENDİ - Ümraniye Belediyesi",
     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaW4xZjNiQ1BxZzJwZVBNdDhNZjR4eUMteFR0TUF6RExGYUxjU2pUaTQ4bXdRQzJNZVBKZExiYVBsSUp6Q2VFc0lrek1aNlMzTm5wTlg4T25za2Nvd1BDQ3dqbWZHZ0lXTzRfdHdUV3lVMmppa1lTNnBkVVBoRG44d01FamEwdi1HYnYw?oc=5",
     "kaynak": "Ümraniye Belediyesi",
@@ -469,11 +476,25 @@
     "ozet": "BİLİM ÜMRANİYE’DE SİBER GÜVENLİK SÖYLEŞİSİ DÜZENLENDİ Ümraniye Belediyesi"
    },
    {
+    "baslik": "Siber güvenlik: Bir dijital Leviathan öyküsü - Can Ertuna yazdı - BirGün Gazetesi",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSE9pcDRtTVhDTTVwR3NBMTB2T1J2UmgwUk9wVDNlejZTamkyaU52eDFJX3VDWEJzWlNlTEZxQW05Q0I3V0hHZE9rN095dmFFS01DR2w1Y05BamphQkpsbTNnRVUycXlNTlY2WGFYa2djOHkzMm9wRGJhZTZqRGh6S0RhamVPLVU?oc=5",
+    "kaynak": "BirGün Gazetesi",
+    "tarih": "Wed, 02 Dec 2026 02:00:00 GMT",
+    "ozet": "Siber güvenlik: Bir dijital Leviathan öyküsü - Can Ertuna yazdı BirGün Gazetesi"
+   },
+   {
     "baslik": "Kanada'da siber saldırı: Kamu siteleri erişime kapanabilir - Gazete Oksijen",
     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPekJMcE5sUDlOaXJDSnlkWVZBWHVBRVBiUF9oOFVaODNzYUVSSXFDMFFiUldsYzRfV255UkNPMmVKalhvV2FIaXYtYkQwVzBWX2p1R3V3cm02SlJJMUNmYWV5bDRXUmFFREdvd0tIbmVvQzhIV1RIc3FZNmt3dmRlVndYdU8xVEo1QS15VG9DTEZNeHl2V2dGeV9BVQ?oc=5",
     "kaynak": "Gazete Oksijen",
     "tarih": "Tue, 01 Dec 2026 21:32:13 GMT",
     "ozet": "Kanada'da siber saldırı: Kamu siteleri erişime kapanabilir Gazete Oksijen"
+   },
+   {
+    "baslik": "MESLEKİ DENEYİM KAZANMA ÇALIŞMALARI UYGULAMA TEZLERİ DEĞERLENDİRME SONUÇLARI - Orman Mühendisleri Odası",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQakNTUVJqUDBiVDBvTjFCX29qaUZCXzRUMU12dUpBSUQ5QmxTdHl3QkdEa3Rkd3RLeEgtTVN1Wk1KUHhwN2h0alU5cUdiVy1yMDZhVFVQUmNKR2wycEVQU2IwamdhMWN0RkhLR2xDelVGckZSbWE3WFB2bVVWVllRclJXSjdiRVJraGR6MWRtbWNsOGIzaXJXT0I2Wnc1M0Vfb2FVZGdjU0xBdk1HZGtYeFBQM2wxdw?oc=5",
+    "kaynak": "Orman Mühendisleri Odası",
+    "tarih": "Tue, 01 Dec 2026 11:59:47 GMT",
+    "ozet": "MESLEKİ DENEYİM KAZANMA ÇALIŞMALARI UYGULAMA TEZLERİ DEĞERLENDİRME SONUÇLARI Orman Mühendisleri Odası"
    },
    {
     "baslik": "Hükümetin verileri ele geçirildi! Kanada'da yapay zeka destekli siber saldırı - A Haber",
@@ -490,11 +511,11 @@
     "ozet": "Merkez bankası yetkilisi evde nakit para bulundurun dedi, siber saldırılara karşı uyardı NTV Haber"
    },
    {
-    "baslik": "Siber suçlarla mücadele operasyonları kapsamında 233 şüpheli tutuklandı - Anadolu Ajansı",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQelBpUTBJZHk3Nk14RnNzWXkwalhOSzZLa3hCaU80VFRMSlRfakR5NDBaRUlYS1JXTG14Y3BuSzl6Zk5vRHB4bGFFY3M0dERHOGp2VjRfSVp2Q2lMdm9FOHY0Snh6aEQwaUFpQ3VLazA4elVxVnFDQWxCZ0hLU0RVREpqMGNkYzNyVnNiS1FTOFdLVF9QWWlwNnlLQy1NRkNOS2Q5bkF1dFdQUGM?oc=5",
+    "baslik": "Siber devriye faaliyetleriyle yasa dışı bahis ve dolandırıcılıkla ilgili 398 internet sitesi engellendi - Anadolu Ajansı",
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQeDVTRzRSTnd2RFVGRlpYQlZpaXFOQmt2bmItR0tnMUZVZzZ5NndkRExSXzd0aXVhckM1Z0xyeVdKc3E1elFvdFB5TEJFVUI0RmFPSTF2Qm9RWTZmeGp1SXF5bWZ4N2N4a1pKTW5OYTByN1ZjMTh5dEJwd3NkVUtKVUpXQkJrdmxrdFpveFZNUFNsYkk3bF9zdExtR2tqc2c5N08zRlBTV2J2U0p6c2ROdVpFQ2JLUTF3MkpPTzNBc29BcG54X2pUU3owOEY3SEhGV1VVaGFsenVjbzg?oc=5",
     "kaynak": "Anadolu Ajansı",
-    "tarih": "Tue, 01 Dec 2026 08:40:04 GMT",
-    "ozet": "Siber suçlarla mücadele operasyonları kapsamında 233 şüpheli tutuklandı Anadolu Ajansı"
+    "tarih": "Tue, 01 Dec 2026 12:23:25 GMT",
+    "ozet": "Siber devriye faaliyetleriyle yasa dışı bahis ve dolandırıcılıkla ilgili 398 internet sitesi engellendi Anadolu Ajansı"
    },
    {
     "baslik": "Lance Uranyum Projesine Siber Saldırı: Üretim Durduruldu - Tasnim",
@@ -502,27 +523,6 @@
     "kaynak": "Tasnim",
     "tarih": "Tue, 01 Dec 2026 18:18:14 GMT",
     "ozet": "Lance Uranyum Projesine Siber Saldırı: Üretim Durduruldu Tasnim"
-   },
-   {
-    "baslik": "Santos Limanı, siber saldırının ardından sistemlerini toparlayamadı - 7deniz Haber",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNHhnUWJONy1rUndnNi1udDNnWVdkQTV6V0x5bHgyd2hHRkcxVFE3Ri1XZGtPN2VoZ3E4WmdudVZTSE9QU0pwSW5jTUtsdjc0eUpMNUNzRmR4dXc2OE16X0hwdzVLRkhqSUhmSkJWR0twRGJjSlk3cm1TRUctVWhfSlN2dVVQSF9LVmJ6WjdBNS1FQXM?oc=5",
-    "kaynak": "7deniz Haber",
-    "tarih": "Tue, 01 Dec 2026 18:30:00 GMT",
-    "ozet": "Santos Limanı, siber saldırının ardından sistemlerini toparlayamadı 7deniz Haber"
-   },
-   {
-    "baslik": "Kanada hükümeti, yapay zekâ desteğiyle gerçekleştirilen siber saldırının hedefi oldu - Şarkul Avsat Türkçe",
-    "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQRlFaVnZpS1R3ZzhFSlBvSzktdHM1cm1TZEkxUlBRV1lWUHFsSnNQSjBheG9HRGNSQm1Wd3kzSmg3OGxFTHlCXy10UjdnWnZZcmNZa0t4cFg4R1dOTmRJS3BRdnBFRmI2ZDdKRW1aMGZvSDFmNTdOUkVCNnczbEZFUVY1QVE2TVZRZk1LZUoxbnhWb2ZQTUZXeThHemxyQU9MYWg3cWRLQ0RfWFJYUVp4a0IzQVh3ZVhVUWlXQkdvMm9pTHB5OC1nTzl3ZjRGeGk3eDJmZ211c2toTERnY2JUT2FUQmd0ODM4cWc0OGNHanBZMDJhbHdUa29KV1p3OUtDZEI0VQ?oc=5",
-    "kaynak": "Şarkul Avsat Türkçe",
-    "tarih": "Tue, 01 Dec 2026 12:19:03 GMT",
-    "ozet": "Kanada hükümeti, yapay zekâ desteğiyle gerçekleştirilen siber saldırının hedefi oldu Şarkul Avsat Türkçe"
-   },
-   {
-    "baslik": "Kanada'nın devlet ağlarına yapay zekâ destekli siber saldırı - Euronews.com",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVXhsd25KUm80c0lWcGp5S05fcFlYQTYwQkgzUk10TDBwQ1ZSMEQ3RW1qLXJZSmx0bDFHbHZwNS1ndlVEZnA0OVhzNzBRRDdLZGFrWUxXb1JfaXM0WmcyRGMwR1k4N2YzUGNNX0ctd2JVZ2V5c1NmU3Jkd3RrelVJZTBHUEZwRFgyOGlWbG1QLTM2eTdXRTRMcXFpS2VTakhEN2pLbjdYbklrMmRGZDZnY3pn?oc=5",
-    "kaynak": "Euronews.com",
-    "tarih": "Tue, 01 Dec 2026 04:40:38 GMT",
-    "ozet": "Kanada'nın devlet ağlarına yapay zekâ destekli siber saldırı Euronews.com"
    }
   ],
   "muhendislik": [
@@ -534,11 +534,11 @@
     "ozet": "Avrupalı otomotiv üreticileri Türkiye'deki tesislerinin \"Made in EU\" kapsamına alınmasını istiyor Anadolu Ajansı"
    },
    {
-    "baslik": "600 GENÇ, 18 TAKIM ÜMRANİYE ROBOT YARIŞLARI’NDA YETENEKLERİNİ SERGİLEDİ - Ümraniye Belediyesi",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQWNCRllFQzZCRmN4UHdWbGt3R2F5TkJ1QkMzX2RVTUJwazdWWUxUcUlxX05wUS1pb2lFSG16LUVSMTlmMjkwNWp6OHo5RGRmekJ5UGNtSFlSYmdkOFJVNzJNVXhWQVdRX2VTcFplbjhNeDJ3TWREc2hFOEdaMldfd1ZOSHJVcDRnOFN2TVpmVllCb2dDekpaOWRWTzQ4VmZVdUE?oc=5",
-    "kaynak": "Ümraniye Belediyesi",
-    "tarih": "Mon, 30 Nov 2026 17:41:57 GMT",
-    "ozet": "600 GENÇ, 18 TAKIM ÜMRANİYE ROBOT YARIŞLARI’NDA YETENEKLERİNİ SERGİLEDİ Ümraniye Belediyesi"
+    "baslik": "Dünyanın en değerli otomotiv şirketleri sıralandı: Listede 2 Türk şirketi var - Habertürk",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNaXJoazlHVUdHR2JXSzljNTd6R0dSNkd3N19FdEpVcTFTTkVZMGpucy03NzhabHBSdzdzUkkybnhGcVhCU3VaLXZaeEFxT1oyUjRDVXh6U1dINFhYMk1fZDNjMi0tZEpwbWJ2UzRqVXFLSTVwcTlUSFNkUFNNZzZ0aHBaNkFQdG4tZ1lmdmY1WmxCQVdnOTVxNFdPNGZpOGh4RUFIS1ZscWQ5TkZlekdoSjg2LXdSZUlibEE?oc=5",
+    "kaynak": "Habertürk",
+    "tarih": "Sat, 28 Nov 2026 11:38:55 GMT",
+    "ozet": "Dünyanın en değerli otomotiv şirketleri sıralandı: Listede 2 Türk şirketi var Habertürk"
    },
    {
     "baslik": "Sayın Bakanımız ile Enerji ve Tabii Kaynaklar Bakanımız Alparslan Bayraktar, Milli Savunma Bakanımız Yaşar Güler, Genelkurmay Başkanımız Orgeneral Selçuk Bayraktaroğlu ve MİT Başkanımız İbrahim Kalın’ın, Libya Ulusal Ordusu Genel Komutanı Mareşal - Republic of Türkiye Ministry of Foreign Affairs",
@@ -555,32 +555,11 @@
     "ozet": "TeoTronico: 53 parmaklı robot piyanist insan müzisyenlere meydan okuyor Euronews.com"
    },
    {
-    "baslik": "Mühendislik Fakültesi 50. Yıl Kaynak Eğitim Merkezi Açıldı - PAU HABER",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPU01SWE8xNkRtS2prZTNvVGtpZHVENzZqbGFnVVl5TlM0R1NmdmsxdXpHbkY5UEFwNmpkRDBPT3M4alFTZ0dlU1RlNnJBV3k3aEQxNmdrd1pmZFRXZTJ2UVh2bXY2REY4QWFSYXZTU1A1NmdDdVZ6QnBrcVVmYVdpZnEwRmN5YXRaNWhKNU1wUXZWZw?oc=5",
-    "kaynak": "PAU HABER",
-    "tarih": "Fri, 27 Nov 2026 08:00:00 GMT",
-    "ozet": "Mühendislik Fakültesi 50. Yıl Kaynak Eğitim Merkezi Açıldı PAU HABER"
-   },
-   {
-    "baslik": "Japon Otomotiv Üreticileri Çinli Rakiplerine Karşı İş Birliğine Gidiyor - https://perspektif.eu/",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdjBoS0szZlpnRDlHa2p0MzBXU0hHZmxfdEg3dHN4WHFGQWlxVnI5M0hXcVZOcWZPTjdwTW1KY3lEclRsaV94Qjl4Zk53OGFlQjJHWTFrLUxuRldiYjhjYUI0dU50RFNxZVg2cTV1MEJnVXJsVU5FT05XSmpjdEE4MWhOOXJ6TUZhVk8zeGJvVFhNbHVQMmtvQTRaWHZKNU42QnNNVmtLRQ?oc=5",
-    "kaynak": "https://perspektif.eu/",
-    "tarih": "Fri, 27 Nov 2026 13:46:56 GMT",
-    "ozet": "Japon Otomotiv Üreticileri Çinli Rakiplerine Karşı İş Birliğine Gidiyor https://perspektif.eu/"
-   },
-   {
     "baslik": "Volvo fabrikalarında insansı robot dönemi başlıyor - NTV Haber",
     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUm5QVTNhQmVrNjFWV0N2YVNYNl8yZXFoenhqV2VEYl9uN3pqeWVKbjlaTmdaOFVqMVBRNDFNbXRuN0VBUXhGZC1PRUdzUk1HcGpZZ3d5Zmx6QVFjZWdVVWlDZUdRZjRPVm5kTHVEQmpQcnp4OGV1Q1ZDY0VteEFMRTl0T0I2ZkJQODlnZU9BcjNvdkZP?oc=5",
     "kaynak": "NTV Haber",
     "tarih": "Sat, 28 Nov 2026 17:02:18 GMT",
     "ozet": "Volvo fabrikalarında insansı robot dönemi başlıyor NTV Haber"
-   },
-   {
-    "baslik": "Dünya Madenciler Günü'ne Özel Panel: Sürdürülebilir Madencilikte Teknoloji, Enerji ve Atık Yönetimi - Gümüşhane Üniversitesi",
-    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQTFiR0RBRnBfek5VbDNILU9JNWNQRDZoa2VZNU11dGs4ZDNRcjIzMG1SZk03Um53eWtsYXFwcFZkRTlsQkR0ZTJXS29tWGNzTkpaeFF0b0kyX2w4Vm10QWtKYUIwVmVKUTkzb0ZnT2QtdEVWNk93Ry1qZmxxMW5qZk9BTnN0NXBWNFU4UGNYTGdSQzRWd1ZPX0U4TlF4ZGpyY09vUmo4QXlIa2MzUVUwbmxpSmthaEZjVGUxMHN6RVFVeHllZV9ma0ktR1FUMXNDX3N3?oc=5",
-    "kaynak": "Gümüşhane Üniversitesi",
-    "tarih": "Thu, 26 Nov 2026 12:52:55 GMT",
-    "ozet": "Dünya Madenciler Günü'ne Özel Panel: Sürdürülebilir Madencilikte Teknoloji, Enerji ve Atık Yönetimi Gümüşhane Üniversitesi"
    },
    {
     "baslik": "APEC görüşmelerinin otomotiv sektörüne etkisi - Bloomberght",
@@ -590,11 +569,32 @@
     "ozet": "APEC görüşmelerinin otomotiv sektörüne etkisi Bloomberght"
    },
    {
-    "baslik": "Dünyanın en değerli otomotiv şirketleri sıralandı: Listede 2 Türk devi var - CNBC-e",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSmRRVW91bmhGU2ZHOFVJNjBaWGtUVHdrT0R1Y2I1eU9RQnpPSFdLai0yNmlTZzYwaFpKakY1TGRfR2I0Tm4ySjlyVlEwM29JTHR6ckprRllhQVJLQ2RJRnFpdWdrRjVSMkcxNF83d3RCTVl2T0cybmpZaEZNTnlhZXVMQUs0TVVvTkFQOERlV0VxUzdhUVdWYjZRRnBVVXJmTjFYVFdhWGxzdF9CblpZRg?oc=5",
-    "kaynak": "CNBC-e",
-    "tarih": "Sat, 28 Nov 2026 08:00:00 GMT",
-    "ozet": "Dünyanın en değerli otomotiv şirketleri sıralandı: Listede 2 Türk devi var CNBC-e"
+    "baslik": "Bakan Bayraktar \"Yüzyılın Gençliği: Enerji\" programında konuştu - Hürriyet",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObV94THNHNVBsTUdySTRGN1lXd0ZwSmNoWGZYOW5QdFBwbk0xNEhOVHhHYmc5NFQzQlNKS3h6RTB1OTQ1dWVoYlNzeFU0S1FYRWQ5MkhYbHBmT0tCczBWLVBuZVFZT2lGNXN4cXRvTGhKZlFUUzloVXNNM21BTkVsNGJ2Y00wWFdmaW94MkR0bzZ3M0Q5QXAzYnNXZ3FqdU92RkRoNnlUNA?oc=5",
+    "kaynak": "Hürriyet",
+    "tarih": "Sat, 28 Nov 2026 16:22:46 GMT",
+    "ozet": "Bakan Bayraktar \"Yüzyılın Gençliği: Enerji\" programında konuştu Hürriyet"
+   },
+   {
+    "baslik": "Garsonların yeni mesai arkadaşı yapay zekalı yerli robot iş başında - Anadolu Ajansı",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNN213RGNBLXJ3VHVrN2E2a05GRDUtNlR6NkUzZW9PV1JHeXMyYThrQ1pQbGVzVGxLVzRCLUl0bXU5eGtzUTVyT21sV1RCWWdvWjlkbDh6RkR5VDMydU84UHB2M0lRaFpCREI5UEZSYnhJVGJTU3RjTzlDSEVOcVBzRXI1YjZqcUt6eUJyQ1daQ0QwMjVyRjN1X1duZndzVkIxZVJGSkphV2s5cTJ5ZnZXeldPdWhPOEk?oc=5",
+    "kaynak": "Anadolu Ajansı",
+    "tarih": "Sat, 28 Nov 2026 08:38:38 GMT",
+    "ozet": "Garsonların yeni mesai arkadaşı yapay zekalı yerli robot iş başında Anadolu Ajansı"
+   },
+   {
+    "baslik": "Ukrayna ve Rusya arasında karşılıklı saldırılar: 7 kişi öldü - Euronews.com",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVWpMWktPR0Z5Ym5hMkwwSEZtVUx5cnJTNzNXVFE2Yy10TEdFSG9TV25OVkgyMmhSdWZXRmV1UHlNQ1NZS01GMGxYTHFxRlRZdGJRQ0NiWkNtQ2hoLXo0Q3BYdzU5d09zMnFSbXo1ZVBSazNpVTdlVlEzVXQ2cjJiSDV2YTkzdVZEeTlZUnpHM0JMdnhvRng1bVJrc2FVLThTUFFZSTZLbkZrTTRvSVlDNA?oc=5",
+    "kaynak": "Euronews.com",
+    "tarih": "Wed, 25 Nov 2026 19:20:11 GMT",
+    "ozet": "Ukrayna ve Rusya arasında karşılıklı saldırılar: 7 kişi öldü Euronews.com"
+   },
+   {
+    "baslik": "Otomotiv devi zor durumda, üretime ara veriyor - NTV Haber",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTWNTX1FTeFBNRi1OMjNmQzdkazhfTGYtMmZpTU0tY3ZET0dlcDFKNmZOVlk2MDlvWmplQXZJdGtGMU9fM2JlV0VKelFjRkN2VW9TTlVaVkRyc1pJQjRKengyWjIyV2RONkxCODd5V1VBc0RaWFpfMTE5YU1DVUM1c2YtT3Z4TUVEeTlzQXpn?oc=5",
+    "kaynak": "NTV Haber",
+    "tarih": "Fri, 27 Nov 2026 04:55:38 GMT",
+    "ozet": "Otomotiv devi zor durumda, üretime ara veriyor NTV Haber"
    }
   ],
   "sosyal-medya": [
@@ -641,13 +641,6 @@
     "ozet": "Sadıkoğlu’nun Instagram hesabı askıya alındı: “Seçim böyle kazanılmaz” Kıbrıs Gazetesi"
    },
    {
-    "baslik": "YouTube Recap 2026 nasıl bakılır? Yıllık izleme özeti yayında - Haberci TV",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNblEwQmptZ2VzNW1QR3pydnZaaXIzWDEyQnRUVTdZNnJZMWlGNkcwR0dkelpuNW5QUWVPQ1owX052R0tPNlRDV0dhc3pNejR2TzF5S3daeEZQVkFwOEsxd1BRV2FicFR3OW53dkdzVGNfZm55cDEwYXQ2RFFJQjNfOVJsbEVfd2ppS2JnQjRsMWFJZ0k?oc=5",
-    "kaynak": "Haberci TV",
-    "tarih": "Tue, 01 Dec 2026 17:22:00 GMT",
-    "ozet": "YouTube Recap 2026 nasıl bakılır? Yıllık izleme özeti yayında Haberci TV"
-   },
-   {
     "baslik": "İlayda Nur Can ile Günün Manşetleri saat 19:00’da YouTube kanalında… #antalya #gündem #manşet - Akdeniz Gerçek",
     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9OWWF2clB5UjVMODhzN0dqVldSSnpNM2llYmhDNXM2ODZWMnE0SWRSMkdLckd0ZDkyelFCalJja2JYUF9uN1UydGJLVWhKM1lpY1hsVGtuRFFYclJ1cHFNWUpybzBLTUFxTTVaaXJVbTU?oc=5",
     "kaynak": "Akdeniz Gerçek",
@@ -660,6 +653,13 @@
     "kaynak": "Gazete Oksijen",
     "tarih": "Tue, 01 Dec 2026 12:42:00 GMT",
     "ozet": "Cumhurbaşkanı Erdoğan: İtibar cellatlarının sosyal medya mahkemelerinde adalet tecelli etmez Gazete Oksijen"
+   },
+   {
+    "baslik": "YouTube Recap 2026 nasıl bakılır? Yıllık izleme özeti yayında - Haberci TV",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNblEwQmptZ2VzNW1QR3pydnZaaXIzWDEyQnRUVTdZNnJZMWlGNkcwR0dkelpuNW5QUWVPQ1owX052R0tPNlRDV0dhc3pNejR2TzF5S3daeEZQVkFwOEsxd1BRV2FicFR3OW53dkdzVGNfZm55cDEwYXQ2RFFJQjNfOVJsbEVfd2ppS2JnQjRsMWFJZ0k?oc=5",
+    "kaynak": "Haberci TV",
+    "tarih": "Tue, 01 Dec 2026 17:22:00 GMT",
+    "ozet": "YouTube Recap 2026 nasıl bakılır? Yıllık izleme özeti yayında Haberci TV"
    },
    {
     "baslik": "Instagram'da sahte hesap temizliği sonrası takipçi sıralaması! İşte en çok takip edilen 20 Türk ünlü: Zirvede 21 milyonluk fark - gdh dijital",
@@ -692,6 +692,13 @@
     "ozet": "Spotify yıllık özeti ne zaman açıklanacak? 2026 Spotify Wrapped yayınlandı mı? Cumhuriyet"
    },
    {
+    "baslik": "Spotify Türkiye’de sesli kitap hizmetini kullanıma sundu - Edebiyat Haber",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeld4b19uc3BxTHFQajNJMmdlM3RpUlFkdlNvQ2V4Mi11UnVfTHFYSUYtejh3aDQxSjh1RGxQZzRrem5kaEZVdXNUSkhVOFNpQi1NbzlLUklEdWFXX1lwUWRuQWR3aDE3ckp6SVcxcFpxWDVUT29qSVBJdHVxMkk1b3Nic2J6ZkdyMS1ram5HWQ?oc=5",
+    "kaynak": "Edebiyat Haber",
+    "tarih": "Wed, 02 Dec 2026 00:53:00 GMT",
+    "ozet": "Spotify Türkiye’de sesli kitap hizmetini kullanıma sundu Edebiyat Haber"
+   },
+   {
     "baslik": "Spotify’ı beklerken YouTube geldi: Yıl sonu özeti yayında - MediaCat",
     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMTdXeGczZEpsaldVS0pKMzNmeGp1T0hEd1FRSWNTZVZKR3pCTUI0anZYR29HZ205a1p1bW9CTE5QczEwUmJ6NHJuYk1iQWZ6YVZOdkQwQjFuaGxKRzNrdm1hUUJVaW5Wdnpnd0hpbS1nRHNwVVdva282UVBYT3c1Rl9uSQ?oc=5",
     "kaynak": "MediaCat",
@@ -713,13 +720,6 @@
     "ozet": "SPOTIFY WRAPPED 2026 ÇIKTI MI? Spotify yıllık özeti ne zaman açıklanacak, Spotify Wrapped 2026 yayınlandı mı? Habertürk"
    },
    {
-    "baslik": "Spotify Wrapped 2026 ne zaman çıkacak? Wrapped için beklenen tarih yaklaşıyor - Galeri - Yaşam - Sabah",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQT2xuRW85OGx0M2VEbHFWQ1h3dG1mYmhwczNqQjFSb0ZHZmI2czZrVXBMQkJhdzJBOE15Tk5XT1dvc2JwZXJlNnNadFNpQmI4VzF0NnNBejVaNjhIT1FpTGhoVWQ3Rmk1a2piWHJOZHc1YkNrcHZPcEN3VGNXcUFCai1nVEdMM1ZQa2UyaXVRRkp2bWZqRl9hTXRwUnVyaWdmTkNRazQtdldrSDRCRWNSejJBcGtDOUo1N1pR?oc=5",
-    "kaynak": "Sabah",
-    "tarih": "Tue, 01 Dec 2026 03:50:00 GMT",
-    "ozet": "Spotify Wrapped 2026 ne zaman çıkacak? Wrapped için beklenen tarih yaklaşıyor - Galeri - Yaşam Sabah"
-   },
-   {
     "baslik": "John Legend, Pharrell Williams’ın prodüktörlüğünü üstlendiği yeni albümü « Muse »ü Olympia’da tanıtıyor - Sortir à Paris",
     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOdDdWRzJ4M2lCWWMxd2dpQThjcVR2VGV3ZWRqT29mNlF2cm8ybFoxcHYzNjZ3TEwtNmRTZEo2X0VxUFhsbkp4NkJWTjZSWDJXSTRWZGozTVRqN3dVNUhDT1hQQ1RjNlBvMU8xMG5DVXE2bEY5OXhxc1h2SVdxaWVXcmR6cmhXRmlQUnh5aElTOU5Neml0RV85NWhOSVh2eVNZd3Fsc256N0xBNmU4c2Qxb3Y4QlBISjZ6dktsQXQzQTNUQ2h5OWRhaFpoM2JPNVJlaDloSldSbHQzdGNFQ0Q5R2lxOU1jOEE?oc=5",
     "kaynak": "Sortir à Paris",
@@ -727,34 +727,34 @@
     "ozet": "John Legend, Pharrell Williams’ın prodüktörlüğünü üstlendiği yeni albümü « Muse »ü Olympia’da tanıtıyor Sortir à Paris"
    },
    {
+    "baslik": "Spotify Wrapped 2026 ne zaman çıkacak? Wrapped için beklenen tarih yaklaşıyor - Galeri - Yaşam - Sabah",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQT2xuRW85OGx0M2VEbHFWQ1h3dG1mYmhwczNqQjFSb0ZHZmI2czZrVXBMQkJhdzJBOE15Tk5XT1dvc2JwZXJlNnNadFNpQmI4VzF0NnNBejVaNjhIT1FpTGhoVWQ3Rmk1a2piWHJOZHc1YkNrcHZPcEN3VGNXcUFCai1nVEdMM1ZQa2UyaXVRRkp2bWZqRl9hTXRwUnVyaWdmTkNRazQtdldrSDRCRWNSejJBcGtDOUo1N1pR?oc=5",
+    "kaynak": "Sabah",
+    "tarih": "Tue, 01 Dec 2026 03:50:00 GMT",
+    "ozet": "Spotify Wrapped 2026 ne zaman çıkacak? Wrapped için beklenen tarih yaklaşıyor - Galeri - Yaşam Sabah"
+   },
+   {
     "baslik": "Spotify 2026 Özeti ne zaman çıkacak, nasıl bakılır - Pasquale Pillitteri",
     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONGZuUndYUF9sSElUZHZabDQ2YktmMXdPLVh3ZFpWTENFY2ZfUVVIU3ZZMk9ycjNwRnQzUTdpRkJrZ1F6cGRyZENIVnRUb2RWUzRGWE0wSXNNWHhFUHZfdTBaX1BtUll5dTZpVGoxZ2NZcHdXVjRnclNaeWd0SXRnUy1PZ29zdw?oc=5",
     "kaynak": "Pasquale Pillitteri",
     "tarih": "Tue, 01 Dec 2026 16:23:51 GMT",
     "ozet": "Spotify 2026 Özeti ne zaman çıkacak, nasıl bakılır Pasquale Pillitteri"
-   },
-   {
-    "baslik": "Antalya Barosu'ndan 100. yıla özel konser! - Antalya Ekspres",
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4xNVJvbVNZLVRSZzh0OVFtcDhXWGZuN3lOcnRtTDV2YlVDWHRtaGh6VTg5QXBtLXBwd2RfdGVFYUo4aWZyYXZzLWFYb1p4VU5wUWRPanBXM0V0U2xfMGJ3UDFCbnBDUDZtQVZGZkFtVEdfQTA5OGNiV3k0S0M0Zw?oc=5",
-    "kaynak": "Antalya Ekspres",
-    "tarih": "Tue, 01 Dec 2026 11:23:00 GMT",
-    "ozet": "Antalya Barosu'ndan 100. yıla özel konser! Antalya Ekspres"
    }
   ],
   "edebiyat": [
-   {
-    "baslik": "Bahçelievler Kitap Fuarı Bir Milyon Kitapla Kapılarını Açtı - Bahçelievler Belediyesi",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcVlfdklrakZScld5RVRMeFdHbVAtTDFBcDZuVDhvOEtCTnk0Q1VnaDZPSDVFdEJDM2FnRGduMWY0cjJhMm1XTlA5UzVnbW5ZV3BPUFpzZzV3c0NGYXBBYWRqNGoyZkJodnF6MjZhZF9nX29kSFV6X2RVNkRVZm9hWGktN05ENGpkaGpma0dONnpDM1ZIOWUxcUZRZFdhY2NW?oc=5",
-    "kaynak": "Bahçelievler Belediyesi",
-    "tarih": "Mon, 30 Nov 2026 12:34:46 GMT",
-    "ozet": "Bahçelievler Kitap Fuarı Bir Milyon Kitapla Kapılarını Açtı Bahçelievler Belediyesi"
-   },
    {
     "baslik": "Uygur şair Aziz İsa Elkün’e Milano’da edebiyat ödülü - Hürriyet",
     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTWZCUW8yQVRWTDhFaUNaVGQyRVNrcFc1TXNDcmMyOWJsRWhSc2JmYXhlb1kyNzk0aHB4d1NvUmZDVkxULS1KTVF5TDFkMEpHNFI1YzI2Z01Da0N0NTdrUjlOQ25ncXM5M0xOUjZGNVVUeHRwV1d3N21YOWpFTl9IQjdNbnlCejlXMUZRVW1CclVZYXRraFJZZmhuYw?oc=5",
     "kaynak": "Hürriyet",
     "tarih": "Mon, 30 Nov 2026 07:47:43 GMT",
     "ozet": "Uygur şair Aziz İsa Elkün’e Milano’da edebiyat ödülü Hürriyet"
+   },
+   {
+    "baslik": "Bahçelievler Kitap Fuarı Bir Milyon Kitapla Kapılarını Açtı - Bahçelievler Belediyesi",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcVlfdklrakZScld5RVRMeFdHbVAtTDFBcDZuVDhvOEtCTnk0Q1VnaDZPSDVFdEJDM2FnRGduMWY0cjJhMm1XTlA5UzVnbW5ZV3BPUFpzZzV3c0NGYXBBYWRqNGoyZkJodnF6MjZhZF9nX29kSFV6X2RVNkRVZm9hWGktN05ENGpkaGpma0dONnpDM1ZIOWUxcUZRZFdhY2NW?oc=5",
+    "kaynak": "Bahçelievler Belediyesi",
+    "tarih": "Mon, 30 Nov 2026 12:34:46 GMT",
+    "ozet": "Bahçelievler Kitap Fuarı Bir Milyon Kitapla Kapılarını Açtı Bahçelievler Belediyesi"
    },
    {
     "baslik": "Bir Yazar Adayına Mektuplar: 34 Düşten Öte, Gerçeklik Duygusu | Feridun Andaç - Edebiyat Haber",
@@ -792,13 +792,6 @@
     "ozet": "10 ülkeden 22 yazar Nilüfer’de buluştu Evrensel"
    },
    {
-    "baslik": "14. Burdur Kitap Fuarı, cuma günü kapılarını açıyor - Anka Haber",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQR1VQdzdRalB1N2pjWmxHVnoyZU9xTXNpNk9keW93TEhnaDhtSi00R3M1VmhtWC1lQjFqcGl5TW5YeUtwNmwxUHZJczN2TFZaVGYzdV81VjY1SVE0YWR5QjZiSWZ4c1owUzBzV1l5OVZRUVpfcXROMTE0S2VHSVg2eUJmWmt5cEoyNEtPR0RkTQ?oc=5",
-    "kaynak": "Anka Haber",
-    "tarih": "Tue, 01 Dec 2026 12:11:24 GMT",
-    "ozet": "14. Burdur Kitap Fuarı, cuma günü kapılarını açıyor Anka Haber"
-   },
-   {
     "baslik": "10 ülkeden 22 yazar katıldı: Dünya edebiyatı Nilüfer’de buluştu - BirGün Gazetesi",
     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOXd3M0ZiVWhEel9PWEtYNEl0SDVBWGgxM0ZaUFo2Vnl2Ym1XYjdXOGZCOF9CWjUtTHR6OV9jUlVlOElQNG5Yc1ppOWtDV3JRQnMwamdFaGZiaHN1R2REUGp4LVd5UXprZ25FT2dJQWtEZEc5SUtoQzByNlFRWUFlVmUwSnJfdzM3NVRmUURNdUlPcFg0QnRrN0pYYWthQQ?oc=5",
     "kaynak": "BirGün Gazetesi",
@@ -811,6 +804,13 @@
     "kaynak": "T.C. Fatih Belediyesi",
     "tarih": "Mon, 30 Nov 2026 19:01:58 GMT",
     "ozet": "“Ben Okuyorum, İstanbul Okuyor” Projesi Kapsamında Eminönü'nde Düzenlenen Fatih Kitap Fuarı, Vali Gül ve Başkan Turan'ın Katılımıyla Açıldı T.C. Fatih Belediyesi"
+   },
+   {
+    "baslik": "Suriyeli Yazar jekar Khourchid, 2026 Yılı Stockholm Arap Kültürü Ödülü’ne Layık Görüldü - سانا",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1WeGhJS1dCNGo5XzU0djRKcG5PeFp0cy13akJpVzBoenVZWkNUNGQtcjg3UTY2WmREZHRxaF9GQXN3MFBEV1FNVmlMaw?oc=5",
+    "kaynak": "سانا",
+    "tarih": "Tue, 01 Dec 2026 08:20:00 GMT",
+    "ozet": "Suriyeli Yazar jekar Khourchid, 2026 Yılı Stockholm Arap Kültürü Ödülü’ne Layık Görüldü سانا"
    }
   ],
   "haber": [
@@ -857,13 +857,6 @@
     "ozet": "SON DAKİKA HABERİ! ABD Başkanı Donald Trump: Türkiye'ye F-35'leri vereceğiz Milliyet"
    },
    {
-    "baslik": "Ziraat Türkiye Kupası'nda Corendon Alanyaspor üst tura yükseldi - DHA | Demirören Haber Ajansı",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNY0JPNnBaUU1YM0JoLXgwN2JZbXZ3ZVJqcEQ0WmNBMXFnV1FpNkVMd1RuYjgtUkRDbTJWbGhCUTFvMjhmNVY5b1g0TXpmLTJVWmZ4WmRFOUxMXy1ROWRzdFVXQWc3ZUs4OHBZVWxxYXNnUnhXeWg5NnpOTndUUTRHMEY1NUs0Qzh1enRlVTVjTV9acGNIci1JNGlqc2NHa1hoVEpVWA?oc=5",
-    "kaynak": "DHA | Demirören Haber Ajansı",
-    "tarih": "Tue, 01 Dec 2026 19:00:08 GMT",
-    "ozet": "Ziraat Türkiye Kupası'nda Corendon Alanyaspor üst tura yükseldi DHA | Demirören Haber Ajansı"
-   },
-   {
     "baslik": "Son dakika... Sibirya soğukları geldi: İstanbul'a mevsimin ilk karı düştü - Cumhuriyet",
     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNV3MyRUZOekVhbWFqeTRad094N3M2dkZUSkdFdWNNdUJZOHFkUUNBZV9QV2hKUzY4UnYyQldwVTRudGxVWl8zNXh1cVlzX01XY1VmUnlFb29sTDFFc3dRQ1YyLUxrdGEyN3lIQlE2bmdadk9uOExyS2g4S0JCMHY0Z2dUcWMwMWhtc09zRlRNdkVsM1JGOVU2Y2V1aExIZER3NkQ3bGl6VzRXMkxldFNXb0dLa0pHZw?oc=5",
     "kaynak": "Cumhuriyet",
@@ -871,18 +864,25 @@
     "ozet": "Son dakika... Sibirya soğukları geldi: İstanbul'a mevsimin ilk karı düştü Cumhuriyet"
    },
    {
+    "baslik": "İş dünyasından büyüme yorumları - Bloomberght",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1Ob2hwNGNYZTQ5WjhVMGNGY09tS2JDZnBDeE9TRXE1MzBSTWhIMDNRZTB5dlk4RDZTRHkwZk1ZTmhOQWNEZVhlY2hkcExVdUtzZWp6YURPR0stMlZkZF9EbjBpQTN2TG1TSEgwTm1FM29vUHdDMnc?oc=5",
+    "kaynak": "Bloomberght",
+    "tarih": "Tue, 01 Dec 2026 11:41:55 GMT",
+    "ozet": "İş dünyasından büyüme yorumları Bloomberght"
+   },
+   {
+    "baslik": "Son Dakika Gelişmesi! ABD Başkanı Trump: “Olacak olan şey şu, Türkiye’ye F-35’leri vereceğiz” - Canlı Gaste",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdHJZSk4xNUI3dnB3OGZHSW9sYWZCRWxqN0JYMHRPd1kxUVRJbHBCVGFIVVRCY0xBc3RSd21DQ0JXSE9WWVFjOHIzYXBVcEp5d280S3NJdnJVQ2NHeDRoOGN5T1MyQVg0RmM2ZHpiemZUaEc4alJXSWhZbjBzbmVudGRnWEhoTFhZZ244ejhpRWdUSW9GUV9KV2xVSFlzenhhdktSYw?oc=5",
+    "kaynak": "Canlı Gaste",
+    "tarih": "Tue, 01 Dec 2026 16:28:00 GMT",
+    "ozet": "Son Dakika Gelişmesi! ABD Başkanı Trump: “Olacak olan şey şu, Türkiye’ye F-35’leri vereceğiz” Canlı Gaste"
+   },
+   {
     "baslik": "Türkiye ile Bulgaristan'dan yeni sınır kapısı adımı - TRT Haber",
     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdVkwV2JOWXR2cnN6ajJ6UXRNc21KX3h5dmhIS0ZXRDRYRXR1dWQzV0h1cEtscDV1dFFMV2lkMjhqVHk1Qkk1QU92ajFvUU9ySXZPVmNseDhEUUQzVUhPdEc4cUtqSlBDTmxWOS1mZW9WQmtXTkp2bFN2X3FBbl9PRmlIc2docVRyTi1HODRpQUp4UGg2YTNwTzNYTXhXRENET3c?oc=5",
     "kaynak": "TRT Haber",
     "tarih": "Tue, 01 Dec 2026 12:26:00 GMT",
     "ozet": "Türkiye ile Bulgaristan'dan yeni sınır kapısı adımı TRT Haber"
-   },
-   {
-    "baslik": "Moldova Cumhurbaşkanı Sandu'dan Türkiye ile iş birliği mesajı - Hürriyet",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTmZ1STJteXA2S1pBalI2VHV2QnM2WkMxVVdTRksteWl6a0hnZFl6ZDFGOUZKWGFVMmY4Q3hzRFIzUjNjVUEyWDZoWE1YQlVUbmNLZ0FlbVJjd0pzLTZBOW9mRmlzR2JUbVJ2U1hXWkQzVHZrenJxVlljUWlyOV9EaGYxMjdoaC1MeDBTS2prMkpoNUZtQk5jcGk2SnlyNUU5aU83SjBTRQ?oc=5",
-    "kaynak": "Hürriyet",
-    "tarih": "Tue, 01 Dec 2026 08:24:02 GMT",
-    "ozet": "Moldova Cumhurbaşkanı Sandu'dan Türkiye ile iş birliği mesajı Hürriyet"
    }
   ]
  }

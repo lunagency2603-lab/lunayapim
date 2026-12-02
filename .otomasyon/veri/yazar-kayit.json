@@ -2,181 +2,6 @@
  {
   "olay": "tur",
   "tur": "konu",
-  "aday": 21,
-  "anahtar": {
-   "var": true,
-   "uzunluk": 108,
-   "bicim": true,
-   "kaynak": "ortam"
-  },
-  "model": "claude-sonnet-4-5",
-  "zaman": "2026-11-10 23:18"
- },
- {
-  "olay": "api_hatasi",
-  "tur": "konu",
-  "baslik": "kerem aktürkoğlu",
-  "kod": 400,
-  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CgusCFDBe74CVwDXKx1Qp\"}",
-  "zaman": "2026-11-10 23:19"
- },
- {
-  "olay": "tur",
-  "tur": "konu",
-  "aday": 21,
-  "anahtar": {
-   "var": true,
-   "uzunluk": 108,
-   "bicim": true,
-   "kaynak": "ortam"
-  },
-  "model": "claude-sonnet-4-5",
-  "zaman": "2026-11-11 00:18"
- },
- {
-  "olay": "api_hatasi",
-  "tur": "konu",
-  "baslik": "atatürk'ü anma günü",
-  "kod": 400,
-  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Cguwn5aB7sfuF1tikcbQK\"}",
-  "zaman": "2026-11-11 00:19"
- },
- {
-  "olay": "tur",
-  "tur": "konu",
-  "aday": 21,
-  "anahtar": {
-   "var": true,
-   "uzunluk": 108,
-   "bicim": true,
-   "kaynak": "ortam"
-  },
-  "model": "claude-sonnet-4-5",
-  "zaman": "2026-11-11 09:27"
- },
- {
-  "olay": "api_hatasi",
-  "tur": "konu",
-  "baslik": "amazon",
-  "kod": 400,
-  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CgvfccnjjyYwgm41cAten\"}",
-  "zaman": "2026-11-11 09:27"
- },
- {
-  "olay": "tur",
-  "tur": "gundem",
-  "madde": 5,
-  "anahtar": {
-   "var": true,
-   "uzunluk": 108,
-   "bicim": true,
-   "kaynak": "ortam"
-  },
-  "model": "claude-sonnet-4-5",
-  "zaman": "2026-11-11 15:52"
- },
- {
-  "olay": "api_hatasi",
-  "tur": "gundem",
-  "baslik": "Ankara'da konut fiyatları ilanda yükseldi kasada kaybetti - GAYRİMENKU",
-  "kod": 400,
-  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CgwAxBxSsiSiLUU4uH2zA\"}",
-  "zaman": "2026-11-11 15:52"
- },
- {
-  "olay": "tur",
-  "tur": "konu",
-  "aday": 21,
-  "anahtar": {
-   "var": true,
-   "uzunluk": 108,
-   "bicim": true,
-   "kaynak": "ortam"
-  },
-  "model": "claude-sonnet-4-5",
-  "zaman": "2026-11-11 15:52"
- },
- {
-  "olay": "atlandi",
-  "tur": "konu",
-  "baslik": "ikindi namazı",
-  "ayrinti": "haber başlığı hassas konu",
-  "zaman": "2026-11-11 15:52"
- },
- {
-  "olay": "api_hatasi",
-  "tur": "konu",
-  "baslik": "miras",
-  "kod": 400,
-  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CgwAz3S2jT7k14rN1CUY2\"}",
-  "zaman": "2026-11-11 15:52"
- },
- {
-  "olay": "tur",
-  "tur": "konu",
-  "aday": 21,
-  "anahtar": {
-   "var": true,
-   "uzunluk": 108,
-   "bicim": true,
-   "kaynak": "ortam"
-  },
-  "model": "claude-sonnet-4-5",
-  "zaman": "2026-11-11 20:10"
- },
- {
-  "olay": "api_hatasi",
-  "tur": "konu",
-  "baslik": "enes ünal",
-  "kod": 400,
-  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CgwWf9du2zBiZxPkDWiLE\"}",
-  "zaman": "2026-11-11 20:10"
- },
- {
-  "olay": "tur",
-  "tur": "konu",
-  "aday": 21,
-  "anahtar": {
-   "var": true,
-   "uzunluk": 108,
-   "bicim": true,
-   "kaynak": "ortam"
-  },
-  "model": "claude-sonnet-4-5",
-  "zaman": "2026-11-11 23:01"
- },
- {
-  "olay": "api_hatasi",
-  "tur": "konu",
-  "baslik": "sayısal loto sonuçları",
-  "kod": 400,
-  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CgwjiJCvjyBxZT4ffATVa\"}",
-  "zaman": "2026-11-11 23:02"
- },
- {
-  "olay": "tur",
-  "tur": "konu",
-  "aday": 21,
-  "anahtar": {
-   "var": true,
-   "uzunluk": 108,
-   "bicim": true,
-   "kaynak": "ortam"
-  },
-  "model": "claude-sonnet-4-5",
-  "zaman": "2026-11-12 03:46"
- },
- {
-  "olay": "api_hatasi",
-  "tur": "konu",
-  "baslik": "memur",
-  "kod": 400,
-  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Cgx7PfojkZ7ndRHHFYGzV\"}",
-  "zaman": "2026-11-12 03:46"
- },
- {
-  "olay": "tur",
-  "tur": "konu",
   "aday": 10,
   "anahtar": {
    "var": true,
@@ -2914,5 +2739,130 @@
   "kod": 400,
   "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Chbvk3gYWTNtpk9iAPDA3\"}",
   "zaman": "2026-12-02 03:09"
+ },
+ {
+  "olay": "tur",
+  "tur": "konu",
+  "aday": 21,
+  "anahtar": {
+   "var": true,
+   "uzunluk": 108,
+   "bicim": true,
+   "kaynak": "ortam"
+  },
+  "model": "claude-sonnet-4-5",
+  "zaman": "2026-12-02 05:38"
+ },
+ {
+  "olay": "atlandi",
+  "tur": "konu",
+  "baslik": "warren buffett",
+  "ayrinti": "bağımsız kaynak 0 (<2)",
+  "zaman": "2026-12-02 05:38"
+ },
+ {
+  "olay": "atlandi",
+  "tur": "konu",
+  "baslik": "doviz",
+  "ayrinti": "bağımsız kaynak 0 (<2)",
+  "zaman": "2026-12-02 05:38"
+ },
+ {
+  "olay": "atlandi",
+  "tur": "konu",
+  "baslik": "rockets - raptors",
+  "ayrinti": "bağımsız kaynak 0 (<2)",
+  "zaman": "2026-12-02 05:38"
+ },
+ {
+  "olay": "atlandi",
+  "tur": "konu",
+  "baslik": "test",
+  "ayrinti": "bağımsız kaynak 0 (<2)",
+  "zaman": "2026-12-02 05:38"
+ },
+ {
+  "olay": "atlandi",
+  "tur": "konu",
+  "baslik": "rob run",
+  "ayrinti": "bağımsız kaynak 0 (<2)",
+  "zaman": "2026-12-02 05:39"
+ },
+ {
+  "olay": "atlandi",
+  "tur": "konu",
+  "baslik": "ergo",
+  "ayrinti": "bağımsız kaynak 0 (<2)",
+  "zaman": "2026-12-02 05:39"
+ },
+ {
+  "olay": "atlandi",
+  "tur": "konu",
+  "baslik": "travel",
+  "ayrinti": "bağımsız kaynak 0 (<2)",
+  "zaman": "2026-12-02 05:39"
+ },
+ {
+  "olay": "atlandi",
+  "tur": "konu",
+  "baslik": "eskişehir hava durumu",
+  "ayrinti": "bağımsız kaynak 0 (<2)",
+  "zaman": "2026-12-02 05:39"
+ },
+ {
+  "olay": "atlandi",
+  "tur": "konu",
+  "baslik": "jobs",
+  "ayrinti": "bağımsız kaynak 0 (<2)",
+  "zaman": "2026-12-02 05:39"
+ },
+ {
+  "olay": "atlandi",
+  "tur": "konu",
+  "baslik": "yeraltı 25 bölüm izle",
+  "ayrinti": "bağımsız kaynak 0 (<2)",
+  "zaman": "2026-12-02 05:39"
+ },
+ {
+  "olay": "atlandi",
+  "tur": "konu",
+  "baslik": "Merkez bankaları yılın son faiz kararına hazırlanıyor",
+  "ayrinti": "bağımsız kaynak 0 (<2)",
+  "zaman": "2026-12-02 05:39"
+ },
+ {
+  "olay": "atlandi",
+  "tur": "konu",
+  "baslik": "Susuz Yaz dizisi nerede çekiliyor? Yeni dizi Susuz Yaz uyarlama mı, gerçek hikaye mi?",
+  "ayrinti": "bağımsız kaynak 0 (<2)",
+  "zaman": "2026-12-02 05:39"
+ },
+ {
+  "olay": "atlandi",
+  "tur": "konu",
+  "baslik": "BJK - GS MAÇ SONUCU: Beşiktaş Galatasaray maçı kaç kaç bitti? Dev derbi nasıl sonuçlandı? İşte BJK - GS derbi maçı sonucu",
+  "ayrinti": "bağımsız kaynak 0 (<2)",
+  "zaman": "2026-12-02 05:39"
+ },
+ {
+  "olay": "atlandi",
+  "tur": "konu",
+  "baslik": "Özel Çocuklardan Gönüllere Dokunan Konser",
+  "ayrinti": "bağımsız kaynak 0 (<2)",
+  "zaman": "2026-12-02 05:39"
+ },
+ {
+  "olay": "atlandi",
+  "tur": "konu",
+  "baslik": "Google'a Gemini davası: Veliler yapay zekanın okullardan kaldırılmasını istiyor",
+  "ayrinti": "bağımsız kaynak 0 (<2)",
+  "zaman": "2026-12-02 05:39"
+ },
+ {
+  "olay": "atlandi",
+  "tur": "konu",
+  "baslik": "Siber suç operasyonlarında 368 şüpheli yakalandı",
+  "ayrinti": "bağımsız kaynak 0 (<2)",
+  "zaman": "2026-12-02 05:40"
  }
 ]
