@@ -2,41 +2,6 @@
  {
   "olay": "atlandi",
   "tur": "konu",
-  "baslik": "gta ne zaman çıkıyor",
-  "ayrinti": "bağımsız kaynak 0 (<2)",
-  "zaman": "2026-11-12 14:20"
- },
- {
-  "olay": "atlandi",
-  "tur": "konu",
-  "baslik": "exxen",
-  "ayrinti": "bağımsız kaynak 0 (<2)",
-  "zaman": "2026-11-12 14:20"
- },
- {
-  "olay": "atlandi",
-  "tur": "konu",
-  "baslik": "atatürk'ü anma günü",
-  "ayrinti": "bağımsız kaynak 0 (<2)",
-  "zaman": "2026-11-12 14:20"
- },
- {
-  "olay": "atlandi",
-  "tur": "konu",
-  "baslik": "konyaaltı belediyesi",
-  "ayrinti": "bağımsız kaynak 0 (<2)",
-  "zaman": "2026-11-12 14:21"
- },
- {
-  "olay": "atlandi",
-  "tur": "konu",
-  "baslik": "mahinur özdemir göktaş",
-  "ayrinti": "bağımsız kaynak 0 (<2)",
-  "zaman": "2026-11-12 14:21"
- },
- {
-  "olay": "atlandi",
-  "tur": "konu",
   "baslik": "michael carrick",
   "ayrinti": "bağımsız kaynak 0 (<2)",
   "zaman": "2026-11-12 14:21"
@@ -2872,5 +2837,54 @@
   "kod": 400,
   "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChdzqNKLWLRitYQQoemUe\"}",
   "zaman": "2026-12-03 05:24"
+ },
+ {
+  "olay": "tur",
+  "tur": "gundem",
+  "madde": 5,
+  "anahtar": {
+   "var": true,
+   "uzunluk": 108,
+   "bicim": true,
+   "kaynak": "ortam"
+  },
+  "model": "claude-sonnet-4-5",
+  "zaman": "2026-12-03 08:25"
+ },
+ {
+  "olay": "api_hatasi",
+  "tur": "gundem",
+  "baslik": "Emlak Konut GYO, İstanbul Esenler'de yeni konut projesi için ihaleye ç",
+  "kod": 400,
+  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CheEhYTC9EUStJcWNDQva\"}",
+  "zaman": "2026-12-03 08:25"
+ },
+ {
+  "olay": "tur",
+  "tur": "konu",
+  "aday": 21,
+  "anahtar": {
+   "var": true,
+   "uzunluk": 108,
+   "bicim": true,
+   "kaynak": "ortam"
+  },
+  "model": "claude-sonnet-4-5",
+  "zaman": "2026-12-03 08:26"
+ },
+ {
+  "olay": "atlandi",
+  "tur": "konu",
+  "baslik": "spurs - raptors",
+  "ayrinti": "bağımsız kaynak 0 (<2)",
+  "zaman": "2026-12-03 08:26"
+ },
+ {
+  "olay": "api_hatasi",
+  "tur": "konu",
+  "baslik": "kahramanmaraş hava durumu",
+  "kod": 400,
+  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CheEj1e6FWDoeRLuK8kyW\"}",
+  "zaman": "2026-12-03 08:26"
  }
 ]
