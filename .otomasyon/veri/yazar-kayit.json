@@ -2,20 +2,6 @@
  {
   "olay": "atlandi",
   "tur": "konu",
-  "baslik": "fiyat",
-  "ayrinti": "bağımsız kaynak 0 (<2)",
-  "zaman": "2026-11-12 14:19"
- },
- {
-  "olay": "atlandi",
-  "tur": "konu",
-  "baslik": "sercan sayal",
-  "ayrinti": "bağımsız kaynak 0 (<2)",
-  "zaman": "2026-11-12 14:20"
- },
- {
-  "olay": "atlandi",
-  "tur": "konu",
   "baslik": "gta ne zaman çıkıyor",
   "ayrinti": "bağımsız kaynak 0 (<2)",
   "zaman": "2026-11-12 14:20"
@@ -2865,5 +2851,26 @@
   "kod": 400,
   "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChcqDATtXc6YAf3G68RcL\"}",
   "zaman": "2026-12-02 14:37"
+ },
+ {
+  "olay": "tur",
+  "tur": "konu",
+  "aday": 21,
+  "anahtar": {
+   "var": true,
+   "uzunluk": 108,
+   "bicim": true,
+   "kaynak": "ortam"
+  },
+  "model": "claude-sonnet-4-5",
+  "zaman": "2026-12-03 05:24"
+ },
+ {
+  "olay": "api_hatasi",
+  "tur": "konu",
+  "baslik": "schools",
+  "kod": 400,
+  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChdzqNKLWLRitYQQoemUe\"}",
+  "zaman": "2026-12-03 05:24"
  }
 ]
