@@ -1,25 +1,5 @@
 [
  {
-  "olay": "tur",
-  "tur": "konu",
-  "aday": 21,
-  "anahtar": {
-   "var": true,
-   "uzunluk": 108,
-   "bicim": true,
-   "kaynak": "ortam"
-  },
-  "model": "claude-sonnet-4-5",
-  "zaman": "2026-11-12 23:40"
- },
- {
-  "olay": "atlandi",
-  "tur": "konu",
-  "baslik": "a haber canlı",
-  "ayrinti": "bağımsız kaynak 1 (<2)",
-  "zaman": "2026-11-12 23:40"
- },
- {
   "olay": "api_hatasi",
   "tur": "konu",
   "baslik": "sevdiğim sensin 24 bölüm izle",
@@ -2893,5 +2873,26 @@
   "kod": 400,
   "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChgC6zUfGUVWMqJyRfg9c\"}",
   "zaman": "2026-12-04 09:13"
+ },
+ {
+  "olay": "tur",
+  "tur": "konu",
+  "aday": 21,
+  "anahtar": {
+   "var": true,
+   "uzunluk": 108,
+   "bicim": true,
+   "kaynak": "ortam"
+  },
+  "model": "claude-sonnet-4-5",
+  "zaman": "2026-12-04 17:54"
+ },
+ {
+  "olay": "api_hatasi",
+  "tur": "konu",
+  "baslik": "türkiye",
+  "kod": 400,
+  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChgsstN6t24L1JJ8tExzU\"}",
+  "zaman": "2026-12-04 17:54"
  }
 ]
