@@ -1,34 +1,5 @@
 [
  {
-  "olay": "api_hatasi",
-  "tur": "konu",
-  "baslik": "malatya",
-  "kod": 400,
-  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ch1W1oWAmDzxQNvM9WK9W\"}",
-  "zaman": "2026-11-13 22:44"
- },
- {
-  "olay": "tur",
-  "tur": "konu",
-  "aday": 20,
-  "anahtar": {
-   "var": true,
-   "uzunluk": 108,
-   "bicim": true,
-   "kaynak": "ortam"
-  },
-  "model": "claude-sonnet-4-5",
-  "zaman": "2026-11-13 23:21"
- },
- {
-  "olay": "api_hatasi",
-  "tur": "konu",
-  "baslik": "almanya millî futbol takımı",
-  "kod": 400,
-  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ch1YrX25T4GptuFcy9qzW\"}",
-  "zaman": "2026-11-13 23:22"
- },
- {
   "olay": "tur",
   "tur": "konu",
   "aday": 21,
@@ -2894,5 +2865,33 @@
   "kod": 400,
   "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChikPFJZU6Jfkgf4jRLgR\"}",
   "zaman": "2026-12-05 17:37"
+ },
+ {
+  "olay": "tur",
+  "tur": "konu",
+  "aday": 15,
+  "anahtar": {
+   "var": true,
+   "uzunluk": 108,
+   "bicim": true,
+   "kaynak": "ortam"
+  },
+  "model": "claude-sonnet-4-5",
+  "zaman": "2026-12-05 21:02"
+ },
+ {
+  "olay": "atlandi",
+  "tur": "konu",
+  "baslik": "الطقس غدًا",
+  "ayrinti": "bağımsız kaynak 0 (<2)",
+  "zaman": "2026-12-05 21:02"
+ },
+ {
+  "olay": "api_hatasi",
+  "tur": "konu",
+  "baslik": "inter",
+  "kod": 400,
+  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Chj1zbZSX3CtQgjeSX5qz\"}",
+  "zaman": "2026-12-05 21:02"
  }
 ]
