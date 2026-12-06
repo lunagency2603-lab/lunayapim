@@ -1,48 +1,8 @@
 {
  "tarih": "2026-12-06",
- "tcmb": {
-  "tarih": "04.12.2026",
-  "bulten": "2026/229",
-  "kurlar": {
-   "USD": {
-    "alis": "50.8084",
-    "satis": "50.8999",
-    "efektif_alis": "50.7728",
-    "efektif_satis": "50.9763",
-    "ad": "ABD DOLARI"
-   },
-   "EUR": {
-    "alis": "54.8849",
-    "satis": "54.9838",
-    "efektif_alis": "54.8465",
-    "efektif_satis": "55.0663",
-    "ad": "EURO"
-   },
-   "GBP": {
-    "alis": "65.6076",
-    "satis": "65.9496",
-    "efektif_alis": "65.5617",
-    "efektif_satis": "66.0486",
-    "ad": "İNGİLİZ STERLİNİ"
-   },
-   "CHF": {
-    "alis": "59.4017",
-    "satis": "59.7831",
-    "efektif_alis": "59.3126",
-    "efektif_satis": "59.8728",
-    "ad": "İSVİÇRE FRANGI"
-   },
-   "JPY": {
-    "alis": "31.4794",
-    "satis": "31.6879",
-    "efektif_alis": "31.3630",
-    "efektif_satis": "31.8083",
-    "ad": "JAPON YENİ"
-   }
-  }
- },
+ "tcmb": null,
  "altin": {
-  "guncelleme": "2026-12-06 10:30:02",
+  "guncelleme": "2026-12-06 17:30:03",
   "gram-altin": {
    "ad": "Gram altın",
    "alis": "6.207,42",
@@ -80,5 +40,5 @@
    "degisim": "%0,66"
   }
  },
- "alindi": "2026-12-06 10:38"
+ "alindi": "2026-12-06 17:37"
 }
