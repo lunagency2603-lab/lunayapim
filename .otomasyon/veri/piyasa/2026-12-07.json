@@ -42,43 +42,43 @@
   }
  },
  "altin": {
-  "guncelleme": "2026-12-07 00:00:03",
+  "guncelleme": "2026-12-07 03:15:02",
   "gram-altin": {
    "ad": "Gram altın",
-   "alis": "6.207,42",
-   "satis": "6.208,45",
-   "degisim": "%0,00"
+   "alis": "6.260,60",
+   "satis": "6.261,60",
+   "degisim": "%0,86"
   },
   "ceyrek-altin": {
    "ad": "Çeyrek altın",
-   "alis": "10.204,00",
-   "satis": "10.355,00",
-   "degisim": "%1,82"
+   "alis": "10.272,00",
+   "satis": "10.423,00",
+   "degisim": "%2,49"
   },
   "yarim-altin": {
    "ad": "Yarım altın",
-   "alis": "20.408,00",
-   "satis": "20.585,00",
-   "degisim": "%1,51"
+   "alis": "20.544,00",
+   "satis": "20.719,00",
+   "degisim": "%2,17"
   },
   "tam-altin": {
    "ad": "Tam altın",
-   "alis": "40.690,00",
-   "satis": "41.138,00",
-   "degisim": "%1,82"
+   "alis": "40.963,00",
+   "satis": "41.406,00",
+   "degisim": "%2,49"
   },
   "ons": {
    "ad": "Ons altın (USD)",
-   "alis": "$3.786,94",
-   "satis": "$3.787,57",
-   "degisim": "%1,19"
+   "alis": "$3.816,89",
+   "satis": "$3.817,50",
+   "degisim": "%0,79"
   },
   "gumus": {
    "ad": "Gümüş",
-   "alis": "75,76",
-   "satis": "75,84",
-   "degisim": "%0,00"
+   "alis": "77,29",
+   "satis": "77,38",
+   "degisim": "%2,03"
   }
  },
- "alindi": "2026-12-07 00:07"
+ "alindi": "2026-12-07 03:16"
 }
