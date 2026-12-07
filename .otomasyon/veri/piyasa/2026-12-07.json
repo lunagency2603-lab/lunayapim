@@ -1,84 +1,84 @@
 {
  "tarih": "2026-12-07",
  "tcmb": {
-  "tarih": "04.12.2026",
-  "bulten": "2026/229",
+  "tarih": "07.12.2026",
+  "bulten": "2026/230",
   "kurlar": {
    "USD": {
-    "alis": "50.8084",
-    "satis": "50.8999",
-    "efektif_alis": "50.7728",
-    "efektif_satis": "50.9763",
+    "alis": "50.9287",
+    "satis": "51.0205",
+    "efektif_alis": "50.8931",
+    "efektif_satis": "51.0970",
     "ad": "ABD DOLARI"
    },
    "EUR": {
-    "alis": "54.8849",
-    "satis": "54.9838",
-    "efektif_alis": "54.8465",
-    "efektif_satis": "55.0663",
+    "alis": "55.2517",
+    "satis": "55.3512",
+    "efektif_alis": "55.2130",
+    "efektif_satis": "55.4343",
     "ad": "EURO"
    },
    "GBP": {
-    "alis": "65.6076",
-    "satis": "65.9496",
-    "efektif_alis": "65.5617",
-    "efektif_satis": "66.0486",
+    "alis": "66.0875",
+    "satis": "66.4320",
+    "efektif_alis": "66.0412",
+    "efektif_satis": "66.5317",
     "ad": "İNGİLİZ STERLİNİ"
    },
    "CHF": {
-    "alis": "59.4017",
-    "satis": "59.7831",
-    "efektif_alis": "59.3126",
-    "efektif_satis": "59.8728",
+    "alis": "59.6303",
+    "satis": "60.0131",
+    "efektif_alis": "59.5408",
+    "efektif_satis": "60.1032",
     "ad": "İSVİÇRE FRANGI"
    },
    "JPY": {
-    "alis": "31.4794",
-    "satis": "31.6879",
-    "efektif_alis": "31.3630",
-    "efektif_satis": "31.8083",
+    "alis": "31.6531",
+    "satis": "31.8627",
+    "efektif_alis": "31.5360",
+    "efektif_satis": "31.9838",
     "ad": "JAPON YENİ"
    }
   }
  },
  "altin": {
-  "guncelleme": "2026-12-07 03:15:02",
+  "guncelleme": "2026-12-07 16:30:02",
   "gram-altin": {
    "ad": "Gram altın",
-   "alis": "6.260,60",
-   "satis": "6.261,60",
-   "degisim": "%0,86"
+   "alis": "6.165,64",
+   "satis": "6.166,69",
+   "degisim": "%-0,67"
   },
   "ceyrek-altin": {
    "ad": "Çeyrek altın",
-   "alis": "10.272,00",
-   "satis": "10.423,00",
-   "degisim": "%2,49"
+   "alis": "10.109,00",
+   "satis": "10.245,00",
+   "degisim": "%0,74"
   },
   "yarim-altin": {
    "ad": "Yarım altın",
-   "alis": "20.544,00",
-   "satis": "20.719,00",
-   "degisim": "%2,17"
+   "alis": "20.217,00",
+   "satis": "20.366,00",
+   "degisim": "%0,43"
   },
   "tam-altin": {
    "ad": "Tam altın",
-   "alis": "40.963,00",
-   "satis": "41.406,00",
-   "degisim": "%2,49"
+   "alis": "40.310,00",
+   "satis": "40.670,00",
+   "degisim": "%0,66"
   },
   "ons": {
    "ad": "Ons altın (USD)",
-   "alis": "$3.816,89",
-   "satis": "$3.817,50",
-   "degisim": "%0,79"
+   "alis": "$3.758,66",
+   "satis": "$3.759,30",
+   "degisim": "%-0,75"
   },
   "gumus": {
    "ad": "Gümüş",
-   "alis": "77,29",
-   "satis": "77,38",
-   "degisim": "%2,03"
+   "alis": "74,21",
+   "satis": "74,29",
+   "degisim": "%-2,05"
   }
  },
- "alindi": "2026-12-07 03:16"
+ "alindi": "2026-12-07 16:33"
 }
