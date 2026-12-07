@@ -1,46 +1,5 @@
 [
  {
-  "olay": "tur",
-  "tur": "gundem",
-  "madde": 5,
-  "anahtar": {
-   "var": true,
-   "uzunluk": 108,
-   "bicim": true,
-   "kaynak": "ortam"
-  },
-  "model": "claude-sonnet-4-5",
-  "zaman": "2026-11-15 15:53"
- },
- {
-  "olay": "api_hatasi",
-  "tur": "gundem",
-  "baslik": "Zonguldak’ın ünlü oteli 140 milyona satışa çıktı - Turizm Aktüel",
-  "kod": 400,
-  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ch4kHcVDZqCff7XfgyMkZ\"}",
-  "zaman": "2026-11-15 15:53"
- },
- {
-  "olay": "tur",
-  "tur": "konu",
-  "aday": 21,
-  "anahtar": {
-   "var": true,
-   "uzunluk": 108,
-   "bicim": true,
-   "kaynak": "ortam"
-  },
-  "model": "claude-sonnet-4-5",
-  "zaman": "2026-11-15 15:54"
- },
- {
-  "olay": "atlandi",
-  "tur": "konu",
-  "baslik": "ikindi namazı",
-  "ayrinti": "haber başlığı hassas konu",
-  "zaman": "2026-11-15 15:54"
- },
- {
   "olay": "atlandi",
   "tur": "konu",
   "baslik": "kaza",
@@ -2900,5 +2859,47 @@
   "kod": 400,
   "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChnT6Wjp65AnD4xAFxsd6\"}",
   "zaman": "2026-12-07 16:33"
+ },
+ {
+  "olay": "tur",
+  "tur": "gundem",
+  "madde": 5,
+  "anahtar": {
+   "var": true,
+   "uzunluk": 108,
+   "bicim": true,
+   "kaynak": "ortam"
+  },
+  "model": "claude-sonnet-4-5",
+  "zaman": "2026-12-07 20:24"
+ },
+ {
+  "olay": "api_hatasi",
+  "tur": "gundem",
+  "baslik": "Hatay’da 3D yazıcıyla konut projesi! Kendi enerjisini ve suyunu üreten",
+  "kod": 400,
+  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChnkhUETLPBvsFzg694GC\"}",
+  "zaman": "2026-12-07 20:24"
+ },
+ {
+  "olay": "tur",
+  "tur": "konu",
+  "aday": 20,
+  "anahtar": {
+   "var": true,
+   "uzunluk": 108,
+   "bicim": true,
+   "kaynak": "ortam"
+  },
+  "model": "claude-sonnet-4-5",
+  "zaman": "2026-12-07 20:24"
+ },
+ {
+  "olay": "api_hatasi",
+  "tur": "konu",
+  "baslik": "erokspor - pendikspor",
+  "kod": 400,
+  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChnkjdT9TdonJUnWAzWxu\"}",
+  "zaman": "2026-12-07 20:24"
  }
 ]
