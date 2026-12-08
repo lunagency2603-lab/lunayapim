@@ -1,33 +1,5 @@
 [
  {
-  "olay": "atlandi",
-  "tur": "konu",
-  "baslik": "ömür usta fragman 8 bölüm fragmanı",
-  "ayrinti": "bağımsız kaynak 1 (<2)",
-  "zaman": "2026-11-16 01:51"
- },
- {
-  "olay": "api_hatasi",
-  "tur": "konu",
-  "baslik": "yunanistan sırbistan",
-  "kod": 400,
-  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ch5XrXTkgWvdmETr7B3ou\"}",
-  "zaman": "2026-11-16 01:51"
- },
- {
-  "olay": "tur",
-  "tur": "konu",
-  "aday": 21,
-  "anahtar": {
-   "var": true,
-   "uzunluk": 108,
-   "bicim": true,
-   "kaynak": "ortam"
-  },
-  "model": "claude-sonnet-4-5",
-  "zaman": "2026-11-16 09:33"
- },
- {
   "olay": "api_hatasi",
   "tur": "konu",
   "baslik": "ömür usta son bölüm",
@@ -2908,5 +2880,33 @@
   "kod": 400,
   "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Chpch7gmMx6dH7Yz8S8au\"}",
   "zaman": "2026-12-08 20:00"
+ },
+ {
+  "olay": "tur",
+  "tur": "konu",
+  "aday": 20,
+  "anahtar": {
+   "var": true,
+   "uzunluk": 108,
+   "bicim": true,
+   "kaynak": "ortam"
+  },
+  "model": "claude-sonnet-4-5",
+  "zaman": "2026-12-08 21:32"
+ },
+ {
+  "olay": "atlandi",
+  "tur": "konu",
+  "baslik": "kayseri",
+  "ayrinti": "hassas konu — otomatik yazılmaz",
+  "zaman": "2026-12-08 21:32"
+ },
+ {
+  "olay": "api_hatasi",
+  "tur": "konu",
+  "baslik": "villarreal",
+  "kod": 400,
+  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChpjkgqiESsgRYmFWTcZj\"}",
+  "zaman": "2026-12-08 21:32"
  }
 ]
