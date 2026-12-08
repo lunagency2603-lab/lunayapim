@@ -1,20 +1,5 @@
 [
  {
-  "olay": "atlandi",
-  "tur": "konu",
-  "baslik": "kaza",
-  "ayrinti": "hassas konu — otomatik yazılmaz",
-  "zaman": "2026-11-15 15:54"
- },
- {
-  "olay": "api_hatasi",
-  "tur": "konu",
-  "baslik": "tivibu spor canlı",
-  "kod": 400,
-  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ch4kKN1tKRxAd9c1TPfJJ\"}",
-  "zaman": "2026-11-15 15:54"
- },
- {
   "olay": "tur",
   "tur": "konu",
   "aday": 21,
@@ -2901,5 +2886,26 @@
   "kod": 400,
   "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChnkjdT9TdonJUnWAzWxu\"}",
   "zaman": "2026-12-07 20:24"
+ },
+ {
+  "olay": "tur",
+  "tur": "konu",
+  "aday": 21,
+  "anahtar": {
+   "var": true,
+   "uzunluk": 108,
+   "bicim": true,
+   "kaynak": "ortam"
+  },
+  "model": "claude-sonnet-4-5",
+  "zaman": "2026-12-08 05:49"
+ },
+ {
+  "olay": "api_hatasi",
+  "tur": "konu",
+  "baslik": "van hava durumu",
+  "kod": 400,
+  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChoVni9228dSs1kt2kzbD\"}",
+  "zaman": "2026-12-08 05:49"
  }
 ]

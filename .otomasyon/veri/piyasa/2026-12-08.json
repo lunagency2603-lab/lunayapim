@@ -1,0 +1,84 @@
+{
+ "tarih": "2026-12-08",
+ "tcmb": {
+  "tarih": "07.12.2026",
+  "bulten": "2026/230",
+  "kurlar": {
+   "USD": {
+    "alis": "50.9287",
+    "satis": "51.0205",
+    "efektif_alis": "50.8931",
+    "efektif_satis": "51.0970",
+    "ad": "ABD DOLARI"
+   },
+   "EUR": {
+    "alis": "55.2517",
+    "satis": "55.3512",
+    "efektif_alis": "55.2130",
+    "efektif_satis": "55.4343",
+    "ad": "EURO"
+   },
+   "GBP": {
+    "alis": "66.0875",
+    "satis": "66.4320",
+    "efektif_alis": "66.0412",
+    "efektif_satis": "66.5317",
+    "ad": "İNGİLİZ STERLİNİ"
+   },
+   "CHF": {
+    "alis": "59.6303",
+    "satis": "60.0131",
+    "efektif_alis": "59.5408",
+    "efektif_satis": "60.1032",
+    "ad": "İSVİÇRE FRANGI"
+   },
+   "JPY": {
+    "alis": "31.6531",
+    "satis": "31.8627",
+    "efektif_alis": "31.5360",
+    "efektif_satis": "31.9838",
+    "ad": "JAPON YENİ"
+   }
+  }
+ },
+ "altin": {
+  "guncelleme": "2026-12-08 05:45:01",
+  "gram-altin": {
+   "ad": "Gram altın",
+   "alis": "6.198,18",
+   "satis": "6.199,25",
+   "degisim": "%-0,03"
+  },
+  "ceyrek-altin": {
+   "ad": "Çeyrek altın",
+   "alis": "10.133,00",
+   "satis": "10.300,00",
+   "degisim": "%-0,02"
+  },
+  "yarim-altin": {
+   "ad": "Yarım altın",
+   "alis": "20.266,00",
+   "satis": "20.474,00",
+   "degisim": "%-0,03"
+  },
+  "tam-altin": {
+   "ad": "Tam altın",
+   "alis": "40.408,00",
+   "satis": "40.885,00",
+   "degisim": "%-0,03"
+  },
+  "ons": {
+   "ad": "Ons altın (USD)",
+   "alis": "$3.776,73",
+   "satis": "$3.777,38",
+   "degisim": "%-0,11"
+  },
+  "gumus": {
+   "ad": "Gümüş",
+   "alis": "75,11",
+   "satis": "75,21",
+   "degisim": "%1,14"
+  }
+ },
+ "alindi": "2026-12-08 05:49"
+}
