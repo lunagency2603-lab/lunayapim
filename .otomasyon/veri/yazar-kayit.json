@@ -1,907 +1,5 @@
 [
  {
-  "olay": "atlandi",
-  "tur": "konu",
-  "baslik": "kayseri olay haber",
-  "ayrinti": "bağımsız kaynak 0 (<2)",
-  "zaman": "2026-11-10 06:35"
- },
- {
-  "olay": "atlandi",
-  "tur": "konu",
-  "baslik": "uzak şehir son bölüm izle",
-  "ayrinti": "bağımsız kaynak 1 (<2)",
-  "zaman": "2026-11-10 06:35"
- },
- {
-  "olay": "api_hatasi",
-  "tur": "konu",
-  "baslik": "ekonomi",
-  "kod": 400,
-  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CgtYgtjUzh5ocn9CuEDWg\"}",
-  "zaman": "2026-11-10 06:35"
- },
- {
-  "olay": "tur",
-  "tur": "gundem",
-  "madde": 5,
-  "anahtar": {
-   "var": true,
-   "uzunluk": 108,
-   "bicim": true,
-   "kaynak": "ortam"
-  },
-  "model": "claude-sonnet-4-5",
-  "zaman": "2026-11-10 16:40"
- },
- {
-  "olay": "api_hatasi",
-  "tur": "gundem",
-  "baslik": "Ankara'da konut fiyatları ilanda yükseldi kasada kaybetti - GAYRİMENKU",
-  "kod": 400,
-  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CguLo7rJ8NFCtMmheVCpE\"}",
-  "zaman": "2026-11-10 16:40"
- },
- {
-  "olay": "tur",
-  "tur": "konu",
-  "aday": 21,
-  "anahtar": {
-   "var": true,
-   "uzunluk": 108,
-   "bicim": true,
-   "kaynak": "ortam"
-  },
-  "model": "claude-sonnet-4-5",
-  "zaman": "2026-11-10 16:40"
- },
- {
-  "olay": "api_hatasi",
-  "tur": "konu",
-  "baslik": "antalya valiliği",
-  "kod": 400,
-  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CguLpjgbdT29aKSVDWtv7\"}",
-  "zaman": "2026-11-10 16:40"
- },
- {
-  "olay": "tur",
-  "tur": "konu",
-  "aday": 21,
-  "anahtar": {
-   "var": true,
-   "uzunluk": 108,
-   "bicim": true,
-   "kaynak": "ortam"
-  },
-  "model": "claude-sonnet-4-5",
-  "zaman": "2026-11-10 17:55"
- },
- {
-  "olay": "atlandi",
-  "tur": "konu",
-  "baslik": "tbb",
-  "ayrinti": "hassas konu — otomatik yazılmaz",
-  "zaman": "2026-11-10 17:55"
- },
- {
-  "olay": "api_hatasi",
-  "tur": "konu",
-  "baslik": "elektrik",
-  "kod": 400,
-  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CguSZkUzzmcAkJkgNGqAL\"}",
-  "zaman": "2026-11-10 17:56"
- },
- {
-  "olay": "tur",
-  "tur": "konu",
-  "aday": 21,
-  "anahtar": {
-   "var": true,
-   "uzunluk": 108,
-   "bicim": true,
-   "kaynak": "ortam"
-  },
-  "model": "claude-sonnet-4-5",
-  "zaman": "2026-11-10 23:18"
- },
- {
-  "olay": "api_hatasi",
-  "tur": "konu",
-  "baslik": "kerem aktürkoğlu",
-  "kod": 400,
-  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CgusCFDBe74CVwDXKx1Qp\"}",
-  "zaman": "2026-11-10 23:19"
- },
- {
-  "olay": "tur",
-  "tur": "konu",
-  "aday": 21,
-  "anahtar": {
-   "var": true,
-   "uzunluk": 108,
-   "bicim": true,
-   "kaynak": "ortam"
-  },
-  "model": "claude-sonnet-4-5",
-  "zaman": "2026-11-11 00:18"
- },
- {
-  "olay": "api_hatasi",
-  "tur": "konu",
-  "baslik": "atatürk'ü anma günü",
-  "kod": 400,
-  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Cguwn5aB7sfuF1tikcbQK\"}",
-  "zaman": "2026-11-11 00:19"
- },
- {
-  "olay": "tur",
-  "tur": "konu",
-  "aday": 21,
-  "anahtar": {
-   "var": true,
-   "uzunluk": 108,
-   "bicim": true,
-   "kaynak": "ortam"
-  },
-  "model": "claude-sonnet-4-5",
-  "zaman": "2026-11-11 09:27"
- },
- {
-  "olay": "api_hatasi",
-  "tur": "konu",
-  "baslik": "amazon",
-  "kod": 400,
-  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CgvfccnjjyYwgm41cAten\"}",
-  "zaman": "2026-11-11 09:27"
- },
- {
-  "olay": "tur",
-  "tur": "gundem",
-  "madde": 5,
-  "anahtar": {
-   "var": true,
-   "uzunluk": 108,
-   "bicim": true,
-   "kaynak": "ortam"
-  },
-  "model": "claude-sonnet-4-5",
-  "zaman": "2026-11-11 15:52"
- },
- {
-  "olay": "api_hatasi",
-  "tur": "gundem",
-  "baslik": "Ankara'da konut fiyatları ilanda yükseldi kasada kaybetti - GAYRİMENKU",
-  "kod": 400,
-  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CgwAxBxSsiSiLUU4uH2zA\"}",
-  "zaman": "2026-11-11 15:52"
- },
- {
-  "olay": "tur",
-  "tur": "konu",
-  "aday": 21,
-  "anahtar": {
-   "var": true,
-   "uzunluk": 108,
-   "bicim": true,
-   "kaynak": "ortam"
-  },
-  "model": "claude-sonnet-4-5",
-  "zaman": "2026-11-11 15:52"
- },
- {
-  "olay": "atlandi",
-  "tur": "konu",
-  "baslik": "ikindi namazı",
-  "ayrinti": "haber başlığı hassas konu",
-  "zaman": "2026-11-11 15:52"
- },
- {
-  "olay": "api_hatasi",
-  "tur": "konu",
-  "baslik": "miras",
-  "kod": 400,
-  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CgwAz3S2jT7k14rN1CUY2\"}",
-  "zaman": "2026-11-11 15:52"
- },
- {
-  "olay": "tur",
-  "tur": "konu",
-  "aday": 21,
-  "anahtar": {
-   "var": true,
-   "uzunluk": 108,
-   "bicim": true,
-   "kaynak": "ortam"
-  },
-  "model": "claude-sonnet-4-5",
-  "zaman": "2026-11-11 20:10"
- },
- {
-  "olay": "api_hatasi",
-  "tur": "konu",
-  "baslik": "enes ünal",
-  "kod": 400,
-  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CgwWf9du2zBiZxPkDWiLE\"}",
-  "zaman": "2026-11-11 20:10"
- },
- {
-  "olay": "tur",
-  "tur": "konu",
-  "aday": 21,
-  "anahtar": {
-   "var": true,
-   "uzunluk": 108,
-   "bicim": true,
-   "kaynak": "ortam"
-  },
-  "model": "claude-sonnet-4-5",
-  "zaman": "2026-11-11 23:01"
- },
- {
-  "olay": "api_hatasi",
-  "tur": "konu",
-  "baslik": "sayısal loto sonuçları",
-  "kod": 400,
-  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CgwjiJCvjyBxZT4ffATVa\"}",
-  "zaman": "2026-11-11 23:02"
- },
- {
-  "olay": "tur",
-  "tur": "konu",
-  "aday": 21,
-  "anahtar": {
-   "var": true,
-   "uzunluk": 108,
-   "bicim": true,
-   "kaynak": "ortam"
-  },
-  "model": "claude-sonnet-4-5",
-  "zaman": "2026-11-12 03:46"
- },
- {
-  "olay": "api_hatasi",
-  "tur": "konu",
-  "baslik": "memur",
-  "kod": 400,
-  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Cgx7PfojkZ7ndRHHFYGzV\"}",
-  "zaman": "2026-11-12 03:46"
- },
- {
-  "olay": "tur",
-  "tur": "konu",
-  "aday": 10,
-  "anahtar": {
-   "var": true,
-   "uzunluk": 108,
-   "bicim": true,
-   "kaynak": "ortam"
-  },
-  "model": "claude-sonnet-4-5",
-  "zaman": "2026-11-12 14:19"
- },
- {
-  "olay": "atlandi",
-  "tur": "konu",
-  "baslik": "memur maaşları",
-  "ayrinti": "bağımsız kaynak 0 (<2)",
-  "zaman": "2026-11-12 14:19"
- },
- {
-  "olay": "atlandi",
-  "tur": "konu",
-  "baslik": "fiyat",
-  "ayrinti": "bağımsız kaynak 0 (<2)",
-  "zaman": "2026-11-12 14:19"
- },
- {
-  "olay": "atlandi",
-  "tur": "konu",
-  "baslik": "sercan sayal",
-  "ayrinti": "bağımsız kaynak 0 (<2)",
-  "zaman": "2026-11-12 14:20"
- },
- {
-  "olay": "atlandi",
-  "tur": "konu",
-  "baslik": "gta ne zaman çıkıyor",
-  "ayrinti": "bağımsız kaynak 0 (<2)",
-  "zaman": "2026-11-12 14:20"
- },
- {
-  "olay": "atlandi",
-  "tur": "konu",
-  "baslik": "exxen",
-  "ayrinti": "bağımsız kaynak 0 (<2)",
-  "zaman": "2026-11-12 14:20"
- },
- {
-  "olay": "atlandi",
-  "tur": "konu",
-  "baslik": "atatürk'ü anma günü",
-  "ayrinti": "bağımsız kaynak 0 (<2)",
-  "zaman": "2026-11-12 14:20"
- },
- {
-  "olay": "atlandi",
-  "tur": "konu",
-  "baslik": "konyaaltı belediyesi",
-  "ayrinti": "bağımsız kaynak 0 (<2)",
-  "zaman": "2026-11-12 14:21"
- },
- {
-  "olay": "atlandi",
-  "tur": "konu",
-  "baslik": "mahinur özdemir göktaş",
-  "ayrinti": "bağımsız kaynak 0 (<2)",
-  "zaman": "2026-11-12 14:21"
- },
- {
-  "olay": "atlandi",
-  "tur": "konu",
-  "baslik": "michael carrick",
-  "ayrinti": "bağımsız kaynak 0 (<2)",
-  "zaman": "2026-11-12 14:21"
- },
- {
-  "olay": "atlandi",
-  "tur": "konu",
-  "baslik": "de bruyne",
-  "ayrinti": "bağımsız kaynak 0 (<2)",
-  "zaman": "2026-11-12 14:21"
- },
- {
-  "olay": "tur",
-  "tur": "gundem",
-  "madde": 5,
-  "anahtar": {
-   "var": true,
-   "uzunluk": 108,
-   "bicim": true,
-   "kaynak": "ortam"
-  },
-  "model": "claude-sonnet-4-5",
-  "zaman": "2026-11-12 16:55"
- },
- {
-  "olay": "api_hatasi",
-  "tur": "gundem",
-  "baslik": "Ankara'da konut fiyatları ilanda yükseldi kasada kaybetti - GAYRİMENKU",
-  "kod": 400,
-  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Cgy9XjJXqDSg78ewxgNTs\"}",
-  "zaman": "2026-11-12 16:55"
- },
- {
-  "olay": "tur",
-  "tur": "konu",
-  "aday": 21,
-  "anahtar": {
-   "var": true,
-   "uzunluk": 108,
-   "bicim": true,
-   "kaynak": "ortam"
-  },
-  "model": "claude-sonnet-4-5",
-  "zaman": "2026-11-12 16:55"
- },
- {
-  "olay": "api_hatasi",
-  "tur": "konu",
-  "baslik": "twitch",
-  "kod": 400,
-  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Cgy9ZGbkNAkf5kUcsGWcV\"}",
-  "zaman": "2026-11-12 16:55"
- },
- {
-  "olay": "tur",
-  "tur": "konu",
-  "aday": 21,
-  "anahtar": {
-   "var": true,
-   "uzunluk": 108,
-   "bicim": true,
-   "kaynak": "ortam"
-  },
-  "model": "claude-sonnet-4-5",
-  "zaman": "2026-11-12 22:56"
- },
- {
-  "olay": "api_hatasi",
-  "tur": "konu",
-  "baslik": "sevdiğim sensin 24 bölüm izle",
-  "kod": 400,
-  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Cgyd7m3Jisv7ANQcjb3LP\"}",
-  "zaman": "2026-11-12 22:56"
- },
- {
-  "olay": "tur",
-  "tur": "konu",
-  "aday": 21,
-  "anahtar": {
-   "var": true,
-   "uzunluk": 108,
-   "bicim": true,
-   "kaynak": "ortam"
-  },
-  "model": "claude-sonnet-4-5",
-  "zaman": "2026-11-12 23:40"
- },
- {
-  "olay": "atlandi",
-  "tur": "konu",
-  "baslik": "a haber canlı",
-  "ayrinti": "bağımsız kaynak 1 (<2)",
-  "zaman": "2026-11-12 23:40"
- },
- {
-  "olay": "api_hatasi",
-  "tur": "konu",
-  "baslik": "sevdiğim sensin 24 bölüm izle",
-  "kod": 400,
-  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CgygUS5yN1gvnhq7aDQxB\"}",
-  "zaman": "2026-11-12 23:40"
- },
- {
-  "olay": "tur",
-  "tur": "konu",
-  "aday": 21,
-  "anahtar": {
-   "var": true,
-   "uzunluk": 108,
-   "bicim": true,
-   "kaynak": "ortam"
-  },
-  "model": "claude-sonnet-4-5",
-  "zaman": "2026-11-13 04:51"
- },
- {
-  "olay": "api_hatasi",
-  "tur": "konu",
-  "baslik": "2026",
-  "kod": 400,
-  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Cgz695tnxo7EoBvKCTFJd\"}",
-  "zaman": "2026-11-13 04:51"
- },
- {
-  "olay": "tur",
-  "tur": "konu",
-  "aday": 21,
-  "anahtar": {
-   "var": true,
-   "uzunluk": 108,
-   "bicim": true,
-   "kaynak": "ortam"
-  },
-  "model": "claude-sonnet-4-5",
-  "zaman": "2026-11-13 14:02"
- },
- {
-  "olay": "atlandi",
-  "tur": "konu",
-  "baslik": "bursa ezan saatleri",
-  "ayrinti": "bağımsız kaynak 1 (<2)",
-  "zaman": "2026-11-13 14:02"
- },
- {
-  "olay": "api_hatasi",
-  "tur": "konu",
-  "baslik": "motorin indirim",
-  "kod": 400,
-  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CgzpAshGjdppZjrrGmGBP\"}",
-  "zaman": "2026-11-13 14:02"
- },
- {
-  "olay": "tur",
-  "tur": "gundem",
-  "madde": 5,
-  "anahtar": {
-   "var": true,
-   "uzunluk": 108,
-   "bicim": true,
-   "kaynak": "ortam"
-  },
-  "model": "claude-sonnet-4-5",
-  "zaman": "2026-11-13 16:19"
- },
- {
-  "olay": "api_hatasi",
-  "tur": "gundem",
-  "baslik": "Ankara'da konut fiyatları ilanda yükseldi kasada kaybetti - GAYRİMENKU",
-  "kod": 400,
-  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CgzzcFLtNWME9HvSEU1Ds\"}",
-  "zaman": "2026-11-13 16:19"
- },
- {
-  "olay": "tur",
-  "tur": "konu",
-  "aday": 21,
-  "anahtar": {
-   "var": true,
-   "uzunluk": 108,
-   "bicim": true,
-   "kaynak": "ortam"
-  },
-  "model": "claude-sonnet-4-5",
-  "zaman": "2026-11-13 16:19"
- },
- {
-  "olay": "api_hatasi",
-  "tur": "konu",
-  "baslik": "ali sami yen spor kompleksi rams park",
-  "kod": 400,
-  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Cgzzdh4yigQjcsNZvoGQ6\"}",
-  "zaman": "2026-11-13 16:19"
- },
- {
-  "olay": "tur",
-  "tur": "konu",
-  "aday": 21,
-  "anahtar": {
-   "var": true,
-   "uzunluk": 108,
-   "bicim": true,
-   "kaynak": "ortam"
-  },
-  "model": "claude-sonnet-4-5",
-  "zaman": "2026-11-13 22:44"
- },
- {
-  "olay": "api_hatasi",
-  "tur": "konu",
-  "baslik": "malatya",
-  "kod": 400,
-  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ch1W1oWAmDzxQNvM9WK9W\"}",
-  "zaman": "2026-11-13 22:44"
- },
- {
-  "olay": "tur",
-  "tur": "konu",
-  "aday": 20,
-  "anahtar": {
-   "var": true,
-   "uzunluk": 108,
-   "bicim": true,
-   "kaynak": "ortam"
-  },
-  "model": "claude-sonnet-4-5",
-  "zaman": "2026-11-13 23:21"
- },
- {
-  "olay": "api_hatasi",
-  "tur": "konu",
-  "baslik": "almanya millî futbol takımı",
-  "kod": 400,
-  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ch1YrX25T4GptuFcy9qzW\"}",
-  "zaman": "2026-11-13 23:22"
- },
- {
-  "olay": "tur",
-  "tur": "konu",
-  "aday": 21,
-  "anahtar": {
-   "var": true,
-   "uzunluk": 108,
-   "bicim": true,
-   "kaynak": "ortam"
-  },
-  "model": "claude-sonnet-4-5",
-  "zaman": "2026-11-14 04:27"
- },
- {
-  "olay": "api_hatasi",
-  "tur": "konu",
-  "baslik": "deprem",
-  "kod": 400,
-  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ch1xB4g16pBMsq7ZUYZKj\"}",
-  "zaman": "2026-11-14 04:27"
- },
- {
-  "olay": "tur",
-  "tur": "konu",
-  "aday": 21,
-  "anahtar": {
-   "var": true,
-   "uzunluk": 108,
-   "bicim": true,
-   "kaynak": "ortam"
-  },
-  "model": "claude-sonnet-4-5",
-  "zaman": "2026-11-14 13:29"
- },
- {
-  "olay": "api_hatasi",
-  "tur": "konu",
-  "baslik": "tivibu spor",
-  "kod": 400,
-  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ch2fVwcA7xquuz9aAPKwG\"}",
-  "zaman": "2026-11-14 13:29"
- },
- {
-  "olay": "tur",
-  "tur": "gundem",
-  "madde": 5,
-  "anahtar": {
-   "var": true,
-   "uzunluk": 108,
-   "bicim": true,
-   "kaynak": "ortam"
-  },
-  "model": "claude-sonnet-4-5",
-  "zaman": "2026-11-14 15:23"
- },
- {
-  "olay": "api_hatasi",
-  "tur": "gundem",
-  "baslik": "Ankara'da konut fiyatları ilanda yükseldi kasada kaybetti - GAYRİMENKU",
-  "kod": 400,
-  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ch2pA1Q7DmtqJtVozBbA1\"}",
-  "zaman": "2026-11-14 15:23"
- },
- {
-  "olay": "tur",
-  "tur": "konu",
-  "aday": 21,
-  "anahtar": {
-   "var": true,
-   "uzunluk": 108,
-   "bicim": true,
-   "kaynak": "ortam"
-  },
-  "model": "claude-sonnet-4-5",
-  "zaman": "2026-11-14 15:23"
- },
- {
-  "olay": "api_hatasi",
-  "tur": "konu",
-  "baslik": "masterchef te ödül oyununu kim kazandı",
-  "kod": 400,
-  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ch2pBHmsLByDiJDPtb188\"}",
-  "zaman": "2026-11-14 15:23"
- },
- {
-  "olay": "tur",
-  "tur": "konu",
-  "aday": 21,
-  "anahtar": {
-   "var": true,
-   "uzunluk": 108,
-   "bicim": true,
-   "kaynak": "ortam"
-  },
-  "model": "claude-sonnet-4-5",
-  "zaman": "2026-11-14 21:07"
- },
- {
-  "olay": "api_hatasi",
-  "tur": "konu",
-  "baslik": "gala",
-  "kod": 400,
-  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ch3GNxHUN6QsuXZhC8WdP\"}",
-  "zaman": "2026-11-14 21:07"
- },
- {
-  "olay": "tur",
-  "tur": "konu",
-  "aday": 21,
-  "anahtar": {
-   "var": true,
-   "uzunluk": 108,
-   "bicim": true,
-   "kaynak": "ortam"
-  },
-  "model": "claude-sonnet-4-5",
-  "zaman": "2026-11-14 21:39"
- },
- {
-  "olay": "api_hatasi",
-  "tur": "konu",
-  "baslik": "gala",
-  "kod": 400,
-  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ch3Jt8j4nExHxYcGPqeCX\"}",
-  "zaman": "2026-11-14 21:40"
- },
- {
-  "olay": "tur",
-  "tur": "konu",
-  "aday": 21,
-  "anahtar": {
-   "var": true,
-   "uzunluk": 108,
-   "bicim": true,
-   "kaynak": "ortam"
-  },
-  "model": "claude-sonnet-4-5",
-  "zaman": "2026-11-15 01:27"
- },
- {
-  "olay": "atlandi",
-  "tur": "konu",
-  "baslik": "tev burs sonuçları",
-  "ayrinti": "bağımsız kaynak 1 (<2)",
-  "zaman": "2026-11-15 01:27"
- },
- {
-  "olay": "atlandi",
-  "tur": "konu",
-  "baslik": "haiti - abd",
-  "ayrinti": "bağımsız kaynak 1 (<2)",
-  "zaman": "2026-11-15 01:27"
- },
- {
-  "olay": "api_hatasi",
-  "tur": "konu",
-  "baslik": "gönül dağı",
-  "kod": 400,
-  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ch3cFCFTMMw1dTmffBTAT\"}",
-  "zaman": "2026-11-15 01:27"
- },
- {
-  "olay": "tur",
-  "tur": "konu",
-  "aday": 21,
-  "anahtar": {
-   "var": true,
-   "uzunluk": 108,
-   "bicim": true,
-   "kaynak": "ortam"
-  },
-  "model": "claude-sonnet-4-5",
-  "zaman": "2026-11-15 09:37"
- },
- {
-  "olay": "api_hatasi",
-  "tur": "konu",
-  "baslik": "dolar",
-  "kod": 400,
-  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ch4FciDuYHAfQfey1cHXg\"}",
-  "zaman": "2026-11-15 09:37"
- },
- {
-  "olay": "tur",
-  "tur": "gundem",
-  "madde": 5,
-  "anahtar": {
-   "var": true,
-   "uzunluk": 108,
-   "bicim": true,
-   "kaynak": "ortam"
-  },
-  "model": "claude-sonnet-4-5",
-  "zaman": "2026-11-15 15:53"
- },
- {
-  "olay": "api_hatasi",
-  "tur": "gundem",
-  "baslik": "Zonguldak’ın ünlü oteli 140 milyona satışa çıktı - Turizm Aktüel",
-  "kod": 400,
-  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ch4kHcVDZqCff7XfgyMkZ\"}",
-  "zaman": "2026-11-15 15:53"
- },
- {
-  "olay": "tur",
-  "tur": "konu",
-  "aday": 21,
-  "anahtar": {
-   "var": true,
-   "uzunluk": 108,
-   "bicim": true,
-   "kaynak": "ortam"
-  },
-  "model": "claude-sonnet-4-5",
-  "zaman": "2026-11-15 15:54"
- },
- {
-  "olay": "atlandi",
-  "tur": "konu",
-  "baslik": "ikindi namazı",
-  "ayrinti": "haber başlığı hassas konu",
-  "zaman": "2026-11-15 15:54"
- },
- {
-  "olay": "atlandi",
-  "tur": "konu",
-  "baslik": "kaza",
-  "ayrinti": "hassas konu — otomatik yazılmaz",
-  "zaman": "2026-11-15 15:54"
- },
- {
-  "olay": "api_hatasi",
-  "tur": "konu",
-  "baslik": "tivibu spor canlı",
-  "kod": 400,
-  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ch4kKN1tKRxAd9c1TPfJJ\"}",
-  "zaman": "2026-11-15 15:54"
- },
- {
-  "olay": "tur",
-  "tur": "konu",
-  "aday": 21,
-  "anahtar": {
-   "var": true,
-   "uzunluk": 108,
-   "bicim": true,
-   "kaynak": "ortam"
-  },
-  "model": "claude-sonnet-4-5",
-  "zaman": "2026-11-15 19:23"
- },
- {
-  "olay": "api_hatasi",
-  "tur": "konu",
-  "baslik": "ravenna",
-  "kod": 400,
-  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ch52HUqTNHhyv4wCNUTjj\"}",
-  "zaman": "2026-11-15 19:23"
- },
- {
-  "olay": "tur",
-  "tur": "konu",
-  "aday": 20,
-  "anahtar": {
-   "var": true,
-   "uzunluk": 108,
-   "bicim": true,
-   "kaynak": "ortam"
-  },
-  "model": "claude-sonnet-4-5",
-  "zaman": "2026-11-15 22:16"
- },
- {
-  "olay": "api_hatasi",
-  "tur": "konu",
-  "baslik": "belçika - italya",
-  "kod": 400,
-  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ch5FUpduHY14XwqLTFiGm\"}",
-  "zaman": "2026-11-15 22:16"
- },
- {
-  "olay": "tur",
-  "tur": "konu",
-  "aday": 21,
-  "anahtar": {
-   "var": true,
-   "uzunluk": 108,
-   "bicim": true,
-   "kaynak": "ortam"
-  },
-  "model": "claude-sonnet-4-5",
-  "zaman": "2026-11-16 01:51"
- },
- {
-  "olay": "atlandi",
-  "tur": "konu",
-  "baslik": "daha 17 yeni bölüm fragmanı",
-  "ayrinti": "bağımsız kaynak 0 (<2)",
-  "zaman": "2026-11-16 01:51"
- },
- {
-  "olay": "atlandi",
-  "tur": "konu",
-  "baslik": "ömür usta fragman 8 bölüm fragmanı",
-  "ayrinti": "bağımsız kaynak 1 (<2)",
-  "zaman": "2026-11-16 01:51"
- },
- {
-  "olay": "api_hatasi",
-  "tur": "konu",
-  "baslik": "yunanistan sırbistan",
-  "kod": 400,
-  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ch5XrXTkgWvdmETr7B3ou\"}",
-  "zaman": "2026-11-16 01:51"
- },
- {
-  "olay": "tur",
-  "tur": "konu",
-  "aday": 21,
-  "anahtar": {
-   "var": true,
-   "uzunluk": 108,
-   "bicim": true,
-   "kaynak": "ortam"
-  },
-  "model": "claude-sonnet-4-5",
-  "zaman": "2026-11-16 09:33"
- },
- {
   "olay": "api_hatasi",
   "tur": "konu",
   "baslik": "ömür usta son bölüm",
@@ -2908,5 +2006,907 @@
   "kod": 400,
   "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChZVRyrBY5opbgToLmBve\"}",
   "zaman": "2026-11-30 20:16"
+ },
+ {
+  "olay": "tur",
+  "tur": "konu",
+  "aday": 21,
+  "anahtar": {
+   "var": true,
+   "uzunluk": 108,
+   "bicim": true,
+   "kaynak": "ortam"
+  },
+  "model": "claude-sonnet-4-5",
+  "zaman": "2026-12-01 06:37"
+ },
+ {
+  "olay": "api_hatasi",
+  "tur": "konu",
+  "baslik": "chiapas",
+  "kod": 400,
+  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChaJnwnjBqsJau2jeFk1a\"}",
+  "zaman": "2026-12-01 06:37"
+ },
+ {
+  "olay": "tur",
+  "tur": "konu",
+  "aday": 20,
+  "anahtar": {
+   "var": true,
+   "uzunluk": 108,
+   "bicim": true,
+   "kaynak": "ortam"
+  },
+  "model": "claude-sonnet-4-5",
+  "zaman": "2026-12-01 08:48"
+ },
+ {
+  "olay": "api_hatasi",
+  "tur": "konu",
+  "baslik": "kbs",
+  "kod": 400,
+  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChaUpQcxN1xfyLnAevj6t\"}",
+  "zaman": "2026-12-01 08:48"
+ },
+ {
+  "olay": "tur",
+  "tur": "gundem",
+  "madde": 5,
+  "anahtar": {
+   "var": true,
+   "uzunluk": 108,
+   "bicim": true,
+   "kaynak": "ortam"
+  },
+  "model": "claude-sonnet-4-5",
+  "zaman": "2026-12-02 03:08"
+ },
+ {
+  "olay": "api_hatasi",
+  "tur": "gundem",
+  "baslik": "TOKİ kiralık konut projesi 2026: TOKİ kiralık konut kura çekilişi ne z",
+  "kod": 400,
+  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChbvggfQtyxqFiAru2HMh\"}",
+  "zaman": "2026-12-02 03:08"
+ },
+ {
+  "olay": "tur",
+  "tur": "konu",
+  "aday": 21,
+  "anahtar": {
+   "var": true,
+   "uzunluk": 108,
+   "bicim": true,
+   "kaynak": "ortam"
+  },
+  "model": "claude-sonnet-4-5",
+  "zaman": "2026-12-02 03:08"
+ },
+ {
+  "olay": "atlandi",
+  "tur": "konu",
+  "baslik": "doviz",
+  "ayrinti": "bağımsız kaynak 1 (<2)",
+  "zaman": "2026-12-02 03:08"
+ },
+ {
+  "olay": "atlandi",
+  "tur": "konu",
+  "baslik": "warren buffett",
+  "ayrinti": "haber başlığı hassas konu",
+  "zaman": "2026-12-02 03:09"
+ },
+ {
+  "olay": "api_hatasi",
+  "tur": "konu",
+  "baslik": "konya hava durumu",
+  "kod": 400,
+  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Chbvk3gYWTNtpk9iAPDA3\"}",
+  "zaman": "2026-12-02 03:09"
+ },
+ {
+  "olay": "tur",
+  "tur": "konu",
+  "aday": 21,
+  "anahtar": {
+   "var": true,
+   "uzunluk": 108,
+   "bicim": true,
+   "kaynak": "ortam"
+  },
+  "model": "claude-sonnet-4-5",
+  "zaman": "2026-12-02 05:38"
+ },
+ {
+  "olay": "atlandi",
+  "tur": "konu",
+  "baslik": "warren buffett",
+  "ayrinti": "bağımsız kaynak 0 (<2)",
+  "zaman": "2026-12-02 05:38"
+ },
+ {
+  "olay": "atlandi",
+  "tur": "konu",
+  "baslik": "doviz",
+  "ayrinti": "bağımsız kaynak 0 (<2)",
+  "zaman": "2026-12-02 05:38"
+ },
+ {
+  "olay": "atlandi",
+  "tur": "konu",
+  "baslik": "rockets - raptors",
+  "ayrinti": "bağımsız kaynak 0 (<2)",
+  "zaman": "2026-12-02 05:38"
+ },
+ {
+  "olay": "atlandi",
+  "tur": "konu",
+  "baslik": "test",
+  "ayrinti": "bağımsız kaynak 0 (<2)",
+  "zaman": "2026-12-02 05:38"
+ },
+ {
+  "olay": "atlandi",
+  "tur": "konu",
+  "baslik": "rob run",
+  "ayrinti": "bağımsız kaynak 0 (<2)",
+  "zaman": "2026-12-02 05:39"
+ },
+ {
+  "olay": "atlandi",
+  "tur": "konu",
+  "baslik": "ergo",
+  "ayrinti": "bağımsız kaynak 0 (<2)",
+  "zaman": "2026-12-02 05:39"
+ },
+ {
+  "olay": "atlandi",
+  "tur": "konu",
+  "baslik": "travel",
+  "ayrinti": "bağımsız kaynak 0 (<2)",
+  "zaman": "2026-12-02 05:39"
+ },
+ {
+  "olay": "atlandi",
+  "tur": "konu",
+  "baslik": "eskişehir hava durumu",
+  "ayrinti": "bağımsız kaynak 0 (<2)",
+  "zaman": "2026-12-02 05:39"
+ },
+ {
+  "olay": "atlandi",
+  "tur": "konu",
+  "baslik": "jobs",
+  "ayrinti": "bağımsız kaynak 0 (<2)",
+  "zaman": "2026-12-02 05:39"
+ },
+ {
+  "olay": "atlandi",
+  "tur": "konu",
+  "baslik": "yeraltı 25 bölüm izle",
+  "ayrinti": "bağımsız kaynak 0 (<2)",
+  "zaman": "2026-12-02 05:39"
+ },
+ {
+  "olay": "atlandi",
+  "tur": "konu",
+  "baslik": "Merkez bankaları yılın son faiz kararına hazırlanıyor",
+  "ayrinti": "bağımsız kaynak 0 (<2)",
+  "zaman": "2026-12-02 05:39"
+ },
+ {
+  "olay": "atlandi",
+  "tur": "konu",
+  "baslik": "Susuz Yaz dizisi nerede çekiliyor? Yeni dizi Susuz Yaz uyarlama mı, gerçek hikaye mi?",
+  "ayrinti": "bağımsız kaynak 0 (<2)",
+  "zaman": "2026-12-02 05:39"
+ },
+ {
+  "olay": "atlandi",
+  "tur": "konu",
+  "baslik": "BJK - GS MAÇ SONUCU: Beşiktaş Galatasaray maçı kaç kaç bitti? Dev derbi nasıl sonuçlandı? İşte BJK - GS derbi maçı sonucu",
+  "ayrinti": "bağımsız kaynak 0 (<2)",
+  "zaman": "2026-12-02 05:39"
+ },
+ {
+  "olay": "atlandi",
+  "tur": "konu",
+  "baslik": "Özel Çocuklardan Gönüllere Dokunan Konser",
+  "ayrinti": "bağımsız kaynak 0 (<2)",
+  "zaman": "2026-12-02 05:39"
+ },
+ {
+  "olay": "atlandi",
+  "tur": "konu",
+  "baslik": "Google'a Gemini davası: Veliler yapay zekanın okullardan kaldırılmasını istiyor",
+  "ayrinti": "bağımsız kaynak 0 (<2)",
+  "zaman": "2026-12-02 05:39"
+ },
+ {
+  "olay": "atlandi",
+  "tur": "konu",
+  "baslik": "Siber suç operasyonlarında 368 şüpheli yakalandı",
+  "ayrinti": "bağımsız kaynak 0 (<2)",
+  "zaman": "2026-12-02 05:40"
+ },
+ {
+  "olay": "tur",
+  "tur": "konu",
+  "aday": 20,
+  "anahtar": {
+   "var": true,
+   "uzunluk": 108,
+   "bicim": true,
+   "kaynak": "ortam"
+  },
+  "model": "claude-sonnet-4-5",
+  "zaman": "2026-12-02 14:37"
+ },
+ {
+  "olay": "api_hatasi",
+  "tur": "konu",
+  "baslik": "kahramanmaraş istiklal spor",
+  "kod": 400,
+  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChcqDATtXc6YAf3G68RcL\"}",
+  "zaman": "2026-12-02 14:37"
+ },
+ {
+  "olay": "tur",
+  "tur": "konu",
+  "aday": 21,
+  "anahtar": {
+   "var": true,
+   "uzunluk": 108,
+   "bicim": true,
+   "kaynak": "ortam"
+  },
+  "model": "claude-sonnet-4-5",
+  "zaman": "2026-12-03 05:24"
+ },
+ {
+  "olay": "api_hatasi",
+  "tur": "konu",
+  "baslik": "schools",
+  "kod": 400,
+  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChdzqNKLWLRitYQQoemUe\"}",
+  "zaman": "2026-12-03 05:24"
+ },
+ {
+  "olay": "tur",
+  "tur": "gundem",
+  "madde": 5,
+  "anahtar": {
+   "var": true,
+   "uzunluk": 108,
+   "bicim": true,
+   "kaynak": "ortam"
+  },
+  "model": "claude-sonnet-4-5",
+  "zaman": "2026-12-03 08:25"
+ },
+ {
+  "olay": "api_hatasi",
+  "tur": "gundem",
+  "baslik": "Emlak Konut GYO, İstanbul Esenler'de yeni konut projesi için ihaleye ç",
+  "kod": 400,
+  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CheEhYTC9EUStJcWNDQva\"}",
+  "zaman": "2026-12-03 08:25"
+ },
+ {
+  "olay": "tur",
+  "tur": "konu",
+  "aday": 21,
+  "anahtar": {
+   "var": true,
+   "uzunluk": 108,
+   "bicim": true,
+   "kaynak": "ortam"
+  },
+  "model": "claude-sonnet-4-5",
+  "zaman": "2026-12-03 08:26"
+ },
+ {
+  "olay": "atlandi",
+  "tur": "konu",
+  "baslik": "spurs - raptors",
+  "ayrinti": "bağımsız kaynak 0 (<2)",
+  "zaman": "2026-12-03 08:26"
+ },
+ {
+  "olay": "api_hatasi",
+  "tur": "konu",
+  "baslik": "kahramanmaraş hava durumu",
+  "kod": 400,
+  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CheEj1e6FWDoeRLuK8kyW\"}",
+  "zaman": "2026-12-03 08:26"
+ },
+ {
+  "olay": "tur",
+  "tur": "konu",
+  "aday": 21,
+  "anahtar": {
+   "var": true,
+   "uzunluk": 108,
+   "bicim": true,
+   "kaynak": "ortam"
+  },
+  "model": "claude-sonnet-4-5",
+  "zaman": "2026-12-03 18:40"
+ },
+ {
+  "olay": "api_hatasi",
+  "tur": "konu",
+  "baslik": "ilkay gündoğan",
+  "kod": 400,
+  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Chf3aJuP1hvyXwedBXkzj\"}",
+  "zaman": "2026-12-03 18:40"
+ },
+ {
+  "olay": "tur",
+  "tur": "konu",
+  "aday": 21,
+  "anahtar": {
+   "var": true,
+   "uzunluk": 108,
+   "bicim": true,
+   "kaynak": "ortam"
+  },
+  "model": "claude-sonnet-4-5",
+  "zaman": "2026-12-04 07:21"
+ },
+ {
+  "olay": "api_hatasi",
+  "tur": "konu",
+  "baslik": "ankara namaz vakti",
+  "kod": 400,
+  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Chg3cDVWLSHiNEWVVGbEV\"}",
+  "zaman": "2026-12-04 07:21"
+ },
+ {
+  "olay": "tur",
+  "tur": "gundem",
+  "madde": 5,
+  "anahtar": {
+   "var": true,
+   "uzunluk": 108,
+   "bicim": true,
+   "kaynak": "ortam"
+  },
+  "model": "claude-sonnet-4-5",
+  "zaman": "2026-12-04 09:12"
+ },
+ {
+  "olay": "api_hatasi",
+  "tur": "gundem",
+  "baslik": "TOKİ İstanbul kiralık konut projesi: Kura ne zaman, kiralar kaç TL? - ",
+  "kod": 400,
+  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChgC4xAho75RbPx29xVfg\"}",
+  "zaman": "2026-12-04 09:12"
+ },
+ {
+  "olay": "tur",
+  "tur": "konu",
+  "aday": 21,
+  "anahtar": {
+   "var": true,
+   "uzunluk": 108,
+   "bicim": true,
+   "kaynak": "ortam"
+  },
+  "model": "claude-sonnet-4-5",
+  "zaman": "2026-12-04 09:12"
+ },
+ {
+  "olay": "api_hatasi",
+  "tur": "konu",
+  "baslik": "istihbarat",
+  "kod": 400,
+  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChgC6zUfGUVWMqJyRfg9c\"}",
+  "zaman": "2026-12-04 09:13"
+ },
+ {
+  "olay": "tur",
+  "tur": "konu",
+  "aday": 21,
+  "anahtar": {
+   "var": true,
+   "uzunluk": 108,
+   "bicim": true,
+   "kaynak": "ortam"
+  },
+  "model": "claude-sonnet-4-5",
+  "zaman": "2026-12-04 17:54"
+ },
+ {
+  "olay": "api_hatasi",
+  "tur": "konu",
+  "baslik": "türkiye",
+  "kod": 400,
+  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChgsstN6t24L1JJ8tExzU\"}",
+  "zaman": "2026-12-04 17:54"
+ },
+ {
+  "olay": "tur",
+  "tur": "konu",
+  "aday": 20,
+  "anahtar": {
+   "var": true,
+   "uzunluk": 108,
+   "bicim": true,
+   "kaynak": "ortam"
+  },
+  "model": "claude-sonnet-4-5",
+  "zaman": "2026-12-05 00:23"
+ },
+ {
+  "olay": "atlandi",
+  "tur": "konu",
+  "baslik": "bein özet",
+  "ayrinti": "bağımsız kaynak 1 (<2)",
+  "zaman": "2026-12-05 00:23"
+ },
+ {
+  "olay": "api_hatasi",
+  "tur": "konu",
+  "baslik": "taşacak bu deniz fragman",
+  "kod": 400,
+  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChhPZaT5ZR42BnuGXBYSz\"}",
+  "zaman": "2026-12-05 00:23"
+ },
+ {
+  "olay": "tur",
+  "tur": "konu",
+  "aday": 19,
+  "anahtar": {
+   "var": true,
+   "uzunluk": 108,
+   "bicim": true,
+   "kaynak": "ortam"
+  },
+  "model": "claude-sonnet-4-5",
+  "zaman": "2026-12-05 01:31"
+ },
+ {
+  "olay": "api_hatasi",
+  "tur": "konu",
+  "baslik": "bein özet",
+  "kod": 400,
+  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChhUiC7VF8sk6kaCpnmvq\"}",
+  "zaman": "2026-12-05 01:31"
+ },
+ {
+  "olay": "tur",
+  "tur": "konu",
+  "aday": 20,
+  "anahtar": {
+   "var": true,
+   "uzunluk": 108,
+   "bicim": true,
+   "kaynak": "ortam"
+  },
+  "model": "claude-sonnet-4-5",
+  "zaman": "2026-12-05 10:51"
+ },
+ {
+  "olay": "api_hatasi",
+  "tur": "konu",
+  "baslik": "5 aralık",
+  "kod": 400,
+  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChiDQs81xjNUQgSDVgSmk\"}",
+  "zaman": "2026-12-05 10:51"
+ },
+ {
+  "olay": "tur",
+  "tur": "gundem",
+  "madde": 5,
+  "anahtar": {
+   "var": true,
+   "uzunluk": 108,
+   "bicim": true,
+   "kaynak": "ortam"
+  },
+  "model": "claude-sonnet-4-5",
+  "zaman": "2026-12-05 17:37"
+ },
+ {
+  "olay": "api_hatasi",
+  "tur": "gundem",
+  "baslik": "Antalya'da 85 odalı yeni otel projesine ÇED onayı - Turizm Güncel",
+  "kod": 400,
+  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChikMXUMDyK2JjfA8hVjy\"}",
+  "zaman": "2026-12-05 17:37"
+ },
+ {
+  "olay": "tur",
+  "tur": "konu",
+  "aday": 21,
+  "anahtar": {
+   "var": true,
+   "uzunluk": 108,
+   "bicim": true,
+   "kaynak": "ortam"
+  },
+  "model": "claude-sonnet-4-5",
+  "zaman": "2026-12-05 17:37"
+ },
+ {
+  "olay": "api_hatasi",
+  "tur": "konu",
+  "baslik": "aston villa - crystal palace",
+  "kod": 400,
+  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChikPFJZU6Jfkgf4jRLgR\"}",
+  "zaman": "2026-12-05 17:37"
+ },
+ {
+  "olay": "tur",
+  "tur": "konu",
+  "aday": 15,
+  "anahtar": {
+   "var": true,
+   "uzunluk": 108,
+   "bicim": true,
+   "kaynak": "ortam"
+  },
+  "model": "claude-sonnet-4-5",
+  "zaman": "2026-12-05 21:02"
+ },
+ {
+  "olay": "atlandi",
+  "tur": "konu",
+  "baslik": "الطقس غدًا",
+  "ayrinti": "bağımsız kaynak 0 (<2)",
+  "zaman": "2026-12-05 21:02"
+ },
+ {
+  "olay": "api_hatasi",
+  "tur": "konu",
+  "baslik": "inter",
+  "kod": 400,
+  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Chj1zbZSX3CtQgjeSX5qz\"}",
+  "zaman": "2026-12-05 21:02"
+ },
+ {
+  "olay": "tur",
+  "tur": "konu",
+  "aday": 21,
+  "anahtar": {
+   "var": true,
+   "uzunluk": 108,
+   "bicim": true,
+   "kaynak": "ortam"
+  },
+  "model": "claude-sonnet-4-5",
+  "zaman": "2026-12-06 00:10"
+ },
+ {
+  "olay": "api_hatasi",
+  "tur": "konu",
+  "baslik": "brentford",
+  "kod": 400,
+  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChjGLxDM1QqrGpbB3vJkd\"}",
+  "zaman": "2026-12-06 00:10"
+ },
+ {
+  "olay": "tur",
+  "tur": "konu",
+  "aday": 21,
+  "anahtar": {
+   "var": true,
+   "uzunluk": 108,
+   "bicim": true,
+   "kaynak": "ortam"
+  },
+  "model": "claude-sonnet-4-5",
+  "zaman": "2026-12-06 03:08"
+ },
+ {
+  "olay": "api_hatasi",
+  "tur": "konu",
+  "baslik": "israel adesanya",
+  "kod": 400,
+  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChjVuhAQTDYggsAZQkuyU\"}",
+  "zaman": "2026-12-06 03:08"
+ },
+ {
+  "olay": "tur",
+  "tur": "konu",
+  "aday": 21,
+  "anahtar": {
+   "var": true,
+   "uzunluk": 108,
+   "bicim": true,
+   "kaynak": "ortam"
+  },
+  "model": "claude-sonnet-4-5",
+  "zaman": "2026-12-06 10:38"
+ },
+ {
+  "olay": "api_hatasi",
+  "tur": "konu",
+  "baslik": "baraj",
+  "kod": 400,
+  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Chk6EoCnYwsXAybZFKHXD\"}",
+  "zaman": "2026-12-06 10:38"
+ },
+ {
+  "olay": "tur",
+  "tur": "gundem",
+  "madde": 5,
+  "anahtar": {
+   "var": true,
+   "uzunluk": 108,
+   "bicim": true,
+   "kaynak": "ortam"
+  },
+  "model": "claude-sonnet-4-5",
+  "zaman": "2026-12-06 17:36"
+ },
+ {
+  "olay": "api_hatasi",
+  "tur": "gundem",
+  "baslik": "Hatay’da 3D yazıcıyla konut projesi! Kendi enerjisini ve suyunu üreten",
+  "kod": 400,
+  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Chke8SJk1574j8LDnTRea\"}",
+  "zaman": "2026-12-06 17:36"
+ },
+ {
+  "olay": "tur",
+  "tur": "konu",
+  "aday": 21,
+  "anahtar": {
+   "var": true,
+   "uzunluk": 108,
+   "bicim": true,
+   "kaynak": "ortam"
+  },
+  "model": "claude-sonnet-4-5",
+  "zaman": "2026-12-06 17:37"
+ },
+ {
+  "olay": "api_hatasi",
+  "tur": "konu",
+  "baslik": "athletic bilbao - real madrid",
+  "kod": 400,
+  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChkeBB1ZrdqAvZoVv2wob\"}",
+  "zaman": "2026-12-06 17:37"
+ },
+ {
+  "olay": "tur",
+  "tur": "konu",
+  "aday": 21,
+  "anahtar": {
+   "var": true,
+   "uzunluk": 108,
+   "bicim": true,
+   "kaynak": "ortam"
+  },
+  "model": "claude-sonnet-4-5",
+  "zaman": "2026-12-06 20:55"
+ },
+ {
+  "olay": "api_hatasi",
+  "tur": "konu",
+  "baslik": "real madrid",
+  "kod": 400,
+  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChkuH4gjB1oxPNoC5JWQN\"}",
+  "zaman": "2026-12-06 20:55"
+ },
+ {
+  "olay": "tur",
+  "tur": "konu",
+  "aday": 21,
+  "anahtar": {
+   "var": true,
+   "uzunluk": 108,
+   "bicim": true,
+   "kaynak": "ortam"
+  },
+  "model": "claude-sonnet-4-5",
+  "zaman": "2026-12-07 00:07"
+ },
+ {
+  "olay": "api_hatasi",
+  "tur": "konu",
+  "baslik": "diyarbakır hava durumu",
+  "kod": 400,
+  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Chm9vugw7N2TZKASHsm6t\"}",
+  "zaman": "2026-12-07 00:07"
+ },
+ {
+  "olay": "tur",
+  "tur": "konu",
+  "aday": 21,
+  "anahtar": {
+   "var": true,
+   "uzunluk": 108,
+   "bicim": true,
+   "kaynak": "ortam"
+  },
+  "model": "claude-sonnet-4-5",
+  "zaman": "2026-12-07 03:16"
+ },
+ {
+  "olay": "api_hatasi",
+  "tur": "konu",
+  "baslik": "houston rockets",
+  "kod": 400,
+  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChmQNr9i2r6xkjQZeTJiZ\"}",
+  "zaman": "2026-12-07 03:17"
+ },
+ {
+  "olay": "tur",
+  "tur": "konu",
+  "aday": 21,
+  "anahtar": {
+   "var": true,
+   "uzunluk": 108,
+   "bicim": true,
+   "kaynak": "ortam"
+  },
+  "model": "claude-sonnet-4-5",
+  "zaman": "2026-12-07 16:33"
+ },
+ {
+  "olay": "api_hatasi",
+  "tur": "konu",
+  "baslik": "federal açık piyasa komitesi",
+  "kod": 400,
+  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChnT6Wjp65AnD4xAFxsd6\"}",
+  "zaman": "2026-12-07 16:33"
+ },
+ {
+  "olay": "tur",
+  "tur": "gundem",
+  "madde": 5,
+  "anahtar": {
+   "var": true,
+   "uzunluk": 108,
+   "bicim": true,
+   "kaynak": "ortam"
+  },
+  "model": "claude-sonnet-4-5",
+  "zaman": "2026-12-07 20:24"
+ },
+ {
+  "olay": "api_hatasi",
+  "tur": "gundem",
+  "baslik": "Hatay’da 3D yazıcıyla konut projesi! Kendi enerjisini ve suyunu üreten",
+  "kod": 400,
+  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChnkhUETLPBvsFzg694GC\"}",
+  "zaman": "2026-12-07 20:24"
+ },
+ {
+  "olay": "tur",
+  "tur": "konu",
+  "aday": 20,
+  "anahtar": {
+   "var": true,
+   "uzunluk": 108,
+   "bicim": true,
+   "kaynak": "ortam"
+  },
+  "model": "claude-sonnet-4-5",
+  "zaman": "2026-12-07 20:24"
+ },
+ {
+  "olay": "api_hatasi",
+  "tur": "konu",
+  "baslik": "erokspor - pendikspor",
+  "kod": 400,
+  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChnkjdT9TdonJUnWAzWxu\"}",
+  "zaman": "2026-12-07 20:24"
+ },
+ {
+  "olay": "tur",
+  "tur": "konu",
+  "aday": 21,
+  "anahtar": {
+   "var": true,
+   "uzunluk": 108,
+   "bicim": true,
+   "kaynak": "ortam"
+  },
+  "model": "claude-sonnet-4-5",
+  "zaman": "2026-12-08 05:49"
+ },
+ {
+  "olay": "api_hatasi",
+  "tur": "konu",
+  "baslik": "van hava durumu",
+  "kod": 400,
+  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChoVni9228dSs1kt2kzbD\"}",
+  "zaman": "2026-12-08 05:49"
+ },
+ {
+  "olay": "tur",
+  "tur": "konu",
+  "aday": 21,
+  "anahtar": {
+   "var": true,
+   "uzunluk": 108,
+   "bicim": true,
+   "kaynak": "ortam"
+  },
+  "model": "claude-sonnet-4-5",
+  "zaman": "2026-12-08 07:25"
+ },
+ {
+  "olay": "api_hatasi",
+  "tur": "konu",
+  "baslik": "emekli zammı 2027",
+  "kod": 400,
+  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Chod8KnUY6Sd7kk2tcrQb\"}",
+  "zaman": "2026-12-08 07:25"
+ },
+ {
+  "olay": "tur",
+  "tur": "gundem",
+  "madde": 5,
+  "anahtar": {
+   "var": true,
+   "uzunluk": 108,
+   "bicim": true,
+   "kaynak": "ortam"
+  },
+  "model": "claude-sonnet-4-5",
+  "zaman": "2026-12-08 19:59"
+ },
+ {
+  "olay": "api_hatasi",
+  "tur": "gundem",
+  "baslik": "Kep Dersi: İhracat Pazarlama ve Marka Konumlandırma - İstanbul Nişanta",
+  "kod": 400,
+  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChpcfGACDrXyjyfUsRYbE\"}",
+  "zaman": "2026-12-08 19:59"
+ },
+ {
+  "olay": "tur",
+  "tur": "konu",
+  "aday": 21,
+  "anahtar": {
+   "var": true,
+   "uzunluk": 108,
+   "bicim": true,
+   "kaynak": "ortam"
+  },
+  "model": "claude-sonnet-4-5",
+  "zaman": "2026-12-08 20:00"
+ },
+ {
+  "olay": "api_hatasi",
+  "tur": "konu",
+  "baslik": "vodafone türkiye",
+  "kod": 400,
+  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Chpch7gmMx6dH7Yz8S8au\"}",
+  "zaman": "2026-12-08 20:00"
+ },
+ {
+  "olay": "tur",
+  "tur": "konu",
+  "aday": 20,
+  "anahtar": {
+   "var": true,
+   "uzunluk": 108,
+   "bicim": true,
+   "kaynak": "ortam"
+  },
+  "model": "claude-sonnet-4-5",
+  "zaman": "2026-12-08 21:32"
+ },
+ {
+  "olay": "atlandi",
+  "tur": "konu",
+  "baslik": "kayseri",
+  "ayrinti": "hassas konu — otomatik yazılmaz",
+  "zaman": "2026-12-08 21:32"
+ },
+ {
+  "olay": "api_hatasi",
+  "tur": "konu",
+  "baslik": "villarreal",
+  "kod": 400,
+  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChpjkgqiESsgRYmFWTcZj\"}",
+  "zaman": "2026-12-08 21:32"
  }
 ]
