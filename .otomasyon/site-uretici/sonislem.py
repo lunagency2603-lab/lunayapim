@@ -649,16 +649,25 @@ def odak_noindex(s, p):
 
 
 def nav_trend_cikar(s, p):
-    """İş sayfalarının üst menüsünde TrendSaphiens bağlantısı olmasın (altbilgideki kalır)."""
+    """İş sayfalarında /trend/ bağlantısı kalmasın (menü, altbilgi, metin içi).
+
+    08.12.2026: trendsaphiens.com alan adının süresi doldu (NXDOMAIN); ara katman
+    lunayapim.com/trend/* isteğini oraya 301'liyor. Her sayfadaki menü ve altbilgi
+    bağlantısı ölü bir alan adına gidiyordu (~860 bağlantı). Menü/altbilgi bağlantısı
+    tamamen çıkar; metin içi yazı bağlantısında yazı kalır, bağlantı kalkar.
+    """
     p = (p or "").replace(os.sep, "/")
     if p.startswith(("trend/", "gundem/", "bulten/")):
         return s
-    m = re.search(r"<nav>.*?</nav>", s, re.S)
-    if not m:
-        return s
-    nav = m.group(0)
-    yn = re.sub(r'\s*<a href="[^"]*trend/"[^>]*>TrendSaphiens</a>', "", nav)
-    return s.replace(nav, yn, 1) if yn != nav else s
+    s = re.sub(r'\s*<a href="[^"]*trend/[^"]*"[^>]*>\s*(Luna)?TrendSaphiens\s*</a>', "", s)
+    def _cevir(m):
+        attrs = re.sub(r'\s*href="[^"]*"', "", m.group(1))
+        attrs = re.sub(r'\s*(target|rel)="[^"]*"', "", attrs)
+        # sınıflı bağlantı (kart/düğme) görünümünü korusun diye span olur; düz bağlantıda yalnız yazı kalır
+        return ("<span%s>%s</span>" % (attrs, m.group(2))) if "class=" in attrs else m.group(2)
+    s = re.sub(r'<a(\s[^>]*?href="(?:\.\./)*/?trend/[^"]*"[^>]*)>(.*?)</a>', _cevir, s, flags=re.S)
+    return s
+
 
 def noindex_liste_uygula(s, p):
     """noindex_liste.txt'deki sayfalara <meta name="robots" content="noindex,follow"> koyar.
@@ -714,8 +723,8 @@ def calistir(kok, desen="**/*.html"):
         except Exception as _ex:
             print("sayfa_duzeni:", p, _ex)
         s = menu_trend(s, on, p)
-        s = nav_trend_cikar(s, p)
         s = altbilgi_yayin(s, on)
+        s = nav_trend_cikar(s, p)
         s = hakkimizda_bagla(s, on, p)
         s = noindex_liste_uygula(s, p)
         s = odak_noindex(s, p)
