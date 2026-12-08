@@ -630,6 +630,36 @@ def yonlendirme_html_esle(kok):
 _NOINDEX_LISTE = None
 
 
+
+# 08.12.2026 — ODAK: lunayapim.com bir prodüksiyon/ajans sitesi. /trend/ (haber, burç, hesaplayıcı),
+# /gundem/ ve /bulten/ 90 günde 1 tık getirdi; işle ilgisiz yüzlerce sayfa sitenin konusunu
+# Google gözünde sulandırıyordu. Sayfalar silinmez, yalnız dizin dışı kalır (noindex,follow) ve
+# üst menüden çıkar; site haritasından sitemap_noindex_cikar düşer. Geri almak: ODAK_NOINDEX = ().
+ODAK_NOINDEX = ("trend/", "gundem/", "bulten/")
+
+
+def odak_noindex(s, p):
+    p = (p or "").replace(os.sep, "/")
+    etiket = '<meta name="robots" content="noindex,follow"><!-- odak-noindex -->'
+    if not ODAK_NOINDEX or not p.startswith(ODAK_NOINDEX):
+        return s.replace(etiket + "\n", "").replace(etiket, "")
+    if "<!-- odak-noindex -->" in s or re.search(r'<meta[^>]+name="robots"[^>]+noindex', s, re.I):
+        return s
+    return s.replace("</head>", etiket + "\n</head>", 1)
+
+
+def nav_trend_cikar(s, p):
+    """İş sayfalarının üst menüsünde TrendSaphiens bağlantısı olmasın (altbilgideki kalır)."""
+    p = (p or "").replace(os.sep, "/")
+    if p.startswith(("trend/", "gundem/", "bulten/")):
+        return s
+    m = re.search(r"<nav>.*?</nav>", s, re.S)
+    if not m:
+        return s
+    nav = m.group(0)
+    yn = re.sub(r'\s*<a href="[^"]*trend/"[^>]*>TrendSaphiens</a>', "", nav)
+    return s.replace(nav, yn, 1) if yn != nav else s
+
 def noindex_liste_uygula(s, p):
     """noindex_liste.txt'deki sayfalara <meta name="robots" content="noindex,follow"> koyar.
 
@@ -684,9 +714,11 @@ def calistir(kok, desen="**/*.html"):
         except Exception as _ex:
             print("sayfa_duzeni:", p, _ex)
         s = menu_trend(s, on, p)
+        s = nav_trend_cikar(s, p)
         s = altbilgi_yayin(s, on)
         s = hakkimizda_bagla(s, on, p)
         s = noindex_liste_uygula(s, p)
+        s = odak_noindex(s, p)
         s = gizlilik_ekle(s, on)
         s = surumle(s)
         s = varlik_surumu(s, kok)
