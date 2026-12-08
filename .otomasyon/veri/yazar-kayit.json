@@ -2,27 +2,6 @@
  {
   "olay": "tur",
   "tur": "konu",
-  "aday": 21,
-  "anahtar": {
-   "var": true,
-   "uzunluk": 108,
-   "bicim": true,
-   "kaynak": "ortam"
-  },
-  "model": "claude-sonnet-4-5",
-  "zaman": "2026-11-15 19:23"
- },
- {
-  "olay": "api_hatasi",
-  "tur": "konu",
-  "baslik": "ravenna",
-  "kod": 400,
-  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ch52HUqTNHhyv4wCNUTjj\"}",
-  "zaman": "2026-11-15 19:23"
- },
- {
-  "olay": "tur",
-  "tur": "konu",
   "aday": 20,
   "anahtar": {
    "var": true,
@@ -2907,5 +2886,26 @@
   "kod": 400,
   "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChoVni9228dSs1kt2kzbD\"}",
   "zaman": "2026-12-08 05:49"
+ },
+ {
+  "olay": "tur",
+  "tur": "konu",
+  "aday": 21,
+  "anahtar": {
+   "var": true,
+   "uzunluk": 108,
+   "bicim": true,
+   "kaynak": "ortam"
+  },
+  "model": "claude-sonnet-4-5",
+  "zaman": "2026-12-08 07:25"
+ },
+ {
+  "olay": "api_hatasi",
+  "tur": "konu",
+  "baslik": "emekli zammı 2027",
+  "kod": 400,
+  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Chod8KnUY6Sd7kk2tcrQb\"}",
+  "zaman": "2026-12-08 07:25"
  }
 ]
