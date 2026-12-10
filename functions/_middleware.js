@@ -34,7 +34,11 @@ const KOK_DOSYA = new Set([
 ]);
 const URL_ATTR = ["href", "src", "action", "poster", "data-src", "data-url"];
 
-const canli = (env) => String(env.TRENDSAPHIENS_CANLI || "") === "1";
+// 08.12.2026: trendsaphiens.com alan adının süresi doldu (NXDOMAIN). Alan adı geri alınana kadar
+// lunayapim.com/trend/* ölü adrese 301'lenmesin; sayfalar burada (noindex) sunulur.
+// Alan adı geri alınıp Cloudflare'a bağlanınca bu satırı false yap.
+const TS_ALAN_ADI_KAPALI = true;
+const canli = (env) => !TS_ALAN_ADI_KAPALI && String(env.TRENDSAPHIENS_CANLI || "") === "1";
 
 function tsHost(host, env) {
   if (TS_HOSTS.has(host)) return true;
