@@ -1,118 +1,5 @@
 [
  {
-  "olay": "api_hatasi",
-  "tur": "gundem",
-  "baslik": "Başkan Büyükkılıç, Erkilet Camikebir’deki Kentsel Dönüşüm Projesini İn",
-  "kod": 400,
-  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ch8gQspCWBwbKZiVCj2Tv\"}",
-  "zaman": "2026-11-17 17:45"
- },
- {
-  "olay": "tur",
-  "tur": "konu",
-  "aday": 21,
-  "anahtar": {
-   "var": true,
-   "uzunluk": 108,
-   "bicim": true,
-   "kaynak": "ortam"
-  },
-  "model": "claude-sonnet-4-5",
-  "zaman": "2026-11-17 17:45"
- },
- {
-  "olay": "api_hatasi",
-  "tur": "konu",
-  "baslik": "palamut",
-  "kod": 400,
-  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ch8gSdjvXKyCn76JVWEoT\"}",
-  "zaman": "2026-11-17 17:45"
- },
- {
-  "olay": "tur",
-  "tur": "konu",
-  "aday": 21,
-  "anahtar": {
-   "var": true,
-   "uzunluk": 108,
-   "bicim": true,
-   "kaynak": "ortam"
-  },
-  "model": "claude-sonnet-4-5",
-  "zaman": "2026-11-17 19:03"
- },
- {
-  "olay": "api_hatasi",
-  "tur": "konu",
-  "baslik": "van deprem",
-  "kod": 400,
-  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ch8nQCRZUgRwzF8RsX2T7\"}",
-  "zaman": "2026-11-17 19:03"
- },
- {
-  "olay": "tur",
-  "tur": "konu",
-  "aday": 21,
-  "anahtar": {
-   "var": true,
-   "uzunluk": 108,
-   "bicim": true,
-   "kaynak": "ortam"
-  },
-  "model": "claude-sonnet-4-5",
-  "zaman": "2026-11-18 00:31"
- },
- {
-  "olay": "api_hatasi",
-  "tur": "konu",
-  "baslik": "anne yarısı 8 bölüm izle",
-  "kod": 400,
-  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ch9DRYmMs182rA526juKm\"}",
-  "zaman": "2026-11-18 00:32"
- },
- {
-  "olay": "tur",
-  "tur": "konu",
-  "aday": 21,
-  "anahtar": {
-   "var": true,
-   "uzunluk": 108,
-   "bicim": true,
-   "kaynak": "ortam"
-  },
-  "model": "claude-sonnet-4-5",
-  "zaman": "2026-11-18 03:58"
- },
- {
-  "olay": "api_hatasi",
-  "tur": "konu",
-  "baslik": "memur maaşı zam oranı",
-  "kod": 400,
-  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011Ch9VCdsSnpqaVprqSNTyV\"}",
-  "zaman": "2026-11-18 03:58"
- },
- {
-  "olay": "tur",
-  "tur": "konu",
-  "aday": 18,
-  "anahtar": {
-   "var": true,
-   "uzunluk": 108,
-   "bicim": true,
-   "kaynak": "ortam"
-  },
-  "model": "claude-sonnet-4-5",
-  "zaman": "2026-11-18 14:46"
- },
- {
-  "olay": "api_hatasi",
-  "tur": "konu",
-  "baslik": "emekli zammı 2027",
-  "kod": 400,
-  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChALbXtdmNnB7wW4FiYi2\"}",
-  "zaman": "2026-11-18 14:46"
- },
- {
   "olay": "tur",
   "tur": "gundem",
   "madde": 5,
@@ -2915,5 +2802,88 @@
   "kod": 400,
   "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChspxXkC9diAarjUKpoAP\"}",
   "zaman": "2026-12-10 12:42"
+ },
+ {
+  "olay": "tur",
+  "tur": "konu",
+  "aday": 10,
+  "anahtar": {
+   "var": true,
+   "uzunluk": 108,
+   "bicim": true,
+   "kaynak": "ortam"
+  },
+  "model": "claude-sonnet-4-5",
+  "zaman": "2026-12-11 00:13"
+ },
+ {
+  "olay": "atlandi",
+  "tur": "konu",
+  "baslik": "avrupa ligi puan durumları",
+  "ayrinti": "bağımsız kaynak 0 (<2)",
+  "zaman": "2026-12-11 00:13"
+ },
+ {
+  "olay": "atlandi",
+  "tur": "konu",
+  "baslik": "leandro trossard",
+  "ayrinti": "bağımsız kaynak 0 (<2)",
+  "zaman": "2026-12-11 00:13"
+ },
+ {
+  "olay": "atlandi",
+  "tur": "konu",
+  "baslik": "afc bournemouth",
+  "ayrinti": "bağımsız kaynak 0 (<2)",
+  "zaman": "2026-12-11 00:13"
+ },
+ {
+  "olay": "atlandi",
+  "tur": "konu",
+  "baslik": "hava durumu diyarbakır",
+  "ayrinti": "bağımsız kaynak 0 (<2)",
+  "zaman": "2026-12-11 00:14"
+ },
+ {
+  "olay": "atlandi",
+  "tur": "konu",
+  "baslik": "rıdvan yılmaz",
+  "ayrinti": "bağımsız kaynak 0 (<2)",
+  "zaman": "2026-12-11 00:14"
+ },
+ {
+  "olay": "atlandi",
+  "tur": "konu",
+  "baslik": "doue",
+  "ayrinti": "bağımsız kaynak 0 (<2)",
+  "zaman": "2026-12-11 00:14"
+ },
+ {
+  "olay": "atlandi",
+  "tur": "konu",
+  "baslik": "moreira",
+  "ayrinti": "bağımsız kaynak 0 (<2)",
+  "zaman": "2026-12-11 00:14"
+ },
+ {
+  "olay": "atlandi",
+  "tur": "konu",
+  "baslik": "hava durumu mardin",
+  "ayrinti": "bağımsız kaynak 0 (<2)",
+  "zaman": "2026-12-11 00:15"
+ },
+ {
+  "olay": "atlandi",
+  "tur": "konu",
+  "baslik": "game awards",
+  "ayrinti": "bağımsız kaynak 0 (<2)",
+  "zaman": "2026-12-11 00:15"
+ },
+ {
+  "olay": "atlandi",
+  "tur": "konu",
+  "baslik": "ريال سوسيداد ضد نادي تورينسي",
+  "ayrinti": "bağımsız kaynak 0 (<2)",
+  "zaman": "2026-12-11 00:15"
  }
 ]
