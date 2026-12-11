@@ -1,27 +1,6 @@
 [
  {
   "olay": "tur",
-  "tur": "gundem",
-  "madde": 5,
-  "anahtar": {
-   "var": true,
-   "uzunluk": 108,
-   "bicim": true,
-   "kaynak": "ortam"
-  },
-  "model": "claude-sonnet-4-5",
-  "zaman": "2026-11-18 17:25"
- },
- {
-  "olay": "api_hatasi",
-  "tur": "gundem",
-  "baslik": "Muğla'daki 1 milyar TL'lik otel satışında dikkat çeken detay! Yeni sah",
-  "kod": 400,
-  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChAYhikZ4DCMw5czhP6Jx\"}",
-  "zaman": "2026-11-18 17:25"
- },
- {
-  "olay": "tur",
   "tur": "konu",
   "aday": 21,
   "anahtar": {
@@ -2885,5 +2864,26 @@
   "baslik": "ريال سوسيداد ضد نادي تورينسي",
   "ayrinti": "bağımsız kaynak 0 (<2)",
   "zaman": "2026-12-11 00:15"
+ },
+ {
+  "olay": "tur",
+  "tur": "konu",
+  "aday": 21,
+  "anahtar": {
+   "var": true,
+   "uzunluk": 108,
+   "bicim": true,
+   "kaynak": "ortam"
+  },
+  "model": "claude-sonnet-4-5",
+  "zaman": "2026-12-11 08:54"
+ },
+ {
+  "olay": "api_hatasi",
+  "tur": "konu",
+  "baslik": "aydın hava durumu",
+  "kod": 400,
+  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChuRKE6bdqwZmMi1dZRH4\"}",
+  "zaman": "2026-12-11 08:54"
  }
 ]
