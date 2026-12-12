@@ -1,20 +1,5 @@
 [
  {
-  "olay": "atlandi",
-  "tur": "konu",
-  "baslik": "coritiba - santos",
-  "ayrinti": "bağımsız kaynak 1 (<2)",
-  "zaman": "2026-11-19 05:35"
- },
- {
-  "olay": "api_hatasi",
-  "tur": "konu",
-  "baslik": "ankara",
-  "kod": 400,
-  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChBWQtWUK62dRf7mBam4s\"}",
-  "zaman": "2026-11-19 05:35"
- },
- {
   "olay": "tur",
   "tur": "konu",
   "aday": 21,
@@ -2886,5 +2871,26 @@
   "kod": 400,
   "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChvpGW6NWHtbLfTnBfjZK\"}",
   "zaman": "2026-12-12 02:35"
+ },
+ {
+  "olay": "tur",
+  "tur": "konu",
+  "aday": 21,
+  "anahtar": {
+   "var": true,
+   "uzunluk": 108,
+   "bicim": true,
+   "kaynak": "ortam"
+  },
+  "model": "claude-sonnet-4-5",
+  "zaman": "2026-12-12 09:23"
+ },
+ {
+  "olay": "api_hatasi",
+  "tur": "konu",
+  "baslik": "dušan alimpijević",
+  "kod": 400,
+  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChwMNkpRjZMiuG1Cc7jfW\"}",
+  "zaman": "2026-12-12 09:23"
  }
 ]
