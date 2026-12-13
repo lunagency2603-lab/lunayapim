@@ -1,0 +1,889 @@
+{
+ "tarih": "2026-12-10",
+ "aranan": [
+  {
+   "baslik": "merkez bankası faiz kararı ne zaman",
+   "hacim": "100+",
+   "haber_baslik": "Merkez Bankası bugün faiz kararını açıklayacak: Beklentiler ne yönde?",
+   "haber_url": "https://www.bbc.com/turkce/articles/cmd61pnldv58o",
+   "haber_kaynak": "BBC",
+   "resim": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSYkcjAOV5zsFltLUFIgAx2oCcQVilgCjh58FtUUsPULoc8TfLddIyP6EZExUg",
+   "bolum": "piyasalar"
+  },
+  {
+   "baslik": "abdullah buğra taşkınsoy",
+   "hacim": "500+",
+   "haber_baslik": "Fenerbahçe-Trabzonspor derbisinin hakemi açıklandı",
+   "haber_url": "https://www.ntvspor.net/futbol/galeri-fenerbahce-trabzonspor-derbisinin-hakemini-aciklandi-434536",
+   "haber_kaynak": "NTVSpor",
+   "resim": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKCibCvkklD6F5_HaC5J3W2N0X3t3unrKutFR6rzkZHcy54fQw7sx6C8EJNvk",
+   "bolum": "spor"
+  },
+  {
+   "baslik": "atina",
+   "hacim": "200+",
+   "haber_baslik": "Atina’dan Tarihi İtiraf: Yunanistan Türkiye İçin Tehdit Değil",
+   "haber_url": "https://www.savunmasanayist.com/atinadan-tarihi-itiraf-yunanistan-turkiye-icin-tehdit-degil/",
+   "haber_kaynak": "SavunmaSanayiST",
+   "resim": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzj6-WRC9YZTXl_pDHTHp-q4be35lRfnndhVeIvcooHD1DH6UpSyfOg2RMnDE",
+   "bolum": "haber"
+  },
+  {
+   "baslik": "subay",
+   "hacim": "200+",
+   "haber_baslik": "İstihdam teşviki üç yıl uzatıldı",
+   "haber_url": "https://www.sozcu.com.tr/istihdam-tesviki-uc-yil-uzatildi-p388288",
+   "haber_kaynak": "Sözcü Gazetesi",
+   "resim": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSqvY9L8ad6nf2LRnfKjC1mLFMDsnD607bEW7TzEBoj2JYr8RP_50XIJrPNg1k",
+   "bolum": "haber"
+  },
+  {
+   "baslik": "turkish airlines",
+   "hacim": "200+",
+   "haber_baslik": "Middle East conflict drives Turkish Airlines' expansion, chairman says",
+   "haber_url": "https://www.turkiyetoday.com/business/middle-east-conflict-drives-turkish-airlines-expansion-chairman-says-3234160",
+   "haber_kaynak": "Türkiye Today",
+   "resim": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSHHpNGTxw3Pzq7cRVfSVTzvaM6RKkBjrHhOiiVVxVjMGt3Q5eudBxHCDDGnFQ",
+   "bolum": "haber"
+  },
+  {
+   "baslik": "jandarma",
+   "hacim": "200+",
+   "haber_baslik": "Giresun'da kaymakam jandarmayı denetledi: Yağmur Şimşek'in görüntüleri tartışma yarattı",
+   "haber_url": "https://www.internethaber.com/giresunda-kaymakam-jandarmayi-denetledi-yagmur-simsekin-goruntuleri-tartisma-yaratti-2471676h.htm",
+   "haber_kaynak": "İnternet Haber",
+   "resim": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSWBXLg9A7Y6Vy2k3xS_XDTsSxdMCsdpIuN6LPbfEnpTSCnyftBth-85Ws6nJE",
+   "bolum": "haber"
+  },
+  {
+   "baslik": "enerji",
+   "hacim": "200+",
+   "haber_baslik": "Enerji piyasasında yeni dönem! Elektrik ve doğal gazda önemli değişiklikler",
+   "haber_url": "https://bigpara.hurriyet.com.tr/haberler/genel-haberler/enerji-piyasasinda-yeni-donem-elektrik-ve-dogal-gazda-onemli-degisiklikler_ID102303711/",
+   "haber_kaynak": "Bigpara",
+   "resim": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR2ql_GKV_qtClgR-ZpO4a23sjCtrNRYUlbl1QNQLlU_zjz432lN6UBNrcAPHw",
+   "bolum": "muhendislik"
+  },
+  {
+   "baslik": "ihh",
+   "hacim": "100+",
+   "haber_baslik": "İHH 20 ülkede kış çalışması başlattı",
+   "haber_url": "https://www.dha.com.tr/yerel-haberler/istanbul/ihh-20-ulkede-kis-calismasi-baslatti-2997246",
+   "haber_kaynak": "DHA | Demirören Haber Ajansı",
+   "resim": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRuXfotGsWXF5qzSrvRcVhMwVoyXQygMGRxkWHndglu50vBsAIxEC-7hSU6OwQ",
+   "bolum": "haber"
+  },
+  {
+   "baslik": "izban",
+   "hacim": "500+",
+   "haber_baslik": "Haberler | İZBAN hattında iki yeni durak için çalışmalar sürüyor",
+   "haber_url": "https://www.izmir.bel.tr/tr/Haberler/izban-hattinda-iki-yeni-durak-icin-calismalar-suruyor/59990/156",
+   "haber_kaynak": "İzmir Büyükşehir Belediyesi",
+   "resim": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhOpV-i4ngGV3Df1x7FPe4T1S7gT0u9IuuOTDvZ_M4h5vQciYDyKOlh3EwSMg",
+   "bolum": "haber"
+  },
+  {
+   "baslik": "meryem uzerli",
+   "hacim": "200+",
+   "haber_baslik": "Damat Tween GQ Men of the Year 2026 gecesinde tasarımlarıyla yer aldı",
+   "haber_url": "https://www.aa.com.tr/tr/isdunyasi/genel/damat-tween-gq-men-of-the-year-2026-gecesinde-tasarimlariyla-yer-aldi/706139",
+   "haber_kaynak": "Anadolu Ajansı",
+   "resim": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR0xCMD2xDBk0mJT0KisBrt-4hdIGFtnRfryuBkk40Px2V_WvjNIbXknYli5tI",
+   "bolum": "haber"
+  }
+ ],
+ "bolumler": {
+  "piyasalar": [
+   {
+    "baslik": "Fed yılı faiz artışıyla kapattı - Bloomberght",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5EQ0xMaGs2MG44MVJoMll4RWVlTS1lWkhORjV6RExmYzRIMGhfcGRYMTI2TVp0OWtRanhMZlg1NkYyVlB4bUNZZWphQnNZS3ViQ0FPcVlIQUxxTGlNTTFQQTVtdTFmNUFHMk1Udmt5WnVSUkk0MGc?oc=5",
+    "kaynak": "Bloomberght",
+    "tarih": "Thu, 10 Dec 2026 05:19:29 GMT",
+    "ozet": "Fed yılı faiz artışıyla kapattı Bloomberght"
+   },
+   {
+    "baslik": "ING'den dolar ve euro tahmini: Güçlü dolar dönemi 2027'nin ilk çeyreğinde sürebilir - Foreks.com",
+    "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQa0JzMGxidWhiSXBveU82VGc4ei0zVkVVT0xZMVRGTFJtcGY0Rm1TbmZ1S01xR0t5NmN0ZVY3RWtwWUpwWGRoYjRfWWQtRG53M0h4QXMycW9UMUlHYUowOWhkMHlFaXY2ZTJuSlBRMzVraDkzQjVVSVI4bU1Bb2YxWURFbS1yT2hfUE83endDRmdBdnBnY3VvUmVjWW1RTU5PZUU3ZU5pSndqcjlodUlGeGd2Y2p3UjJNWWFwU0ktUlF2d0duNXZjOU1melg0V0xIUzVhaTlIc1AtSkVqUmNueDNlRWtrd1kwWTVOQ05iWk5jS09GNGc?oc=5",
+    "kaynak": "Foreks.com",
+    "tarih": "Thu, 10 Dec 2026 07:52:27 GMT",
+    "ozet": "ING'den dolar ve euro tahmini: Güçlü dolar dönemi 2027'nin ilk çeyreğinde sürebilir Foreks.com"
+   },
+   {
+    "baslik": "Yılın son faiz kararı bugün açıklanacak - TRT Haber",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMTBsM3N1SktCWVpCYVdtdU1tclVlMEFEWG5TdWdjUWJrZzVFQnQybkJOREFFV0xzTS15QmNMSF9fM2xaRFJNUEk0NWowU3hrQUFBNFZRRjA5RVQ2RTBmZThFYlE4a0FWQ3dOWWN5eWZ1YnhGa1VGRG8zXzRlamJDVWFWdFR2UWtfdnlQd29kS20xUC1D?oc=5",
+    "kaynak": "TRT Haber",
+    "tarih": "Wed, 09 Dec 2026 21:05:00 GMT",
+    "ozet": "Yılın son faiz kararı bugün açıklanacak TRT Haber"
+   },
+   {
+    "baslik": "Gözler Merkez Bankası'nda. Yılın son faiz kararı bugün açıklanacak - NTV Haber",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQUFGYW5QYnpkWWZ2Z0JyU29abFhmc0p6VksyY21sR3FDSGdTV21FTlloZXc4RWtZaURkNmhuSHMwd3N0QkJRMGdKcF8zaGJ1YzNBcG0zbk5nWWR0R0hGR2xXMEVHTkRLM1VsaW5fN1h5YTk2amJKMk9kemxLeElFQk9DTDdvOFZPWFhxMl9ldlh3eS1Ic2hRd0J2TGpMQW44OHh6THRn?oc=5",
+    "kaynak": "NTV Haber",
+    "tarih": "Thu, 10 Dec 2026 05:52:17 GMT",
+    "ozet": "Gözler Merkez Bankası'nda. Yılın son faiz kararı bugün açıklanacak NTV Haber"
+   },
+   {
+    "baslik": "Borsa güne nasıl başladı? – 10 Aralık 2026 - Diken",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE44REFMY3hISF82WHdFMXhFY1NXbE1XSzFXTFFQRjBNalNEUDhmOVg2R09Tc1h4QjYwaFB2Mk5PQVhnMkFVcU1taS1FWS1aRVJiT3dVQ1M3OGtEelBWSGRacXJPaGJucjAwZzdRTTVFM3JQajg?oc=5",
+    "kaynak": "Diken",
+    "tarih": "Thu, 10 Dec 2026 07:02:04 GMT",
+    "ozet": "Borsa güne nasıl başladı? – 10 Aralık 2026 Diken"
+   },
+   {
+    "baslik": "Fed yılı faiz artışıyla kapattı | Trump: \"Ekonomiyi öldürmek için her şeyi yapıyorlar\" - Medyascope",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1wVEVodTZNTHZ0UHBUTU4yU0FOaU1mTm00ZzdFT1A0dXlMOGhLQnFQNVBRb0pjNzFjZFNwalJJaENmUGQwRUxMOXVWRFk2Ml9uVkJ2UndrRGdxaW5JWkN5eEgyX091WVROM0x5LVBrOHg4YjA?oc=5",
+    "kaynak": "Medyascope",
+    "tarih": "Thu, 10 Dec 2026 08:03:45 GMT",
+    "ozet": "Fed yılı faiz artışıyla kapattı | Trump: \"Ekonomiyi öldürmek için her şeyi yapıyorlar\" Medyascope"
+   },
+   {
+    "baslik": "Fed, faiz oranını 25 baz puan artırdı - Anadolu Ajansı",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1NQ0JlWkdBTG11dkVBUXB4bXI2UWZFYm9reE95WFZraUlmUnZONWoxeG91V0lJOUcxVTBBUTVtT2Z1NzV2T3I0a1Q5X25RcE9LVEo1enFram5VZ1pPX3FtY2JLZ2J0c3pVUzJ2dUVIYklnZ2pXOS1SYXBmNnV2QQ?oc=5",
+    "kaynak": "Anadolu Ajansı",
+    "tarih": "Wed, 09 Dec 2026 22:30:21 GMT",
+    "ozet": "Fed, faiz oranını 25 baz puan artırdı Anadolu Ajansı"
+   },
+   {
+    "baslik": "ING: Yüksek reel faiz doları desteklemeyi sürdürecek - Ekonomim",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOd2RpbWVyT29KT3htcG51YkxJbFNzYVZwNTFsdXpubVY5eENfckdJLXdXeVhJZFRfYlN6WW9INFlFalVsc0dRblJFRGJ0VlJ5eTFSOHBTdjlwN25JSmN4QkxyRU5RckVhMnVVYnNpY2RSUWgxZmRpTGJMZGhWV3RZWi1RTWRZMDNNbjJCVlZ1ZGl3MElGMnBHWGdNeUhrcndCbkhjNGUyaFRTdw?oc=5",
+    "kaynak": "Ekonomim",
+    "tarih": "Thu, 10 Dec 2026 07:08:00 GMT",
+    "ozet": "ING: Yüksek reel faiz doları desteklemeyi sürdürecek Ekonomim"
+   },
+   {
+    "baslik": "FED FAİZ SONRASI ALTIN FİYATLARI 10 ARALIK: Altın ne kadar oldu? Altın fiyatları yükseldi mi? Gram, çeyrek, yarım ve tam altın alış-satış fiyatı! - Uzmanpara",
+    "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQcFdJY3dkZDdRS1p2Y3UtSTJIQkJUbDQ5WmU4aHlJTGdwbVVKWWh4dmg0SGhDdXc0YTl2dndnUWVBTWhtV3BJX1hFZ0F6UmxwZ0VDWlFNc0ViNzQ0ZklvNzBxcXBxVk5BckRjWW9lajlOc2V0NlZEUWVUNDZVWEZmM3RsMFF1RVpDUmFYU2ZxUDAxRDFaYVVnV3JrVG84ZGx5YTNXUW5RZGlwdGh2b2p3X1p6Ti04UVZJWHJhZ2VUd0s0RzVTbWlaUlFPMFBMUmplV2N4QjdjeFptOFVzT1FNdmpqZFJqZzNEdHR5TXBxX2xnYmVUeXk4cg?oc=5",
+    "kaynak": "Uzmanpara",
+    "tarih": "Thu, 10 Dec 2026 07:46:47 GMT",
+    "ozet": "FED FAİZ SONRASI ALTIN FİYATLARI 10 ARALIK: Altın ne kadar oldu? Altın fiyatları yükseldi mi? Gram, çeyrek, yarım ve tam altın alış-satış fiyatı! Uzmanpara"
+   },
+   {
+    "baslik": "Fed’den Sürpriz: 2027’de İki Faiz Artışı Sinyali - BeInCrypto",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1EYkE2bnEyVVk2d0xIWUs4aXk2NE1tbjN1Z1U3OC1zbmozQXV5d3J4Nmk3V3FMbGpTVTQ4cGZDbmVKckhyYVJlSF83dUZqOWJ5Y3hTZURvbkw2N0g2ZkNETzc4NlJMOWZpNzJFVg?oc=5",
+    "kaynak": "BeInCrypto",
+    "tarih": "Thu, 10 Dec 2026 08:12:00 GMT",
+    "ozet": "Fed’den Sürpriz: 2027’de İki Faiz Artışı Sinyali BeInCrypto"
+   }
+  ],
+  "ekran": [
+   {
+    "baslik": "Sevilen dizi final yapıyor: Son bölüm tarihi belli oldu - Sözcü Gazetesi",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQR2pyRmptWWZDc1B2aHhZR3V0VHBFcTVsMnJ4Rkd4LXRDdWdfN2lRQm9FeV9qYTNuZGFFdXcwUDZJQ0N2UFJLT1ZsOVVac0JFVnBrOUxhdG5KOGlyX1kxcHZpY3hrS0JGYUc2aXZtcVNfZHVIbjRTWTdrR1dmSllLeThCS092WkZfNUJXYVhWc2Y?oc=5",
+    "kaynak": "Sözcü Gazetesi",
+    "tarih": "Fri, 04 Dec 2026 10:35:35 GMT",
+    "ozet": "Sevilen dizi final yapıyor: Son bölüm tarihi belli oldu Sözcü Gazetesi"
+   },
+   {
+    "baslik": "\"Susuz Yaz\" ilk bölümüyle gönülleri fethetti! - Kanal D",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSmI2LW1zSUxmSVdNb2xXdXdlN1lLTWZOWFlfUTE1M0xPT1B1NVhBdVdFZ2duMTRLeU9GeEpXWHd4eVRJRi1IVEdMMkt0X1VaWXJMRkU5amFZcFRTN0Z3dVRKTk9YRjhVTGprcm9QTXlVQ1pxb2otNGtiVjhfWjM1bnl2NGhEYlIyZ0lYTHBjX1hMcHliYXc?oc=5",
+    "kaynak": "Kanal D",
+    "tarih": "Thu, 03 Dec 2026 13:47:03 GMT",
+    "ozet": "\"Susuz Yaz\" ilk bölümüyle gönülleri fethetti! Kanal D"
+   },
+   {
+    "baslik": "SUSUZ YAZ HANGİ GÜN? Kanal D yeni dizi Susuz Yaz nerede çekiliyor, konusu nedir, oyuncuları kimler? - CNN Türk",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOTnl2Z0hsRTFySjhvWExqVTBTenBEUWFpaGd6YldBZjF1X05JNEVpRVpEckhXVGw3QV94a3huU2NFRDJmUFB3VmlmZm0zRXhzSHNuZWdZdlR0M3RfNDRtbVVheW1qWVp0eVdCc2lfVG54bkFKSHUzV0FfejNWTWhHcTBDbHoyWU1nWmpiU2N4V3VsdjdCSXl6Q2tPeWc1MC1zZWRuSUowNHZZcXFwVk9sbEs5U2haR29odDdRX1lFSjlXTGdiMGczUkFTZWx1c0hZ?oc=5",
+    "kaynak": "CNN Türk",
+    "tarih": "Fri, 04 Dec 2026 19:11:00 GMT",
+    "ozet": "SUSUZ YAZ HANGİ GÜN? Kanal D yeni dizi Susuz Yaz nerede çekiliyor, konusu nedir, oyuncuları kimler? CNN Türk"
+   },
+   {
+    "baslik": "Muğlalı Yapımcı Burak Temiz’den Yeni Dizi: “GİRDAP” YouTube’da Yayında - Muğla Gazetesi",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMXRoTEY0bkxNcHlKaDRXM1h5S0k4c2s3S1lhR3pfazlsT0ktYmJ0dERHdjZfTmtqY3dOSGwyMmY3YXlUb0pqbV9VVEkxTm1TdWI4dTktOHpXQVgybWhCd3FwR1E5Y3lpQnJCRmx1ZFpPTUdMM3ZkbVk0bm1WSzdxTHI3UTNfLWcydnVfN3pZc29qbGs0eE5zY0U4RTF4dlY5RGpKZHJWeTEwNWNVNVYwdkdXQ1JfQU1Sdy1VQ1k3UFQ3dw?oc=5",
+    "kaynak": "Muğla Gazetesi",
+    "tarih": "Mon, 07 Dec 2026 17:36:36 GMT",
+    "ozet": "Muğlalı Yapımcı Burak Temiz’den Yeni Dizi: “GİRDAP” YouTube’da Yayında Muğla Gazetesi"
+   },
+   {
+    "baslik": "» ‘Örümcek-Adam: Yepyeni Bir Gün’ bu hafta vizyonda - 10Haber",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOek44Q1M0djlocEhTM21nckpZX1VNR0RacmJQcmFRTUIySVJXSE4yWG5JVzQySXlrMVRkWC01Z1Z5VFNOWnY4RWg0Um40enFWN0NteG5DUmpPcGRGRXBpaUxndGo3VkZSR3NUaU9GNEl3NW9HZGU5aUhGaW1vdFFSRXNpS1JkWWFwV0xyQlhuTzc?oc=5",
+    "kaynak": "10Haber",
+    "tarih": "Thu, 03 Dec 2026 10:15:08 GMT",
+    "ozet": "» ‘Örümcek-Adam: Yepyeni Bir Gün’ bu hafta vizyonda 10Haber"
+   },
+   {
+    "baslik": "Çiçeklerin Suyunu Değiştirmek ve Sinemada İzlenebilecek Diğer Filmler - Sortir à Paris",
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNc2JIaFVWVDNicm9NU1daOEEtMkVxOWdXZHB5MHc3TGQ4Q2w3b0RLTFpkQVBmb2FIeV9vellOMVZKQUxLX2JSWlZ0S3JlbkExQVViWGpNa0dMSXUyVkpYdE1Ja284SWUyOUlnSm9reWNNZi1WeFdabzRFUTRQV2ozR2RvREFYOGczTklFWE4zOWZxUE1UZ3czQlNaekNSbUc4Z1ZSM1hLa0k0cmsyWkg2SmpLMHlXVkVabWRRU0xxa1ctMGo4QU85TjdJdVFvYlNSMjZEUG5MUUE?oc=5",
+    "kaynak": "Sortir à Paris",
+    "tarih": "Mon, 07 Dec 2026 08:00:00 GMT",
+    "ozet": "Çiçeklerin Suyunu Değiştirmek ve Sinemada İzlenebilecek Diğer Filmler Sortir à Paris"
+   },
+   {
+    "baslik": "2 Aile Arasında gişede rekor kırdı: Son 7 yılın en iyi yerli film açılışı - gdh dijital",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNmJIMjU0S0R0TUwwQktoMTg3cGFUUS0tVnlvVXdCTXgwRWFib0llR2hiLVU3c29fZlBsZkZ4LWJ1blk2QUVUN2xJT1N1Z2F2bEsyVnM4UlE0NzltRVc3QkZpcE14TmpkV1o5YjZhVTRndDk2OTNUSVFDUmtQcDFxWGJZb2xPM3M0NGZJRnVqWER1dFVROHduSVpHZUQ0SXNxc2VNLXNnTjhZOVRqZ3hSQTZDVDc?oc=5",
+    "kaynak": "gdh dijital",
+    "tarih": "Tue, 08 Dec 2026 08:00:03 GMT",
+    "ozet": "2 Aile Arasında gişede rekor kırdı: Son 7 yılın en iyi yerli film açılışı gdh dijital"
+   },
+   {
+    "baslik": "Yeni Dizi Tuzlu Kahve Oyuncuları Kimler? Tuzlu Kahve dizisi konusu nedir, ne zaman başlıyor? - Milliyet",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMUQ1aG5Wamx2d0FBX0xyc2FIa21sS3k0ZVFFZmJEVzhBOWIxZllBcFA5R0tGZm9ZZlFHLUVXYmZBNGRvSVMyZ3hlX09OYlJscFdBLVlVZVhqbFVsaHVnNHoxVFF2NjVXYlpWSFlYR1lPMHJHR1BsQzN6VEl4VHlsc3RXMEZBY21CeFFzLW5sQVJtT3Q1VGlGNEhuajgzdU53ckJkQW4xbVVvSmpkWFVveUtmdk45SUJad3hSQUhQS05GSlA4WXJuVg?oc=5",
+    "kaynak": "Milliyet",
+    "tarih": "Tue, 08 Dec 2026 11:39:00 GMT",
+    "ozet": "Yeni Dizi Tuzlu Kahve Oyuncuları Kimler? Tuzlu Kahve dizisi konusu nedir, ne zaman başlıyor? Milliyet"
+   },
+   {
+    "baslik": "Yeni Sezona Bir Dizi Daha Ekleniyor: TV8'e Yeni Dizi Geliyor - Onedio",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRlJKRDhSYWQxS0k0WkNjZXZCNjVVNHJScEhSZ1lMLTlYek45NU8zblJPZURMV0FlSnItZXZoNmxQU0p3dFJma3BmNzMyQV8tT3hvM2cxQ1FzMVVDYzBIUzJPV1FFNXVCTnBaazU0Nkc2c1FVdVdHTS02UlNzMGE4c2JYV01jQ0JxUGh3eHJXX2R0SzhXRDhJ?oc=5",
+    "kaynak": "Onedio",
+    "tarih": "Wed, 09 Dec 2026 17:41:00 GMT",
+    "ozet": "Yeni Sezona Bir Dizi Daha Ekleniyor: TV8'e Yeni Dizi Geliyor Onedio"
+   },
+   {
+    "baslik": "3 Dizi Final Yapıyor, 2 Dizi Başlıyor: Güncel Dizi Takvimi Netleşti - Onedio",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSlFoLWNkZzJSbHo1N3lYSlZNc2daZkZJZEE5akJsZ09SN0NfWUxGTGtFQUhKNlBwRzV4RXdyYnFGbUE3S3FuMGJLZ1lYdTRIV1RrenBXeHhNbGlyQzMydU9tZ0VELTRzY1JLdUc3REVEN19qUHltVDZzQVVqZUdFTGdXa2dfYVZNSTJ5X3lqai1KV19HbzdRVFRoTWw1YVk?oc=5",
+    "kaynak": "Onedio",
+    "tarih": "Wed, 09 Dec 2026 06:55:07 GMT",
+    "ozet": "3 Dizi Final Yapıyor, 2 Dizi Başlıyor: Güncel Dizi Takvimi Netleşti Onedio"
+   }
+  ],
+  "spor": [
+   {
+    "baslik": "Bugün hangi maçlar var, saat kaçta, hangi kanalda? 10 Aralık Perşembe günü maç programı... - Cumhuriyet",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNUFl2NTZXcHdFN25FV09ObXNzZEFCenoyNy1uREhxS2pHMHVOWDdoUlJCbzBDRmU0QWtnejc1UHU4Rm1qYU5YZHZjTFNRdlFNcXg2UWwxM1RmVVZTSzFfN25FUFpJUEJnelcwTHdiOUNuSF9iYXZlOURzYkdvTF96cnh6R1h1N0M5UVhyUEFzT2JPOFVqV2YwQm9yVW41OGJhYkhrWGhsRnVDNEVYTWw4SWhaVnFhVUx1VlE2UW9UdExWTEtNNlE?oc=5",
+    "kaynak": "Cumhuriyet",
+    "tarih": "Thu, 10 Dec 2026 07:38:00 GMT",
+    "ozet": "Bugün hangi maçlar var, saat kaçta, hangi kanalda? 10 Aralık Perşembe günü maç programı... Cumhuriyet"
+   },
+   {
+    "baslik": "Fenerbahçe Tarfin Anadolu Efes basket maçı ne zaman saat kaçta hangi kanalda? Avrupa'da Türk derbisi! - Hürriyet",
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOaUZ6eHFSTjJlVnQ1YkFTQkl3NWFXS1ZXMzNLNUprN1p5elh4SkdoM052N1AwUE8wOXl3U3kxZG9Kdlp3LXNMeUxfdmh1VFhwbHhRa3c0UWJqUjFBcnJwbTZvbDZ5TVdTRXJQS3RXblVSN1hBNUVaTno1NnY1MEY5b1MwbGFFOWZVeFZnMk55THRURXFMODM3dTdzT3M4cTJjWjQxc2JONl9FcEVjdGlVQUYtUDYweU9HeUdldU5TWGtaWTFjZjBFM2pCOHhoTlV6VlpMcExrR2Fja1dqdEE?oc=5",
+    "kaynak": "Hürriyet",
+    "tarih": "Thu, 10 Dec 2026 06:07:55 GMT",
+    "ozet": "Fenerbahçe Tarfin Anadolu Efes basket maçı ne zaman saat kaçta hangi kanalda? Avrupa'da Türk derbisi! Hürriyet"
+   },
+   {
+    "baslik": "Trabzonspor Jablonec maçı hangi kanalda? Konferans Ligi Trabzonspor Jablonec maçı saat kaçta, ne zaman? - gdh dijital",
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNME5NN05nckNSc3NwWnNvZU5kb0JCRmhBdXlBcDhKNEVGZ1hVdjdVc0VLc0U3dG9lemdibUVkY1JHaGRsVGtXWEFQYkdwbGpMMVBUa3RHVDZJU25OVGVoVmplQjBKbGV6a1phbGRqV0FrNF9vX2lyZzJOMC1ZZXlSVk5TRlhLcjFPNWIzS3UwN2lqRGhKcjdHcUZjUDdrR01xTkNVZWRZUmREbGxhcnZ5cTdtdGtrREU1eHh3QUtiZURYUDVod3dCTW81bVlTdHJqT0xnRXBKQUk?oc=5",
+    "kaynak": "gdh dijital",
+    "tarih": "Thu, 10 Dec 2026 07:10:39 GMT",
+    "ozet": "Trabzonspor Jablonec maçı hangi kanalda? Konferans Ligi Trabzonspor Jablonec maçı saat kaçta, ne zaman? gdh dijital"
+   },
+   {
+    "baslik": "Trabzonspor-Jablonec Konferans Ligi maçı ne zaman, saat kaçta ve hangi kanalda? - NTV Haber",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPR2czTzVmZGpfNXpOcDJBM203blY3dzdObG44VUZRdGg4WGc2Y3FMY3ZwckRQOXdyUmRNM1piUEU4S0ZmSG1ZckFqZG5WZU5rZERTdUVQcEhVdzJRTElqSmowbzdEU21hLXNrZEZPLU1TQmo1N2U3d0ZicFVZX1M1WWJ3T2ltcEJtcXNFdDZDRVg2TVFpeVpEQkdnRlpwamlrR3RXYWtQcENhekxiUHhSQzR3RFhJeTR4a3dqa3ZMdTZGdw?oc=5",
+    "kaynak": "NTV Haber",
+    "tarih": "Thu, 10 Dec 2026 08:15:06 GMT",
+    "ozet": "Trabzonspor-Jablonec Konferans Ligi maçı ne zaman, saat kaçta ve hangi kanalda? NTV Haber"
+   },
+   {
+    "baslik": "Ümraniyespor - Boluspor Maçı Ne Zaman, Saat Kaçta, Hangi Kanalda? Ertelenen Ümraniyespor - Boluspor maçı canlı yayın bilgisi - BirGün Gazetesi",
+    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQOXE5V0MwcGdZSFZ4TTNoNDBmRWREODBPdzZyMUpPOTlQLXBXUVZSaTVab2kyaHJyTmQ5Vl9ZSEpOeUVaUFdrTy03ZHdnWS1WbEtka1BnLWdPQjJmS2Z2NElSVTZUUVZfZVJ5d2tWWHdDS25lNGV4RFVJZlI0SUd5ckhsZGJoT3AwazY3MXVlNmxrWFhYWnd2SERzTzhIZTdubFNKc0pqbGtEeS1JdWVwQzFYZzB6ejR5VEtJRWFndG9vWGpWYTRDYW9ERWZ3MGZPSjl0NS11UFBFMnJaUTNSZnF4VEQtR0FR?oc=5",
+    "kaynak": "BirGün Gazetesi",
+    "tarih": "Thu, 10 Dec 2026 09:05:00 GMT",
+    "ozet": "Ümraniyespor - Boluspor Maçı Ne Zaman, Saat Kaçta, Hangi Kanalda? Ertelenen Ümraniyespor - Boluspor maçı canlı yayın bilgisi BirGün Gazetesi"
+   },
+   {
+    "baslik": "Hangi maç, saat kaçta, hangi kanalda | 10 Aralık spor ekranı - T24",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSkJMbDJvYkVGU1kzUjcyb3V2eHZzQmdiZmRLOS1PbnlVelRYZE13T2czcGdqQUFUTU14dXd3Y3JHVXNxRjQ3Z1ZZZUVFUXBuaVotWVNnRWRRZXJZUndBVDlVWlYwajVvVm9leUREcVhFdnl0alNYaFdVVnZzMFhBbmNfYldIc01yaG80RTVSbjRmdw?oc=5",
+    "kaynak": "T24",
+    "tarih": "Thu, 10 Dec 2026 04:26:00 GMT",
+    "ozet": "Hangi maç, saat kaçta, hangi kanalda | 10 Aralık spor ekranı T24"
+   },
+   {
+    "baslik": "Süper Lig'de haftanın programı: Derbi var - Diken",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE56VzQ1YXJ4bElwS1Vsay1BY2pud1YtazFwZGhkRjM2aFJiYU14NUw4blRDcHB4VDYxVVBwZVZ0YUpIVlppVGxJSWJqWEhBWGhYN3NxOElnbzhIM0gwb21mZTQ0eDJjLUFDU2h5LVQ1cmRNZTZNRmc?oc=5",
+    "kaynak": "Diken",
+    "tarih": "Thu, 10 Dec 2026 05:47:33 GMT",
+    "ozet": "Süper Lig'de haftanın programı: Derbi var Diken"
+   },
+   {
+    "baslik": "Milan-Sunderland maçı hangi kanalda, saat kaçta? TV ve canlı yayın bilgileri, muhtemel 11'ler - Goal.com",
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSk1ocXhHYzhPV05FVHRsZU1hdUJXMnlKSFVUbGYxN3Y0aHNvMVR0d0VUWDNBVkNCZHpwTUFkN2ZRM0pKT1AxNzdVdlpqanhrcGhzOTBPb3BRTDZDRXdseS14RmZhUDcwZjRXWDcyYjJkMkNuOVhHcEZ3Y2c3eTZQWkxxVlhyLVBXZkdia09qSXFCc2VQeDB6d25lUDQ0N2VfRFhjQktFUnZjcWhMd3NkaUt0blctdVVFMmZTaWI5Uk41czZwZEdSTlM2NkZRUVY5U2lrZGt2VQ?oc=5",
+    "kaynak": "Goal.com",
+    "tarih": "Thu, 10 Dec 2026 07:02:11 GMT",
+    "ozet": "Milan-Sunderland maçı hangi kanalda, saat kaçta? TV ve canlı yayın bilgileri, muhtemel 11'ler Goal.com"
+   },
+   {
+    "baslik": "Bayer Leverkusen-Beşiktaş maçı saat kaçta hangi kanalda? Beşiktaş maçı şifresiz nereden izleniyor? - Haber Global",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPenpFeGhZNTJraVp2bDVUWTRXR190ZmhNc01hSGI1dTFvbFhEQV9wVHNnQkNrU3BiVHFBUmh4cTFiMFJoWkdiTjZ0YXd1cXNTSTI2ZVhGSDBnaUFzd1dNdXBUT3hMRzMzTlRCdnVhcUtKZThnbDc4d21lcXp0d0JvMTZGWnhPdDFmUzdTWkVZbVROd2NoblViRi0tdXlNRW5wTWxGZjdWRHZ6dURLQkZhal9Remd3dTBZV1daYW8yR1g0YV9nYVZBVWJFWjI?oc=5",
+    "kaynak": "Haber Global",
+    "tarih": "Thu, 10 Dec 2026 06:39:00 GMT",
+    "ozet": "Bayer Leverkusen-Beşiktaş maçı saat kaçta hangi kanalda? Beşiktaş maçı şifresiz nereden izleniyor? Haber Global"
+   },
+   {
+    "baslik": "TRABZONSPOR – JABLONEC MAÇI ŞİFRESİZ Mİ? | Trabzonspor – Jablonec maçı saat kaçta, hangi kanalda? - Yeni Asır",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONkNGaTFnU0htY3p6aV9OMVJoME9pQVVibkFuaEREZlpEdEFrY0tMaC1ON0NIdnBUZjRGUDVwR1NXdlc2ZS1GdGo5UUNIUmdQRENsS2RHRnRhcnI0T0pOT2NUSFdpSUM4blRFTXN3czFfQkJTUTlYSUsxd2tpNndwTlBYVWt1Qm1TOXVKUXFrUFhLYlFsZjRDanlqd0FEU2s3NEVuLXVCY3Y5ODQ2ZHJWVXpkMUJ5aHkwd3lZLWFUSlFTR1NRUkloODNYTEM?oc=5",
+    "kaynak": "Yeni Asır",
+    "tarih": "Thu, 10 Dec 2026 05:56:19 GMT",
+    "ozet": "TRABZONSPOR – JABLONEC MAÇI ŞİFRESİZ Mİ? | Trabzonspor – Jablonec maçı saat kaçta, hangi kanalda? Yeni Asır"
+   }
+  ],
+  "sanat": [
+   {
+    "baslik": "Avustralyalı pop-rock grubu 5 Seconds of Summer, İstanbul'da konser verecek - Gazete Oksijen",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbWhSQWtadXlpUF9ZakdSb1ktMVlXWmZYX0pyWDhYOHpxeklfN0NzTGhFU01lSVBaY2E0MXhFTnp6dk8tVTYyem1iaHZsZFdRcU0zSDBzbDcxMl9yMnBJREdyWU10dl9wandockFxQnNOUG9kQThsNFEzd29uT1dNV3Jtd3RkNWoxcE5fYjNjaVc5aHcxY1U0d0NrTjhnSmgtdTVCRFkzdDU5TW9pMmc?oc=5",
+    "kaynak": "Gazete Oksijen",
+    "tarih": "Wed, 09 Dec 2026 10:12:00 GMT",
+    "ozet": "Avustralyalı pop-rock grubu 5 Seconds of Summer, İstanbul'da konser verecek Gazete Oksijen"
+   },
+   {
+    "baslik": "Özel bireylerden yürekleri ısıtan konser (Batman) - İletişim Başkanlığı",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRjdGbG9ROTNzMHpmN1ZwWDRfV1Z5Q0RZaExtbFlZNlAxY2hxX3BDNUJYTGthOHh4VndNVGprOGpIb1RYV2NNclAwMFM1ZExGVWR5bUUwcklnU0RQUE9kN0k5N3Z6U2J0QnRiYnZtRXV0VVJvMDF5Q3F4QmFSSzZXMzVEZDBZX1VvTnFDZmt0anMyZ1RxX3M5TU16TTNITjFtdWc?oc=5",
+    "kaynak": "İletişim Başkanlığı",
+    "tarih": "Tue, 08 Dec 2026 08:21:10 GMT",
+    "ozet": "Özel bireylerden yürekleri ısıtan konser (Batman) İletişim Başkanlığı"
+   },
+   {
+    "baslik": "Alexandria Troas Antik Kenti'ndeki \"podyumlu salon\"un sergi alanı olabileceği düşünülüyor - Anadolu Ajansı",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNaFpQWTdEWFFsM185RkZYQkprWDh6ZG1XeUluUzhHekZWQS13YlRQWkFHMWZ2aXo2d3ZISHRRcTNzWUdLbzZYd2lBTWIwdFFoZHZrQ0pKY0szc3BfZmR6RUNWZGlOX2R4bDdYQkRYYkVGNFIyZFRxRmM2M3VfdGc0VkdRWFRXYnFfZ0xKbFZ3cmc2VExmdG5NSzh0NHVrUlRJOFN6S0ZGdl9TczRHcUFmYmM1WFNYdW1MTTNGZlh1ZTJTN1B3?oc=5",
+    "kaynak": "Anadolu Ajansı",
+    "tarih": "Mon, 07 Dec 2026 09:21:28 GMT",
+    "ozet": "Alexandria Troas Antik Kenti'ndeki \"podyumlu salon\"un sergi alanı olabileceği düşünülüyor Anadolu Ajansı"
+   },
+   {
+    "baslik": "Sahnenin Parlayan Yıldızları Projesi Kapsamında Sahnelenecek Tiyatro Oyunu İçin Okuma Çalışmaları Devam Ediyor. - Aile ve Sosyal Hizmetler Bakanlığı",
+    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQMmJBSEYxX2MyMWExbXVpUzdSWmlvV01vU09fbVlTNWl2NnRoRVRuNzVtTndCNk5sWEZ3ckFNWFU1TFJmTlhLMUVjT3VOTDlvSURoaFRyRHpIRWlLV0EyRGFESWNhYWVXSThHMGh6U0czU2ZzRlRfVTh4UGZkQVJac1B6OU5KSTEwdHJKaHRRZ2UtZXFsdmh0YkhGdG9qNGxiTjc2MGNSd0hMVmZCS2JrMlBBYU9MelhLWHlSV2ZqMGx0OVFNdndVQ19RVVhWNUxJdHQ0N1pZdlZRaTZvMW5mRnNFMUVtdnM?oc=5",
+    "kaynak": "Aile ve Sosyal Hizmetler Bakanlığı",
+    "tarih": "Thu, 10 Dec 2026 07:21:22 GMT",
+    "ozet": "Sahnenin Parlayan Yıldızları Projesi Kapsamında Sahnelenecek Tiyatro Oyunu İçin Okuma Çalışmaları Devam Ediyor. Aile ve Sosyal Hizmetler Bakanlığı"
+   },
+   {
+    "baslik": "John Lennon’a adanmış bir sergi ve etkinlik programı: IMAGINE - A WORLD WITHOUT BORDERS - Bant Mag.",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE41QXBpRW9sNkFnYzctMXFEam1TNFIwM2NFb1lyYno2RENGTnFhZEFHM1Q0U2haSFpiQkxrY2gwXzAwV2RUS054NnlFczB3TTNyb19YNlE0Z0hWVlJmQ044SUV3?oc=5",
+    "kaynak": "Bant Mag.",
+    "tarih": "Tue, 08 Dec 2026 07:45:00 GMT",
+    "ozet": "John Lennon’a adanmış bir sergi ve etkinlik programı: IMAGINE - A WORLD WITHOUT BORDERS Bant Mag."
+   },
+   {
+    "baslik": "5 Seconds of Summer ilk kez İstanbul'da konser verecek - Evrensel",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONG1nRjJERzJKcHlfTlluTjVMXzVXNDU4STdiN1p1V0N1Rml2S3hOd0JOQmVhdTFiTUJuR3NtSE9tdG1MZEZsWHJiajVwVUNvOFpJTUlWZkw3MlBJcFQ2U1dLTDBma0hXSktSRWNvdEFMZ0lfWjNUTkVLbENGVG41QUVWdF9aRU54UXFrUFRhb29RVFh1M3pQOA?oc=5",
+    "kaynak": "Evrensel",
+    "tarih": "Wed, 09 Dec 2026 15:44:00 GMT",
+    "ozet": "5 Seconds of Summer ilk kez İstanbul'da konser verecek Evrensel"
+   },
+   {
+    "baslik": "Home Away From Home: Selin Tahtakılıç'tan Aidiyet Odağında Sergi - theMagger",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSlBfUkFNUzZKamxXWGtNVUliMG1hWG1yazVtenlkZUdHMm0za1F4NFBYWmJYR2dkSDVFQjVYdHRtZ3NwTHNkOUxtOUdUVmZ2VmZ4a0lHaWpHRzNaRTNEbDd0ZzdFRUNtb05BMTB6OXlqMWZpeTlUOXY4eDgtdjFHRXVXczNqZ3pIdHZXUTRvS1ZtTnc?oc=5",
+    "kaynak": "theMagger",
+    "tarih": "Mon, 07 Dec 2026 15:57:48 GMT",
+    "ozet": "Home Away From Home: Selin Tahtakılıç'tan Aidiyet Odağında Sergi theMagger"
+   },
+   {
+    "baslik": "Yaren Manas ve Ercan Kesal’dan ortak sergi: Peri Gazozu - BirGün Gazetesi",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTElsSFZETkpTbGkxM2U4Y1E5V1VXMG1OQ1MtZDZiQm45Y1hSTHh0SGt3RVZuMXFBaVR6ZlExTWdoSE5JUC04N1Ryd3hmMHdST0FESjlSNHRZSmpzUlBYcUprQ201VkJMSEl6eU40YkV5aVdpNFYxM0hzcGJYQWVCcjZ2eHNreHZBdjNjdXRfVjNfamM?oc=5",
+    "kaynak": "BirGün Gazetesi",
+    "tarih": "Wed, 09 Dec 2026 02:00:00 GMT",
+    "ozet": "Yaren Manas ve Ercan Kesal’dan ortak sergi: Peri Gazozu BirGün Gazetesi"
+   },
+   {
+    "baslik": "Leman Sam'dan İstanbul'a özel konser - Hürriyet",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOT2VnVVRQNWFSTlg3Ti1QQmVlQnEwb0xsVW9lZkJXUnJHRFdReTNiRkc0TG1fTjBISUFqMnctZWozRlBVLXFQLUJCbjZTVlJ5RFg0M01PVHZfZ3ZjbFFKN1JlWV9scm5fa0pwalNIVTJwdi1LY3V3WkNRTmE1MmhNekY2RS1MSVBvT0doRg?oc=5",
+    "kaynak": "Hürriyet",
+    "tarih": "Tue, 08 Dec 2026 08:11:51 GMT",
+    "ozet": "Leman Sam'dan İstanbul'a özel konser Hürriyet"
+   },
+   {
+    "baslik": "Aleyna Kalaycıoğlu sessizliğini bozdu! Beraat kararının ardından 1 milyon TL'ye konser verdiği öne sürülmüştü - gdh dijital",
+    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQZkdGdS16TVZ6MUNlS3NUQjhYUUVaMFhramNoYVUycWV0NWRqNHRscURqN3Q4LUp1VV9fdndpWEZVc3R1V2ZTY05kRGZiQS1TUFhOYmotOF92dzNQenNwdU8xOG5tNjRYUWU1VmxkN05qRnJQMllVZTh6cW1fWFlCMWxIbW8yMDlXbU84eVlBaFJBYklXU3BXNFk2cFhzMTN1aklSZEhvQ3oyMzhLTGtNeEdDWnBJcnVnWGR0V1hIWHdKN1hPYUpxVEFyMW9sZnVkRU9kOFZoS21TRWNZQk9OMFJjdw?oc=5",
+    "kaynak": "gdh dijital",
+    "tarih": "Mon, 07 Dec 2026 08:23:38 GMT",
+    "ozet": "Aleyna Kalaycıoğlu sessizliğini bozdu! Beraat kararının ardından 1 milyon TL'ye konser verdiği öne sürülmüştü gdh dijital"
+   }
+  ],
+  "yapay-zeka": [
+   {
+    "baslik": "Dünyanın en uzun yapay zeka destekli insansı robotu Türkiye'de üretiliyor - Anadolu Ajansı",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPemcxdmFOUmUzT2Vsd20xRENwSUtLeE5zZzRvNUYtQnMya19YXzRtNUstVXRYaVRNZ2RPZjdyVjBJLU1vSVhXM1U3OTRCSU9OdUZXakYxdUhsRVFCU2NGRzRRR1VNV1ZDRlVUcjZWMUZ6dFpfY2M2NmYtTmhaSkU3MTMzclRYcmY4YXdUaXlFQ2ExRWs3NkFwU1prQ3ppd2JDVlJRd1F4M1RfY19qVHVPQ3FPRUc0UGRx?oc=5",
+    "kaynak": "Anadolu Ajansı",
+    "tarih": "Thu, 10 Dec 2026 08:16:35 GMT",
+    "ozet": "Dünyanın en uzun yapay zeka destekli insansı robotu Türkiye'de üretiliyor Anadolu Ajansı"
+   },
+   {
+    "baslik": "OpenAI, ChatGPT'nin elektrik ve su tüketimini açıkladı - NTV Haber",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOEQ4STRIZDEtaWVxSVdYZ2VWT0V2cWxZNUJGcFJ5cUt1eEdtSXJuV0RUc2lPcDAzOEdTN1JocjFZNld6UlEzb0lPdExlUFJmT2JfbmVLVFh1YmQyTmpfbHFoY2p5TllQQjhyYlpKLTBGUWlZaS1ZblBSMkFlMHpSMUpPWUtVQTROeHNpbUwxZ3FTY0E?oc=5",
+    "kaynak": "NTV Haber",
+    "tarih": "Thu, 10 Dec 2026 05:51:42 GMT",
+    "ozet": "OpenAI, ChatGPT'nin elektrik ve su tüketimini açıkladı NTV Haber"
+   },
+   {
+    "baslik": "Yapay zeka agent'ları yarışı: Google minis'i duyurdu, Muse Messenger'a geliyor - Webrazzi",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdjNfM05fVW9vMTdPcjZsU3ZqM1BjM09ZTHk4dkZsLUJvSVZVOHRrd0VObzVXV0VJMk5xdVA4WjJRYU5XMEVIQTlHdHB4c2JVaTFFUjhaaUFXTnFqU2tQV3JVZ3ZId2RMN3BzYkptVGpxMkE5TTJGUThWMXBkQXo3aXRSSnR5V3VFVGtQc1J4VDRZdi1qVWZRSDJFUFVLR1ZzWnFsRVYtSzF3QQ?oc=5",
+    "kaynak": "Webrazzi",
+    "tarih": "Thu, 10 Dec 2026 09:01:32 GMT",
+    "ozet": "Yapay zeka agent'ları yarışı: Google minis'i duyurdu, Muse Messenger'a geliyor Webrazzi"
+   },
+   {
+    "baslik": "ChatGPT için skandal iddia! Okul saldırganına taktik verip 'ihbar etmeme' sözü vermiş - Sözcü Gazetesi",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQmF2ZnJ6a3dCVGlfNEZ2YTJaSFZXXzRrWE1tUFhKZnRkZkhwWmxyTHR4RGRRQjZoUmpWaXRXZkFjbFpLSmxBVVZFd2NoTTUwT3JoOC1wOW92LWZJczR3cEMySW9YV2Z0WEE1bkYzaEs3RWcxWnBscjNPV0JEOXQteU9wX0NyOFBDWkVBQUNXY3NZWmFMQ2gwQldkVnJoOFdjMjNreURrTlNvUlpZSFpXdFhNcGZ0UQ?oc=5",
+    "kaynak": "Sözcü Gazetesi",
+    "tarih": "Thu, 10 Dec 2026 05:52:26 GMT",
+    "ozet": "ChatGPT için skandal iddia! Okul saldırganına taktik verip 'ihbar etmeme' sözü vermiş Sözcü Gazetesi"
+   },
+   {
+    "baslik": "Anthropic, Claude yapay zekasının güvenlik sistemlerini kırmak için kullanılmasını engellemeye çalışıyor - TRT Haber",
+    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPNnN5c0piVnd0U3VmU2N4MTFpUWdBQ2xITVE0MjF1SGozX1Z0aVY4Q1Jwd0RXZEFaUTg5dVRRRUJIYmxzUEZhT1JaMW1odFZrY3dUd3p4aGtwZ0FxUlR4b0VaQzJHa0dwWFRJMlVzb05MeG91MFZoSFJsVlJzVnJDbnBDelZCQU1fa0puQU9DZDhPQlVFdUs1VlE2b2dmN3UwQmRIcF9RcE5aX2VsNmhjcGs3d1c2dHY1QjAxWEM4cGtLdWJUNkpPZkg1SnRNSDByb21pbjhOT1VZekZCUzNPV2FBRVhKVjA?oc=5",
+    "kaynak": "TRT Haber",
+    "tarih": "Thu, 10 Dec 2026 03:44:00 GMT",
+    "ozet": "Anthropic, Claude yapay zekasının güvenlik sistemlerini kırmak için kullanılmasını engellemeye çalışıyor TRT Haber"
+   },
+   {
+    "baslik": "Gümrük denetimlerinde yapay zeka sorgulaması tedirgin etti! - Ekonomi Gazetesi",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMGx1VGJfcnhSVF9MY1N1RFFtamh6Z1pGcEt4eWFhczBhTUhVbGdrQkpvWTlZOXRycVB0R1lHU2pCVjBZZkI5cUJmMV9Ca21GSGlsblBoUmZKUG9VelUyRE9LVlZmeU52T0xpNXUxbUZFQWZyd0k5UkdHWGRxYjBUbFEtWmI0TlJoUHd0aGkyWTRfMHZ5ZFBSQTZSeWpSdmZpdTNydTNzRQ?oc=5",
+    "kaynak": "Ekonomi Gazetesi",
+    "tarih": "Thu, 10 Dec 2026 05:59:06 GMT",
+    "ozet": "Gümrük denetimlerinde yapay zeka sorgulaması tedirgin etti! Ekonomi Gazetesi"
+   },
+   {
+    "baslik": "Google 'Mini' yapay zeka asistanlarını tanıttı - Habertürk",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSGN0YUdsWlE2NDBBNkV0UERCdW5nYXZjdHJ2aFU1OHdhZFlNaG5WanhIWGcyb2dvQ3czNXRiMTJwR1VzZEx3NTRnVkR6ZkNqYmludGt0YXNyRnpIelRXaGt6QU14a1JwSmRrTEo5UkdwcEJBNThvRjluUW5vMklneklleGtfRlM1bFgzaGFtOA?oc=5",
+    "kaynak": "Habertürk",
+    "tarih": "Thu, 10 Dec 2026 05:48:23 GMT",
+    "ozet": "Google 'Mini' yapay zeka asistanlarını tanıttı Habertürk"
+   },
+   {
+    "baslik": "Gemini Notebook (NotebookLM), \"Gemini 4\" ile güçlendirildi - Teknoloji haberleri - LOG",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZWtmem4yeU9rN0NzbVFBcHMwYS1zeWx5MEhST2E3MkxsdXFfX0ctc00yTTZNNEl1SGxqX2Y4TXBrLXhtMy13WG1aSkZEYmhYRVItREdBVHlUcjZkT0E1YjUwdWFCekV3NUVFSUd0T1NObWVUeGJBMzlTTkpHOFFZaTBmZw?oc=5",
+    "kaynak": "Teknoloji haberleri - LOG",
+    "tarih": "Thu, 10 Dec 2026 06:48:12 GMT",
+    "ozet": "Gemini Notebook (NotebookLM), \"Gemini 4\" ile güçlendirildi Teknoloji haberleri - LOG"
+   },
+   {
+    "baslik": "Bakan Kacır duyurdu: Elektronik, makine ve yapay zeka yatırımları için yeni destek programı başladı - CNN Türk",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSUVGZW9saTdJWXg2blY4UHd0aHdJci12WTZuT0lTLTNlR1dGenRFWmVLbW05Q3U5em1YdldQZE1HTUk2b2Y1R2d6MG4zbkI1Q3FIV0ZMalJDT3ozSWdHWU9laEpZTC14NWhWd1Y1VElwLWYtRWJFazVGdlhxd0QwODd6cGh0MVZxdHhOWUdtLXhSZFYxOUFNMjB0cjNadFFBTHZ5SVZMZFBpTF9VUFNxYUV5bnZZR0dDNEtpcXdtWURFbTlmTHZrNTBtUndiYXlmY1k0?oc=5",
+    "kaynak": "CNN Türk",
+    "tarih": "Thu, 10 Dec 2026 08:36:41 GMT",
+    "ozet": "Bakan Kacır duyurdu: Elektronik, makine ve yapay zeka yatırımları için yeni destek programı başladı CNN Türk"
+   },
+   {
+    "baslik": "ChatGPT ve Claude, Çin yapay zekasının gerisinde kalıyor. - Vietnam.vn",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE94b3RoY2tVRUtyUnJTNU5GbzRaRkI0Z1dEUG1vRjFFU3p0LXc0cU96SWRlR3hmVkQ2WDR6UTJvVUpNNU5vcjJBak1CdE8tNHdYd29kUUhrZlVRVDNBSDExaTE4Y05WcFBvdXFydFA0RWVQYnAyY2JWSlhSSQ?oc=5",
+    "kaynak": "Vietnam.vn",
+    "tarih": "Thu, 10 Dec 2026 06:53:57 GMT",
+    "ozet": "ChatGPT ve Claude, Çin yapay zekasının gerisinde kalıyor. Vietnam.vn"
+   }
+  ],
+  "yazilim": [
+   {
+    "baslik": "Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Backloggd LLC - Kişisel Verileri Koruma Kurumu",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSndFZ3JTQXp3bXd6bEJnVG1ycENVQWwzaWdfNVA3OUhhNmdDczFSb3RRQW9DcmloTUd3bUhrZkFFa21SQ3g4ZzFFc1QwaVdjSTdGUTlDR242aVU1YUZfSWVId1hXNHY4REdqQ3RlWjNpLWhmaTNqeElnajdtT3FCdm9yX0l3VjdXMW9FV3RkbHpLQQ?oc=5",
+    "kaynak": "Kişisel Verileri Koruma Kurumu",
+    "tarih": "Wed, 09 Dec 2026 22:52:26 GMT",
+    "ozet": "Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Backloggd LLC Kişisel Verileri Koruma Kurumu"
+   },
+   {
+    "baslik": "Siber Güvenlik Başkanlığı'ndan kritik uyarı: Ülke genelinde tarama başlatıldı - NTV Haber",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeC0xbDhLR290ZFRZVUtsSzRIVFluMlViRkZ6R2tqaDJidGtQUnNLZUZmY3puRmZ6aTlhUG9GTzhadkk4U2E1MjdKWGZGU2QzOEZ2S1hueDVPZ0pYd1VVLXFMLW1UckZybDR5c0JubnY3QlBNei1JTXhvX3d2R2ktRWl0anJ2WW92dWhzVDgxQjJGSm1SMFFhOVg1aFZNTmhfa3hUcGhoMGM2M3RnTzhQaktCY1rSAboBQVVfeXFMUG9iYnUzQkhJSFRlYzJvX3NrdmdGQ1JzckEzT01XRG9CM0ZxQm1iSmVwOXlaT1pNMHdvLVBSb0RMUGVIcWJpZ25FTUtVcUZxQVBublp6VmZ2TmZ5VE53MndxdmRORFFBRlBRVkhHa1VBSWRmMU9Ddk9yNXJLczN5STBkaTdhRnB0X3pKR0traGs2dndmQ0xBR1MxLUE3QW54d2RXaEdXWTktRHMwZmRDZTF6cnItUWtwNXZR?oc=5",
+    "kaynak": "NTV Haber",
+    "tarih": "Wed, 09 Dec 2026 18:51:41 GMT",
+    "ozet": "Siber Güvenlik Başkanlığı'ndan kritik uyarı: Ülke genelinde tarama başlatıldı NTV Haber"
+   },
+   {
+    "baslik": "Siber Güvenlik Başkanlığı'ndan Microsoft uyarısı: Türkiye genelinde tarama başlatıldı - Gazete Oksijen",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZmo0TFBiRTlVb1paU21GdlhWVjdFTWZuZ0k1c3VZWGRPQXJING5JZVJQdFZXMEFRaFRfU0FILUw4UUJiSnlKNk1FbWRLcU5qMl9fT3FaNmxUT3FQd1lEblVUVkItdXlNZTVPOHJ4akJqWkk5SFI0WU1zQU1uMlgzTURrNGhFYzFKT3FrcmFzSHFiRG45ZGM4SWZlNFlYWWlsc2pBVTBrY29tU25yZWo3WU1EWWwwQkVYeVNIZy1ZQ1FOQQ?oc=5",
+    "kaynak": "Gazete Oksijen",
+    "tarih": "Wed, 09 Dec 2026 18:51:00 GMT",
+    "ozet": "Siber Güvenlik Başkanlığı'ndan Microsoft uyarısı: Türkiye genelinde tarama başlatıldı Gazete Oksijen"
+   },
+   {
+    "baslik": "Siber Güvenlik Başkanlığı, Microsoft yazılımındaki kritik açığa karşı uyardı - Bloomberght",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObHZGWmZad2NIVkl6VER3by0tOUUzSTZYWEM3djFHWDYzbVFmVzBJT1JlYkNCWm5xcTdPWUw1UGZMZElIczktQlo3MWh0VDBtWGFtSnpwWExrc3BZTnFHb3BIdGFLWDBLM1dVNEJBYTZDYVJWeHVVdTBma1Z0VXotN1g5UlQ4VjdNVG1pTUZMQ1FfMEc5VndGanQ0QlVwOTN4Q19ScDEwdXZYU2N0c1QzNw?oc=5",
+    "kaynak": "Bloomberght",
+    "tarih": "Wed, 09 Dec 2026 20:54:12 GMT",
+    "ozet": "Siber Güvenlik Başkanlığı, Microsoft yazılımındaki kritik açığa karşı uyardı Bloomberght"
+   },
+   {
+    "baslik": "Kanada Başbakanı Carney: Yapay zekâ destekli siber saldırılara karşı küresel kurul çağrısı - Euronews.com",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcldXZU8zdkIzNHdORENOcjNUV0xBeEkyTnpheUdpQTY0MFl6S2JHdVZ6Njl6ZENIMzNYQ2ZfZ1JCMWQtQ25jcmY4TDRhc2cxb2tOTmp1VnJpZlM4eno4ZHZ3bGtnN2puYmc0LTU2V0tyeDBOWDBqbnFUZENldXl1YXhQNVJvTHRrNk9ZdmdQUmZzZk5oLWFtMllmWm1mMS1mRTZXVmwwaFlVR0hlRjYyMmZvTUw4a1ZZVEhKTklUanFjdw?oc=5",
+    "kaynak": "Euronews.com",
+    "tarih": "Thu, 10 Dec 2026 08:45:56 GMT",
+    "ozet": "Kanada Başbakanı Carney: Yapay zekâ destekli siber saldırılara karşı küresel kurul çağrısı Euronews.com"
+   },
+   {
+    "baslik": "KVKK, “MediaMarkt Türkiye” için veri ihlali bildirimi geçti - Teknoloji haberleri - LOG",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNclIyZzhuUkVYWk44WEZhbmJFV3NudVdWY0x4SDRlUFB3SElXSWM1UkRFei1EdExuNW93Rk44Rm9kdnNUNG9xU2xMWG5ldERxUnJ1NmhBVHpWOWxSOXprSldjakh6LUxHWHdDdDNGM1F3cVZQQzhlNndVWmlFNDlKdWpEMTdGREk?oc=5",
+    "kaynak": "Teknoloji haberleri - LOG",
+    "tarih": "Thu, 10 Dec 2026 06:08:46 GMT",
+    "ozet": "KVKK, “MediaMarkt Türkiye” için veri ihlali bildirimi geçti Teknoloji haberleri - LOG"
+   },
+   {
+    "baslik": "Siber Güvenlik Başkanlığından Microsoft güvenlik açığı uyarısı - Haber Aero",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVnBlWnZoaU9JbWVwNGg1d0phRzI5MzNwc1M2OXplb04zbWktSHJrbWpFZnkyWFZ2TEd3N25iSDRySlA3a2FzeTdQRDEtZkZqU2RjZHlwOHBWNFYtRlZrb250LWJXc0p1NTN4UlNJemFqd2xRaW9ZVWtjbE5EQjcxYm80VThoRDV5cHZ2Y2xnNm1VRHNJMEZn?oc=5",
+    "kaynak": "Haber Aero",
+    "tarih": "Thu, 10 Dec 2026 08:44:29 GMT",
+    "ozet": "Siber Güvenlik Başkanlığından Microsoft güvenlik açığı uyarısı Haber Aero"
+   },
+   {
+    "baslik": "Siber Güvenlik Başkanlığı uyardı - Hürriyet",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQUl0V2xoQmVPMEJhVzN3T2s0eWdvNlNMWG1QZnkyX3NRTlBmZEs2cUh3WkRpaXBkT3NMSVVKRHBSZlo5VzdPanR1R3R6ZjZXeWtGVkdjZUx3TVpBYkhrdDhaRVJVVFl6VXBhc2RNY3dUZVhDNzloUVRlOUJvR25yTw?oc=5",
+    "kaynak": "Hürriyet",
+    "tarih": "Thu, 10 Dec 2026 04:00:32 GMT",
+    "ozet": "Siber Güvenlik Başkanlığı uyardı Hürriyet"
+   },
+   {
+    "baslik": "İngiliz yatırım platformuna yönelik siber saldırı: Müşteri bilgileri çalındı - BirGün Gazetesi",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSFJobW5aVS1sOEV5bkJsSzJMQlJON19IWGFvRVVQTC1UdUdmZHU2LTRRVlhHRWcxaDBCNmVBb3YyRnFzSTdvWHFxSjJGWmRFaEhhUGdaN2FhamxwaGp2cE9FZmxMa1hFV0Jsb08xZ3NuUXc4UmUxZ1RIQlVNcC12RUNDM3E2d0NYUDFGUUNEQlZNN1JtS3hEOTFMMzVmVkk0RHdMT3lXRGplUGN1cFIyaQ?oc=5",
+    "kaynak": "BirGün Gazetesi",
+    "tarih": "Thu, 10 Dec 2026 07:57:00 GMT",
+    "ozet": "İngiliz yatırım platformuna yönelik siber saldırı: Müşteri bilgileri çalındı BirGün Gazetesi"
+   },
+   {
+    "baslik": "Siber Güvenlik Başkanlığından kritik uyarı: Güvenlik taramaları başlatıldı - TRT Haber",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVGRhQzZ2NF85NmFrem9MbzMzVWlETWRLZDRDRU43TWpEZXB6UXVGUHRrcDRkWEp0M3IzUEUxZ1VRWll3YndNaWFlS21JWnBCU2prcWhCQ0hHRmZRUlhQdGFuXy13dFY4M2ZFRmd6eWpzQ0JfNTFCak5lQk92VUhEYmtweXJRVUowWm54T0Y4cENOV0RtdDRSWERwQlRqeS1JZEZyM2hBbTRnX080bmVqWGY3QkZWdWxHYXJkdmFHc052RnBsZ3RMQ0djV1U?oc=5",
+    "kaynak": "TRT Haber",
+    "tarih": "Wed, 09 Dec 2026 19:23:00 GMT",
+    "ozet": "Siber Güvenlik Başkanlığından kritik uyarı: Güvenlik taramaları başlatıldı TRT Haber"
+   }
+  ],
+  "muhendislik": [
+   {
+    "baslik": "Çin, insansı robot askerini tanıttı: Yanında robot kurtları var - DonanımHaber",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRkZMbmNDaUc5TGtqNTNRWUtPeEZhemN2UldvZ2xxLUtVS0hhTnhZQmVvVENtbHhKY2JwOGtPZXlkWllCdzlOQWRzSnlQR2tiTVVGUTE4WjhiVDc2MVFkaVFCVjF2TUhxcFJBcDFRaUQ3TjFybkZ4WUd3WGx0UEhOdVpPOENxT2d1d1ZnQlNLNFhYM2RxdmNHM0h0NWpDS00?oc=5",
+    "kaynak": "DonanımHaber",
+    "tarih": "Fri, 04 Dec 2026 14:41:45 GMT",
+    "ozet": "Çin, insansı robot askerini tanıttı: Yanında robot kurtları var DonanımHaber"
+   },
+   {
+    "baslik": "ŞA-RA Enerji (SARAE) yurt dışından büyük sipariş aldı: Tutarı 14,9 milyon euro - Paratic Haber",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcUZEaFhTNXE0MldOV0VhTnJzR2hFRDM4d3NYc3pJS2M4TGlYUC01dmRiSjdQZmd5RkNuTDEzekJHNDc0Z1k4NmNQUDNTa3VRSzIxYUJoUmxLdDVRcDdaUkI1cENFVFVxTHZJWnc0UDJnbkNNZUswUS1qcmlOMzVxc2luY3ZETzR1cjRKRkZyUWFmT0NxQTJId2VBVWY?oc=5",
+    "kaynak": "Paratic Haber",
+    "tarih": "Wed, 09 Dec 2026 06:19:12 GMT",
+    "ozet": "ŞA-RA Enerji (SARAE) yurt dışından büyük sipariş aldı: Tutarı 14,9 milyon euro Paratic Haber"
+   },
+   {
+    "baslik": "ENERJİYE VE SOSYAL GÜVENLİĞE İLİŞKİN DÜZENLEMELERİ DE İÇEREN KANUN TEKLİFİ, TBMM GENEL KURULUNDA KABUL EDİLDİ - TBMM",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdXI0X2FrZzdnTHlFSV9aT1BFVzQ1ZjhZR0RoR1RPY2F0NVpkMS1xZ2VROWVVTncwaTJ5M2xDblpIQ3FMZWRXNE5UWUFGa05HcG1YbGRPU0lENkpnZWZmdmpsdUhpNTJrQWNpdWtSRTF3YUxoUGxZRHNfV2lrbXFBdlRVaGlMczA?oc=5",
+    "kaynak": "TBMM",
+    "tarih": "Thu, 03 Dec 2026 18:48:21 GMT",
+    "ozet": "ENERJİYE VE SOSYAL GÜVENLİĞE İLİŞKİN DÜZENLEMELERİ DE İÇEREN KANUN TEKLİFİ, TBMM GENEL KURULUNDA KABUL EDİLDİ TBMM"
+   },
+   {
+    "baslik": "Başkan Büyükkılıç’tan Kayseri Büyükşehir’e Enerji Yönetim Sistemi - Kayseri Büyükşehir Belediyesi",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPR1h5bk91elhGQ2VfNXd0RG5KaGNucnJMVk5OTXR0SlRsaUREV3Iwd0JEVC1hSmZPeWV3aDNNTXlHS1NZdUc3SnVPb3Vwb1VLeTliTjFYTXk3M1VpRk11SFBkRDFPNnBnekdCUzdOWEM0dk5NUUVpdTRLeXRGZWN1Zy1QbzZxQkJvOUNGQVlhZi1fTno2UG9VSlI5cFpuX1ZSNGE0VVVtMlp1VzkzRFE?oc=5",
+    "kaynak": "Kayseri Büyükşehir Belediyesi",
+    "tarih": "Wed, 09 Dec 2026 09:28:57 GMT",
+    "ozet": "Başkan Büyükkılıç’tan Kayseri Büyükşehir’e Enerji Yönetim Sistemi Kayseri Büyükşehir Belediyesi"
+   },
+   {
+    "baslik": "Otomotiv endüstrisinin kasım ihracatı 3,4 milyar doları aştı - Anadolu Ajansı",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZHE3QlA0eVJ2TGV4ekVqQk9wS2UwbmoxNHlQZU45b0JmYW1ZTHAxYWFXdjhuaXR4WEg5bUF3cVZkcVg1UE1fZm9CSlV4b2JCX25vZm1wWEk1NkFzS2tRNHFURG9DcjFNY2dwWkhMdXB3VVdTaHpiMEUyV3plYnVuVVhKcWFueXBnTFBGUHBDbHJkRFp4SUFnOU52eU5xVWhsWjg0?oc=5",
+    "kaynak": "Anadolu Ajansı",
+    "tarih": "Sun, 06 Dec 2026 12:27:17 GMT",
+    "ozet": "Otomotiv endüstrisinin kasım ihracatı 3,4 milyar doları aştı Anadolu Ajansı"
+   },
+   {
+    "baslik": "İran’ın bazı bölgelerinde enerji tasarrufu ve grip salgını nedeniyle eğitim çevrim içi yapılacak - TRT Haber",
+    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNZ25mZmVud2dRNmFCdFpRbmZ0S0VCUGg1WFdvRGpYbDZIWTlmNGE5Q3NoTTZnYXdtc3FjS1g5S0s4VGwyR1V3RkozdTRkY3l1M3pKQVhPQ0dBYWZ5ZXQ5X096LWJQSDZBZ0pIRTQydU43MUQ2T0E2U214WE4zUVVlbW83eUV1OVU5ZlFEQ3MyZWZheXlsejFjOUo5Z21BdlVIVDUtRlZVWmNHSmpfN1FaMno5dmlPRVFPRUxWSmxONWFoUDdIZlZwdmxxdi1RSmpMZmc1V2pMdTNTX2Fm?oc=5",
+    "kaynak": "TRT Haber",
+    "tarih": "Wed, 09 Dec 2026 14:30:00 GMT",
+    "ozet": "İran’ın bazı bölgelerinde enerji tasarrufu ve grip salgını nedeniyle eğitim çevrim içi yapılacak TRT Haber"
+   },
+   {
+    "baslik": "Pezeşkiyan'dan enerji krizi ve toplumsal protesto uyarısı - Bloomberght",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZGc2aGlCT1ZfcHpralhoc0RIVm90b180a0QxY3ZpQnBvQjVDLU0yU1FPRmd3R3dRdU14UU03cG9VSVA0QzgtTmwwbFVzSEl2MGVnRkZfVEwyQkJDUTFuV1hCWXNMWnRONDd5bjl3ZHlYRzE2VWZLamFWWlNPMjJWZjNFMWVsOG05dUhHRVpPcHZBN0wtYmJjNQ?oc=5",
+    "kaynak": "Bloomberght",
+    "tarih": "Mon, 07 Dec 2026 20:09:01 GMT",
+    "ozet": "Pezeşkiyan'dan enerji krizi ve toplumsal protesto uyarısı Bloomberght"
+   },
+   {
+    "baslik": "Otomotiv endüstrisi ihracatta liderliğini korudu - Ekonomim",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNOFpEWjBEb1NPb3JjTFV2cXZCTkR2RlE4Y3hoVHFKQzcteG1ieDJJNjZXbzRSLXlQN0FWTk11ZXhNS3hldUJWb2FCX213U09wT0c4ZzYxVUl0M3lrel83Qi1TM2trckZZdGdZMkpoTFhWandtTXhrOGdHWnRrSUxhOU9lVmppcjRGWF9kT1FIR0hMdUJ1T0NuQkhGZw?oc=5",
+    "kaynak": "Ekonomim",
+    "tarih": "Sun, 06 Dec 2026 11:44:00 GMT",
+    "ozet": "Otomotiv endüstrisi ihracatta liderliğini korudu Ekonomim"
+   },
+   {
+    "baslik": "Enerji sektöründe yeni dönem: Lisanssız üreticilere lisanslı üretim yolu açılıyor - CNBC-e",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQenFhTE5xZ1gzVEQ3MTY2RzVjRFJTUUMzMU5YV3lkUUQxVEZDbnJCUWszT1ZNeHRSenhacko0eEdPWEh0dXQwWThOZlBaTm96Qm1uaUwzb1AzNU8ycE1YdFNZenQ0LTdKdXJMUmtnd2FNNDU0VWpoaTNTZkFIMFFCZm1HcXR0cnUyckVfd09NaEZySG1JYU0yTmFtaXVQQktuR2E0M3k2TkRjUjVob2hBdjNlcHpKY28?oc=5",
+    "kaynak": "CNBC-e",
+    "tarih": "Wed, 09 Dec 2026 22:30:44 GMT",
+    "ozet": "Enerji sektöründe yeni dönem: Lisanssız üreticilere lisanslı üretim yolu açılıyor CNBC-e"
+   },
+   {
+    "baslik": "Sorel Dağıstanlı yazdı: Halk TV mirası ve siyasi mühendislik - Medyascope",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVGtoRFByLVNFdmlLS0dTWU5ESXVXU2VfdXNHZ3AwZTRzVldlM3VLMTJtSG5SYTdmVi0wVHc3MUh6U0JmWUlQSFBfY1hZNTB3VWhPaU14UmlCSW9FQ2dQM1J2UmRXbTZ4QWd3ZERSR1ZhTXZVR21BQzVRWjBXTnd4ZFBOT2dlaFJ0X0tWakpkUTB5WG1YdXktMg?oc=5",
+    "kaynak": "Medyascope",
+    "tarih": "Sun, 06 Dec 2026 18:40:16 GMT",
+    "ozet": "Sorel Dağıstanlı yazdı: Halk TV mirası ve siyasi mühendislik Medyascope"
+   }
+  ],
+  "sosyal-medya": [
+   {
+    "baslik": "Avustralya'da çocukların yüzde 81'i yasağa rağmen yasaklı sosyal medya platformlarını kullanıyor - Anadolu Ajansı",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPblZJc0RZWkJjSWs3ME5Tck4wVEN4ZjhxaXlKdGRNdFFJM3VROU13Yk1TVklablZwRVJGY2pxSFcxVGNrMGszZzlnQm83a0gxR1lqVUhONXY1RDNaS29MQmp0TmRVWk9tV1FjUFZsS1Q2dENOSk1rYWhuMEZQUUVETDhrbjVwblBITkFxOFo5Vkx1Y2puZFFUeTh5Z0g4bmRhM3JqenI4TWxhMlRTSVI2Y1B6eFNrb2NVb1BmOUpLbVlRR2ZFMkNBYQ?oc=5",
+    "kaynak": "Anadolu Ajansı",
+    "tarih": "Thu, 10 Dec 2026 07:37:33 GMT",
+    "ozet": "Avustralya'da çocukların yüzde 81'i yasağa rağmen yasaklı sosyal medya platformlarını kullanıyor Anadolu Ajansı"
+   },
+   {
+    "baslik": "İFÖD, 15 yaş altına sosyal medya yasağını Danıştay’a taşıdı - Bianet",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPeXZpTXVsY0xpS1IyX29TUVJKbThSWjhPM3BTTjU0VldNbzdHT1FHNnJFZVVlTVVBeHFER3YtQVJVNEhmV3d0S2d6S1NPWHExSXFBZFFMVlNzbWVoZ2l1YV9yeDhudlpMaW45N1AyQkxzSndVbGtXbmJzbVB3c0Y4dWJFSF9MaTg5LU1ROHBSZl9QV1U?oc=5",
+    "kaynak": "Bianet",
+    "tarih": "Thu, 10 Dec 2026 06:59:00 GMT",
+    "ozet": "İFÖD, 15 yaş altına sosyal medya yasağını Danıştay’a taşıdı Bianet"
+   },
+   {
+    "baslik": "Dinamik thumbnail sistemini kullanıma sunan YouTube, benzerlik algılama altyapısını herkese açtı - Teknoloji haberleri - LOG",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMHhOeEw5b3R4Qm5BcmhoVmdLb0N4c3YzNDBzXzVndEJMLWtIVlVVVzFMN2FkSE1ubnVLclU5Q2R2ZUd6OVVEZ3h3VlU1eVFwU0s0UGMzN1VabnFSX1dJclRzQ0tBbXA2ZkFGV09NSDdDUklSRTVIUVVOUEZjOWl6bi1PUlZGa0E0NklLLXRRRWREZEY4VHVsdFlSODFhYmgtb1dwb2czZXpWdjlPb3hzemVaTUJ4TURieUVv?oc=5",
+    "kaynak": "Teknoloji haberleri - LOG",
+    "tarih": "Thu, 10 Dec 2026 07:33:20 GMT",
+    "ozet": "Dinamik thumbnail sistemini kullanıma sunan YouTube, benzerlik algılama altyapısını herkese açtı Teknoloji haberleri - LOG"
+   },
+   {
+    "baslik": "İngiltere 16 yaş altına sosyal medya yasağı getiriyor - Hürriyet",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMEEycmdtc09hcDdVWFZMOUhKbjd2SzF3WlNGRHZ3U1dkc1BLS1BLODZsU3l3VEZUQ1owQ0pLT3o0d0g2S2NuWkVNOEd4NjdfM3NTS3hxOTlCekhlZFM2em9xQ0FTU0ppb0F4SV9FRFN0ZjRBQU91Qm9uQmpraU5kaUR2SUI5d29VTGpjc3A0U05TVHZpSlZHMVljNUxfUQ?oc=5",
+    "kaynak": "Hürriyet",
+    "tarih": "Thu, 10 Dec 2026 06:32:31 GMT",
+    "ozet": "İngiltere 16 yaş altına sosyal medya yasağı getiriyor Hürriyet"
+   },
+   {
+    "baslik": "Birçok öğrenci TikTok videoları aracılığıyla tarih ve kültürü yanlış anlama riskiyle karşı karşıya kalıyor. - Vietnam.vn",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVVZyelFUWVBBcjJrcnVzMHFOZjhHc01UYXBKQVRacjZGcHVSTnBsaFFlVjJMb0Njc3hvZ3FzaVQtd3k4aXZKbURvNl9qcnBBZExKNXRWa2N2RWJhOE9vMTI5d0dIUEducUt0Q1RiWjh3VFVlekF4Ri1jcEROU3lUZXo3NGZwZi16T196RGg2NGJ1aHZUZzVSZg?oc=5",
+    "kaynak": "Vietnam.vn",
+    "tarih": "Thu, 10 Dec 2026 08:28:05 GMT",
+    "ozet": "Birçok öğrenci TikTok videoları aracılığıyla tarih ve kültürü yanlış anlama riskiyle karşı karşıya kalıyor. Vietnam.vn"
+   },
+   {
+    "baslik": "Çiğ sütü öven sosyal medya videoları mercek altında: 4 videodan 3’ü bilimsel doğruluktan sıfır aldı - Gıda Bülteni",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOd1FuUmdiTWpBWk0tY2JNcGgyMDUyWmVyTThoN0dyZ3FXaWl3aXFBc0UzaVhObXVlNXZMSU9WRnNUdGpOa3REcUo1SlMwOHU1cjZTcHhBVDlqN2pyb2xfaXgtSFl1em9KcFVWNGJpaVYtdVdaaG9hWnFjSVJZSTJVNFFJSFkxQWc5RUk0ZjdBNDdPdkN3b0Z3Rk4yRldBSmRudjhyY1ZSWFg4YmtZNXMtVlN1aDY2R2ZEZHBxdEtUQlpKeVIxRFYxaGwzdDhRU2Jy?oc=5",
+    "kaynak": "Gıda Bülteni",
+    "tarih": "Thu, 10 Dec 2026 08:28:06 GMT",
+    "ozet": "Çiğ sütü öven sosyal medya videoları mercek altında: 4 videodan 3’ü bilimsel doğruluktan sıfır aldı Gıda Bülteni"
+   },
+   {
+    "baslik": "Sosyal medya yasağına karşı hukuki adım! - Ege Saati",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1DaUtUMGFFTlZBWjhIdG9MN3dick5UN1Y5ekpoa28wYklEWXMyMHZESGU0MGl3T2x2YlFsc3hvX1BIWWh4bVJ5QXNLeXAzVGdDX3BwY3lIT3htanRReFhVaG1ja2FBNFJsdmxkZFNfMlF5M0ZVaVE?oc=5",
+    "kaynak": "Ege Saati",
+    "tarih": "Thu, 10 Dec 2026 08:29:00 GMT",
+    "ozet": "Sosyal medya yasağına karşı hukuki adım! Ege Saati"
+   },
+   {
+    "baslik": "Recoletas Salud San Pablo Burgos-Aris Thessaloniki | Round 9 Highlights | 2026-27 BKT EuroCup - Euroleague Basketball",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSjBSc0gxc2RPYWJTRmdGQ2FLS3p4cVJJSTNJaFJ4X2JmWks3OU13UEpfX281Wldqb3ExcEQzZXV6bXZUT0VXdFdvZmcyMjZkV3FwaTlacHhhMHpOeXBhZjlhUE9WLXRZZkQ0Z1pRMWFic3JYcEZEY0k3VjZzc0NiQ3c5MFg3dGh2VERLY0RIWGFmLVVseGtRMmwzVVdVTEpFcVFmWjRyMGxIUTI0OGsw?oc=5",
+    "kaynak": "Euroleague Basketball",
+    "tarih": "Thu, 10 Dec 2026 05:03:02 GMT",
+    "ozet": "Recoletas Salud San Pablo Burgos-Aris Thessaloniki | Round 9 Highlights | 2026-27 BKT EuroCup Euroleague Basketball"
+   },
+   {
+    "baslik": "Avustralya'nın sosyal medya yasağında bir yıl geride kaldı! - Manşet Haber",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONFAyblF5R1BXd2RSRFZTUzFDYmRPZ0ZnSjc0OVJ5Y21MUmF6dWVCdkRqaGpwbXA4djhXdWYxM0FTWFZGZ2FMdjRZUkZFTVdzTUdUcEI4TzE1dTV5M2NlbW0zM2ZVNXNiUHgybjAxMjVnMnNCbkhWcEFyRTl2d3BrVWVOTVVZN2pYTnQwUEIxeWk?oc=5",
+    "kaynak": "Manşet Haber",
+    "tarih": "Thu, 10 Dec 2026 07:26:00 GMT",
+    "ozet": "Avustralya'nın sosyal medya yasağında bir yıl geride kaldı! Manşet Haber"
+   },
+   {
+    "baslik": "YouTube’un dinamik küçük resimleri hangi kapağı göreceğinizi seçiyor - Martin Cid Magazine",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNzExQUdabVJZVHdvcHJxb2hGRjVQUVpsMkVGRnY5a3VNaXZSYVprbUNTYkh6dkdEWDB6ejZQTzA5TTVEaWVOUnhTTU5EQkNIRENwcU14RU1Rb3lwUW1iNklVc3BJdWNhV1lXbHR5RGgtcGVlaXdveGo5Y2pnVDlGVkU2OWhfY3lMcmctbXRrOWpCR05lN1JXUEV2eXlhQXpSTGgydE95T1dLOVU?oc=5",
+    "kaynak": "Martin Cid Magazine",
+    "tarih": "Thu, 10 Dec 2026 07:09:50 GMT",
+    "ozet": "YouTube’un dinamik küçük resimleri hangi kapağı göreceğinizi seçiyor Martin Cid Magazine"
+   }
+  ],
+  "muzik": [
+   {
+    "baslik": "Spotify, 400 kişiyi işten çıkarıyor - Webrazzi",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBVbEJwQkgwa3N4djRFUDY0QnNQb1N1MUVfMzZTSlZzRUxtbFhiQ2dtc0NIWkRjVEVVT1BLTVBOOFVPdWtvMURCQUdBY3A5bWdYd1ZwMHEwQlAzNFZKcktTUDFULU1BQjQ4cHdUS25JTllZamtIR0E?oc=5",
+    "kaynak": "Webrazzi",
+    "tarih": "Thu, 10 Dec 2026 07:01:31 GMT",
+    "ozet": "Spotify, 400 kişiyi işten çıkarıyor Webrazzi"
+   },
+   {
+    "baslik": "5 Seconds of Summer ilk kez İstanbul'da konser verecek - Evrensel",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONG1nRjJERzJKcHlfTlluTjVMXzVXNDU4STdiN1p1V0N1Rml2S3hOd0JOQmVhdTFiTUJuR3NtSE9tdG1MZEZsWHJiajVwVUNvOFpJTUlWZkw3MlBJcFQ2U1dLTDBma0hXSktSRWNvdEFMZ0lfWjNUTkVLbENGVG41QUVWdF9aRU54UXFrUFRhb29RVFh1M3pQOA?oc=5",
+    "kaynak": "Evrensel",
+    "tarih": "Wed, 09 Dec 2026 15:44:00 GMT",
+    "ozet": "5 Seconds of Summer ilk kez İstanbul'da konser verecek Evrensel"
+   },
+   {
+    "baslik": "Spotify iş gücünün yüzde 5'ini işten çıkarıyor - Gazete Oksijen",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZnlfTDVkUm56dGQ4WEtvVUI0Q0VMSjlkbEMtTkluSEREenpxN3ZQckl2ZjV3dUt1REIxN2hScDg3NFUyRUpSVmNTZ1dFeVoyOTdKem9oemZoNEp1c3F2QnVlVUZCRGh6SVNrWjdBSk5TeWg2S3B1YXVVSWFDSWw5RnY3d1ZNZ002UVIxUDVvR3hVS3FQLU1CbUdMSkdGWTY5Y2otcTh4Y0lnTHdyWFNxN1lYRjBsZW5OaHdPRTRBYzVNdEV1RUpIRmtjVXo?oc=5",
+    "kaynak": "Gazete Oksijen",
+    "tarih": "Wed, 09 Dec 2026 21:30:45 GMT",
+    "ozet": "Spotify iş gücünün yüzde 5'ini işten çıkarıyor Gazete Oksijen"
+   },
+   {
+    "baslik": "Spotify yüzlerce çalışanını işten çıkarıyor. Yeni yılda yeni kesintiler gündemde - NTV Haber",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZHEtd0dMMWRFWXZ5NTVWblRPWlVvb0JJQVB2Z3JLWFFPa2Q4di1FTXliajB5RXNlWURILWs0ZmNkdjVaZ1ZINWpPdmo5U1lGdG1MN1M5cDlpTFpYRDBpblA4b3V6YWhicGZPQ2s2YXRZSUxRMkF4Nlh4QXpjdVRlRkRHS1pEY1ZJUFcxUnFGb0hybHZFdmp6aXNtc1ZYaTFySzZDVnJwbFQxWHNERVdMUDk5NVk4Sm_SAbwBQVVfeXFMUEFKWExqMVVhYzNod1ktV1VCdVF3Yl9rY0cwQzg1Z0Q3TEhNU0xrM09DeEdEbTVDTjFRT2g1dFZ4bnRNeDBVclFScng1cnVMclpneGhsOGE1WUVoS1lWSjJrMUZ1TGFsN2dkMk4taUpmU0czeG5aMHhjeWN5ckVldDZqVVZyazIzeHlmWDJKT1VKTC13NmNuZnlyWVE2LVpySnRRZnhjX1RTTkNZT0g4OU9kbmpIN0pUNDM5SlU?oc=5",
+    "kaynak": "NTV Haber",
+    "tarih": "Wed, 09 Dec 2026 11:34:29 GMT",
+    "ozet": "Spotify yüzlerce çalışanını işten çıkarıyor. Yeni yılda yeni kesintiler gündemde NTV Haber"
+   },
+   {
+    "baslik": "Mihaela Fileva’dan elektropop ve rave esintileri taşıyan yeni şarkı: ‘Insomnia’” - БНР Новини",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVnNySzQ3NVdXT1BIc3haUkFlS2x6RWlhT1dJNFNhRVRZaHUtc3VzNGZmVFNjR3pRa3ptNFpXNE04aFpUVHE2b2ZfWEhHOEIxS2w4Z0xDZy1FMC1WdHl6WXdiSVoySW9vYVVLODR6Q3J2RFBiOFFlRGZMa3NYaGdBY1Bwd1Zxd1BmcFZNOUVyMEJWZmV6N0JwUDlHb3k4VE5LNnJQSmxSX3dXTW53bFE?oc=5",
+    "kaynak": "БНР Новини",
+    "tarih": "Thu, 10 Dec 2026 08:20:47 GMT",
+    "ozet": "Mihaela Fileva’dan elektropop ve rave esintileri taşıyan yeni şarkı: ‘Insomnia’” БНР Новини"
+   },
+   {
+    "baslik": "Spotify: Yaklaşık 400 çalışanı işten çıkaracak, Hollanda ofisini kapatmayı planlıyor - Euronews.com",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWnp2WXRxTGwyMkR3U0JIQm1JMFNJb3NLSTB2WjlCdEZWYldRTTQ0Wl9kSWtHMmppbUZDTTJQSFNCQlBxWFVjRmtyLUFkc09ZR19aYWhSdWJDRXFMd2ZOdGdtY3FmUXZld2xaTmR0dU45R0RVbzJoMVRScUREcnFxUEhUX3phaU5pQkxlZ2gyTGluSDN0dklHN1J0cGdtOTFUaWxiTjd2Y2FTUEFOal9veko3RnY1WEJt?oc=5",
+    "kaynak": "Euronews.com",
+    "tarih": "Wed, 09 Dec 2026 10:42:30 GMT",
+    "ozet": "Spotify: Yaklaşık 400 çalışanı işten çıkaracak, Hollanda ofisini kapatmayı planlıyor Euronews.com"
+   },
+   {
+    "baslik": "Jennifer Lopez’in Haziran 2027’de Paris’te yapılması planlanan konserinin mekânı ve tarihi değişti - Sortir à Paris",
+    "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQcVNGdWprWjhnSHdEbWM1ZmZtUk5MX3V2VHFBZVphQVVkYldMUXhyVDZuZmtWWHRfdWUzeDctdVMxZmV1RHJ6QjZSbkMtd083NllPTktQSVFSUVJiWjcwdzdyYTRFSkNIMThJbnlZVkpIMVNWYVduNmFXY2YySE9nV1JxcndVTTF3dHNXbExncFRTVXNtdzQxaS10UmpQTmctNzBXTmp2WGRFT3h6Z1l6MUhwbHBWd3N4MTJKQWt2ZDV5Y2hLa0VLY2c4NU12SmxBTF9uSjNKUU1uNjRKaVlfeG81bUVZQVNIS3NyWmtYSDV5bG9JRVNubldodEpLREVFekZnbXlGNkc4VW1SRU95NEM4Yw?oc=5",
+    "kaynak": "Sortir à Paris",
+    "tarih": "Thu, 10 Dec 2026 05:33:25 GMT",
+    "ozet": "Jennifer Lopez’in Haziran 2027’de Paris’te yapılması planlanan konserinin mekânı ve tarihi değişti Sortir à Paris"
+   },
+   {
+    "baslik": "ESSİVDER Türk Sanat Müziği Korosundan Tarihi Konser - Haberes",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQaExwdHcyNEFzal80eFlnOUtoQmQ0OGR6RlliWF9pa2hiOXlsdDh3ZHlmcVNsSXNUdElCSW1MZVVEY1dtMWdPQmdGNU1lbVY3S0VrNi1Yc2JPUnB2U1hZMTMxWEV3bVcycWh6UmotX1h1TFExNWNidkVWRWlROVNQOGJheXQ?oc=5",
+    "kaynak": "Haberes",
+    "tarih": "Thu, 10 Dec 2026 08:57:00 GMT",
+    "ozet": "ESSİVDER Türk Sanat Müziği Korosundan Tarihi Konser Haberes"
+   },
+   {
+    "baslik": "Teknoloji dünyasında sular durulmuyor; Spotify 400 kişiyi işten çıkarttı - Cumhuriyet",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUVZXX0hNTkhpY2xiSnJoMG1JZW4ydm8zU0tLZzhCTWFramNMWXFYUmhpYVZSaDhiUDFRT2lVTmVOdnhZNXdjbXNfdkpIYTc1bjZWUWl4Z1JvU2NmNWZLU3BfQmROX0FrQkIwSmFaMko4YmJSTlhiTTZZWDRoQ1JLRlVLUUlMSzI5R0kzN1c2NkdIeVZIajJUQW9IV2U2T3NBeGg2WWxYbHdyTWRPVW13NzlBc1V6aDA1a19nSkhRb1dIaXM?oc=5",
+    "kaynak": "Cumhuriyet",
+    "tarih": "Wed, 09 Dec 2026 18:14:00 GMT",
+    "ozet": "Teknoloji dünyasında sular durulmuyor; Spotify 400 kişiyi işten çıkarttı Cumhuriyet"
+   },
+   {
+    "baslik": "Apple Spotify dosyasındaki AB cezasına karşı savunmasını sundu - Teknoblog",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1xaDBhR3JEd0V3dEFaZU9KSE4wb1I5Tm1hNlBOVVExb3kyTE1ieXByZUl0blFUVzMzeFUyckJxMHVVeXlyZzBDNmlvSzdaSWpnSGs1LTNTVmI5YWV4Zk5sdHNvMFR4enE0a2c?oc=5",
+    "kaynak": "Teknoblog",
+    "tarih": "Thu, 10 Dec 2026 05:40:44 GMT",
+    "ozet": "Apple Spotify dosyasındaki AB cezasına karşı savunmasını sundu Teknoblog"
+   }
+  ],
+  "edebiyat": [
+   {
+    "baslik": "TÜYAP Kitap Fuarı 2026 ne zaman? İstanbul Kitap Fuarı programı belli oldu - Hürriyet",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdEh3S0pzUnZPcUdCeFpLdk5OSTZlcVRFVXRjMjJjWnhObWJLZGZCYTh3d1YwQXdyanFWNGxhQW1WZmNsZ3BkbC10RnB6dUdUTzViSndZRDNJOGlaRFdjZlJoMklzdzIxMlhScmtkWHFQUkdNTy1wLTZjMWlScm1RZ3lva3VXdm13a0dFLTBxUUJua2Y1dWl3UTFvdXl6MjhCbjRLMmxWMGtaY0luLS1tN2tKNDRQeHMtcDZBREw2dGE?oc=5",
+    "kaynak": "Hürriyet",
+    "tarih": "Tue, 08 Dec 2026 08:49:02 GMT",
+    "ozet": "TÜYAP Kitap Fuarı 2026 ne zaman? İstanbul Kitap Fuarı programı belli oldu Hürriyet"
+   },
+   {
+    "baslik": "24. Ankara Kitap Fuarı kapılarını açtı - Anadolu Ajansı",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOU2tkaS1BZDdFYUZWRGpkQm9vZDg2X0tXekdRakxLdXdyaTBERUR2RzdIZG9JdVk4Ry1PWUtzRXFmbG11M2lqWDJNVjVKY2VkZE5EUjUyOGItbW5oSnFxNUx2d0V5NVVXZklId3Q5dm9rR1REa210TUZ5eVMyWnJnNDRTQQ?oc=5",
+    "kaynak": "Anadolu Ajansı",
+    "tarih": "Fri, 04 Dec 2026 16:36:25 GMT",
+    "ozet": "24. Ankara Kitap Fuarı kapılarını açtı Anadolu Ajansı"
+   },
+   {
+    "baslik": "NASA'nın Roman Uzay Teleskobu: İlk görüntüler evrenin enginliğini ortaya koydu - Euronews.com",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSm80UC1tdFBvRUgwUmpVMW9jdTRsX05nMVFpbldiTk94Z29iNmVkTVRQMFlfcFFyWGhBTHJyRDFpYURKOHZocUJfamNmSXNiMWJ6cFBnMXY2RldvY0xWQkF3Z2V2TDQ3M01aZ0N1M3B3ZjRYZER1M21nNlpwRmtIY25iMF81RkRiQUpwRFhZbXpfVXd6ZXpDTmQ4MFZBN2NiWmRZV3hKMFdvQ1hUVnIwWA?oc=5",
+    "kaynak": "Euronews.com",
+    "tarih": "Tue, 08 Dec 2026 05:02:19 GMT",
+    "ozet": "NASA'nın Roman Uzay Teleskobu: İlk görüntüler evrenin enginliğini ortaya koydu Euronews.com"
+   },
+   {
+    "baslik": "Nancy Grace Roman Uzay Teleskobu’nun İlk Görüntüleri Yayımlandı - TÜBİTAK Bilim Genç",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSnZFT2NaU0Y0WTlwWlBmQWoxTEFfUUpkZ3VJaFd2anhjRnExajMya19NR1g0RWQzTHpfR1FodWFEVTF3eWpMcVZ0Q1NxTWtDZG1XTHYwUmEtejVqalQ0cFd1dmhuRWJRYTRYYTU5WDh3cGpKNU82NS1NdlI1aVBjSE1KZ25nTFZlOU1STTBmcmtoMzJkV28tdzJGajRrb2VQZ2JZeA?oc=5",
+    "kaynak": "TÜBİTAK Bilim Genç",
+    "tarih": "Wed, 09 Dec 2026 16:45:10 GMT",
+    "ozet": "Nancy Grace Roman Uzay Teleskobu’nun İlk Görüntüleri Yayımlandı TÜBİTAK Bilim Genç"
+   },
+   {
+    "baslik": "NASA'nın Nancy Grace Roman teleskobundan uzayın ilk fotoğrafları - BBC",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE53NXlIQ0hhaFFYc3JWVTY3RzZUS201dWlQMWo3enBCQWcxMTk0OVFkQ1ZDeHBGbmJ4R0N6T2lOdGxoSWNzUXNfUl85bVBLcENfeDRTVU1Td0ZkUk8tMXfSAWNBVV95cUxPWEkwYXctbm1qaF9VUEVfZWdrM0JGQXRVOERyWmJxVUpnRkhRSFEtV0tiUVRhaVVadWhRYjc5MVZsMi11U2R2eVZaLWtLRkdKc2Jsc2ZlZnBqakJMbVd3VW10MUU?oc=5",
+    "kaynak": "BBC",
+    "tarih": "Mon, 07 Dec 2026 23:06:15 GMT",
+    "ozet": "NASA'nın Nancy Grace Roman teleskobundan uzayın ilk fotoğrafları BBC"
+   },
+   {
+    "baslik": "Çizgi roman efsanesi Frank Miller, hayatını kaybetti - Gazete Oksijen",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYUc0TDNLYjl2N251YnVMdzdmeEI2UkthZDAxLWliY3h1bnA5QmtCSk1KYzJCblkwT1V5UUo0VFlvUEs2aVRYWnVWMmxoSzFvRDR5WjZhTGdWVy12UWdWeldvbll6bFBnekJKR0w2UHdZSWU3R3A0ODd5QXdIN0lUU0VRUzRzVF9mQTRWSkxMdlo?oc=5",
+    "kaynak": "Gazete Oksijen",
+    "tarih": "Tue, 08 Dec 2026 18:10:00 GMT",
+    "ozet": "Çizgi roman efsanesi Frank Miller, hayatını kaybetti Gazete Oksijen"
+   },
+   {
+    "baslik": "52 sayfalık Cumhuriyet Kitap Dergi 43. Uluslararası İstanbul Kitap Fuarı Özel Sayısı BUGÜN gazeteniz Cumhuriyet’le birlikte... - Cumhuriyet",
+    "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPYzdzNUsxSkpxR0NYbHpRUko2d3VSZV9mbEc3OExlaUhhYllLSGlZeHctWVV2aUhhaEhES1hEOHdYbnlqMjZoUDItZFBCdlZEcmlmRC1xZlEwemFCdTZBNFRrekJWWnplREVfdFdsOUhVc0NtZ1RQTnZ5TkJOaC1YRFlUNHRyMjNlUGZsWFM1NzVTa1BKendYcEpDNUJuMVR0SGViTHhhSDY4U0d1T2hnaXZvUjN0RTV5OW5sN1NCSUNUcDJqMGVFV3ViMTg4b3BFOEM0d2hMX2d1aXVzN3NBajJUWVJNTnhqalJfVGhRYkFwS2hWUVhWWmNn?oc=5",
+    "kaynak": "Cumhuriyet",
+    "tarih": "Wed, 09 Dec 2026 20:54:28 GMT",
+    "ozet": "52 sayfalık Cumhuriyet Kitap Dergi 43. Uluslararası İstanbul Kitap Fuarı Özel Sayısı BUGÜN gazeteniz Cumhuriyet’le birlikte... Cumhuriyet"
+   },
+   {
+    "baslik": "2026 Everest İlk Roman Ödülü jüri kararı belli oldu - Edebiyat Haber",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcjF1WlFVWDM3dzdNSHZMMkFvVzJ4NjB1b0h3aWpzTC1pUF9YVVhBRlYxQXZtSlhaUXlwMzBLb0VfcWRBOUttWm5LcjlvVzVaNk1ycUZHckZscWhQUEZLVElBdjJCakJMaDloSmpwNkxncmwxbGp6ek9tc0hTMVEyZ0d2TmZSR3h5RHJFdnRBc1NaZ3VPLUZiWjJNOEJERXBTYXc?oc=5",
+    "kaynak": "Edebiyat Haber",
+    "tarih": "Mon, 07 Dec 2026 12:45:31 GMT",
+    "ozet": "2026 Everest İlk Roman Ödülü jüri kararı belli oldu Edebiyat Haber"
+   },
+   {
+    "baslik": "Batman hikâyelerine imza attı: Çizgi roman dünyasının usta ismi Frank Miller hayatını kaybetti - BirGün Gazetesi",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQM3FkNm5oeXBwMlVEQXFETmtwMUFwZXZNTm1rWHhXMTdMZGdtOHBDX04tMHRXNWMyX2NyZDVta3FhellmbjhOU2JUVHRrNmhyWmY3eE1oYVluZnU5NElTMm9BUzFaRm5MOWR6d1MxcEpNbVRiVEptR2xuNlBxZUpCUFlUYktXTXg3ZzI0M3Q5QUR3T21LV3pPZENMOExmclpVNHdRS2tPdjhLd3oxMlRsOU95R1dRdWh1a2VOM3BlckJfZE00TDJyTQ?oc=5",
+    "kaynak": "BirGün Gazetesi",
+    "tarih": "Wed, 09 Dec 2026 05:56:00 GMT",
+    "ozet": "Batman hikâyelerine imza attı: Çizgi roman dünyasının usta ismi Frank Miller hayatını kaybetti BirGün Gazetesi"
+   },
+   {
+    "baslik": "NASA, Nancy Grace Roman Uzay Teleskobu'nun elde ettiği ilk görüntüleri yayınladı - Anadolu Ajansı",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOb0twcWpDQ3V3UEhDMHJOaWxGZDRKQmJYV3FCa3VyangyZHJqYUxpSHBDc2diOXFHTkplWVlPdDJoTGJUNWtMQ0dSWVR2X0dGNUQ2SkNVZTFTcHdpRGxCeldXbHVUZGt5NHVyRzZ6V2N5a3dBcGtkMURkLVlEOXF4bXJ6X2ZORFBka1ZWNkcwQ3l4SHp6VnF4dnZ4Ym5CTUxHM3I4YldDb0pTSGViUG13X2o2TzZhRHlfbFE?oc=5",
+    "kaynak": "Anadolu Ajansı",
+    "tarih": "Tue, 08 Dec 2026 01:07:48 GMT",
+    "ozet": "NASA, Nancy Grace Roman Uzay Teleskobu'nun elde ettiği ilk görüntüleri yayınladı Anadolu Ajansı"
+   }
+  ],
+  "haber": [
+   {
+    "baslik": "10 Aralık 2026 Perşembe gününün son dakika önemli gelişmeleri! (CNN TÜRK 11.30 bülteni) - CNN Türk",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOFlIN1IyYzRBNkY0SEprNDh2UzhRbFAwUERKdHhhSVF5N2xEY2VfVXZ2MzZMUjBVckRVM1NibEplbWpQbXpnYW5NU0RyZklpalpqOWlBRklIc0RVeFBURkktTHR5YU1Zd3B6bVZQY1cwLUEyQnoxbHgwbnlPUW9vcmRBeExJU1ZyRk1RM3JpMHBzTFBkQmdBVEFWYzlFdDJrRHJleXNSQ2NsMFZsVHFHeF9YWkpPV24xdVJ4c0EtdThyQQ?oc=5",
+    "kaynak": "CNN Türk",
+    "tarih": "Thu, 10 Dec 2026 08:26:14 GMT",
+    "ozet": "10 Aralık 2026 Perşembe gününün son dakika önemli gelişmeleri! (CNN TÜRK 11.30 bülteni) CNN Türk"
+   },
+   {
+    "baslik": "Türkiye’den Suriye’ye en üst düzeyde ziyaret - TRT Haber",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZWpDTGs0TFRta2g5dzN6eUh4VTZkWW9kem95S25iUVFPRk1zN0liSGZhWF95OGJ3aGZZeXdybE5XUm1qc0o4NkhwalBpRGlLLVBXeUtHNnZHdmpkeXpnTjd3Qy15OWpqd2JyWkdTSkNOaHE0Z1BmTzlFQVRaUmJaTTBzOTJvdzQwLU45Qm1MRlVobG5oZ1E0?oc=5",
+    "kaynak": "TRT Haber",
+    "tarih": "Thu, 10 Dec 2026 08:57:00 GMT",
+    "ozet": "Türkiye’den Suriye’ye en üst düzeyde ziyaret TRT Haber"
+   },
+   {
+    "baslik": "Türkiye hızla güçleniyor - Sabah",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1OZ3NCNEdOZWdmVnNSLTcybTJtb3hWZUV2M3RfcThtNjdHS1dBNEVYQW52S1hmbm1PSGc4Ty13a0t3R0JrU1h1SXlBOEVDU01FbHhlUFNXZUtscWVsbWcwWEJMeVZQbm1KMUgyaHU1NjHSAXNBVV95cUxPUWN1WGZ1ZkFZTzI4U214UkgteG9vQV9rRlQxRTcyMk5xRk1mZ0JaY3JwQXRRR05JRDJYaGxPU3ZsSmZXTDlqQUVRQUJBREltU0F0TkM2V1FxTEVGTnNnMnd1THQyZEJlVWVXVVM5WGRrMEpn?oc=5",
+    "kaynak": "Sabah",
+    "tarih": "Thu, 10 Dec 2026 03:58:51 GMT",
+    "ozet": "Türkiye hızla güçleniyor Sabah"
+   },
+   {
+    "baslik": "Son dakika depremler! Deprem mi oldu? 10 Aralık 2026 nerede, ne zaman deprem oldu? - Cumhuriyet",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNkxtV3ZJc0lJS01mLTlfejNIaUFCLVFlNWx4THhrbFhfQnF6VXRtY3FuUEhkeDVzeVFSRV9QUXNPWnJ0c0FUbF9OeHpRRkdYTzhETm9rUkZRVXNYN2VpeDdPRG1xeXFvbkpKcHo1SUpwdC13NE9uZVRZdVFCR010QURTaHNyQXV1bk1MUXVkX1dubjY1NG42QVQ2R3pIdW9CSW9WaDF1U0xjaFhNRy1sQ0h2SklZUnRDaC1wMnNIZnJmUQ?oc=5",
+    "kaynak": "Cumhuriyet",
+    "tarih": "Thu, 10 Dec 2026 06:08:00 GMT",
+    "ozet": "Son dakika depremler! Deprem mi oldu? 10 Aralık 2026 nerede, ne zaman deprem oldu? Cumhuriyet"
+   },
+   {
+    "baslik": "\"Türkiye ve AB birbirinin rakibi değil\" - Habertürk",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMHp4MFpOYjF2bnQwYlQzMWZaMUVXekh4Tk84SmlYSmtjVng2X1puanZtSVBfYjFGOXliVm9NbkY2ODVZNl9JaDlpc0FxdVdNeWJJcDg3QUhXUEVncjU0dDNUVmItTVRnaEp6ZlcycnpBUXgxbV94LWppQ2pYTE1VZm80dVZTQQ?oc=5",
+    "kaynak": "Habertürk",
+    "tarih": "Thu, 10 Dec 2026 07:50:11 GMT",
+    "ozet": "\"Türkiye ve AB birbirinin rakibi değil\" Habertürk"
+   },
+   {
+    "baslik": "Erdoğan: Türkiye olarak adaletsizliğe ve hukuksuzluğa karşı durmaya devam edeceğiz - Afyon Star Haber",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPekpRYUhFeUhPWnEwUUM4V2hDRXZtTVc0dnViWHZXWUZoYlpXVi1vZ1kxTHhpaTJqTmF6Q0syaUNyQlB0NnQwS2QzeE9Na1ZsMndXUllFYXVyajJpY1phdGstNjRWaThFRVVkRGQ1Z1JMR2lpbnN1ZWJVajlnUnlVQjAwMjNsSWxzM0laeWpEbE5wdW11bHlVa1lUOURTeUdfRThEcHRHX0NDV3I4WG9tUGd4U01NdHdhVkRtYg?oc=5",
+    "kaynak": "Afyon Star Haber",
+    "tarih": "Thu, 10 Dec 2026 08:35:04 GMT",
+    "ozet": "Erdoğan: Türkiye olarak adaletsizliğe ve hukuksuzluğa karşı durmaya devam edeceğiz Afyon Star Haber"
+   },
+   {
+    "baslik": "EDİRNE HEKİM SAYISINDA TÜRKİYE İKİNCİSİ - Edirne Gazetesi",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTEkwa2lTd2RWSEhkaVlXM200Snp4QjBqbVZ2VDY2WjZWUDdqY2xFOXhDLWhSOXlkVXVDblhTd0ZEVno3YndlekpJSmotSkVSUVAzN2FiV2ctSVNzN3pMZE1XR2FJZ0d0WlVjdGY0RVBJWnRxTlNUR041LUFTRGpoME4wVF8yMFU?oc=5",
+    "kaynak": "Edirne Gazetesi",
+    "tarih": "Thu, 10 Dec 2026 06:18:58 GMT",
+    "ozet": "EDİRNE HEKİM SAYISINDA TÜRKİYE İKİNCİSİ Edirne Gazetesi"
+   },
+   {
+    "baslik": "SON DAKİKA... İBB davasında kırmızı bülten talebi! Türkiye'ye iadesi istendi - Son Dakika Flaş Haberler | Video - CNN Türk",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUWwxMjJNUDRLZ0pQV2l3elI2RUJSeFI1T0h0eDNKbUFQLXhxNFF5cWJsbXAtVGZVT0YwaFV6dkdPN3Q0UGhvVmFaWDZEZEVkcktRS0dsNnhVcjBMbWtuVmx6UVZYVW9GR2trM3hqNi1nU2RNb2Etd3lIb1huODZLM3pLdlVjZEJnaTN1UHJ5LUNoRUlCUjNMWEl2OWFRRExMLVJQLTBkUmRjaUtDRnlHQg?oc=5",
+    "kaynak": "CNN Türk",
+    "tarih": "Thu, 10 Dec 2026 09:23:00 GMT",
+    "ozet": "SON DAKİKA... İBB davasında kırmızı bülten talebi! Türkiye'ye iadesi istendi - Son Dakika Flaş Haberler | Video CNN Türk"
+   },
+   {
+    "baslik": "Türkiye buz kesti: 81 ilde sıcaklıklar sıfırın altını gördü - TRT Haber",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTlhhQ1d4MW9qbElJdVhwTEtQcWpuX3hYYUtscUVIem13S2FzbjBVX0pvYUxTbmZsN29HVnhYS1dSak9OVHNZVW50U3loZ2k2UmVpd0lCZzhWV3dJRmo1UnpzWFVLOVh2TkN6QndhQ29zNFZEc2NjQTUyY3JFT2ZVUTBoVV9qX0ltc3A5dEd5aTNPM0VETnpDMExlUVZWV1J4cWdOQms0RDFiMEUyaWc?oc=5",
+    "kaynak": "TRT Haber",
+    "tarih": "Thu, 10 Dec 2026 08:43:00 GMT",
+    "ozet": "Türkiye buz kesti: 81 ilde sıcaklıklar sıfırın altını gördü TRT Haber"
+   },
+   {
+    "baslik": "Son dakika haberi... İBB soruşturmasında Murat Gülibrahimoğlu için kırmızı bülten talebi - Cumhuriyet",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORExjdEtOSlRvOEVJN2I3aEExZDQ3cnB1cEExX014XzAyWkNWTVV1ZWkxU0wzNjBkcVNpNUVSb3d3c0Y4b2pEdmlnSjdfenJ3VHpPRzEySGhiLWIzN0VRaUVyYlpoam1yU0VRcGxPcU4xcVVBLXlXS3VDdFowTVhfQlNYTTZKV2cxaHRBek8ySGItLWlXTC1ndzJQSTFpUENFbFAtVXBzV3pBeVNIRWhKcElRNXA0d1ZDMU1SbUhJMnctXzFvdUZVbWlhcw?oc=5",
+    "kaynak": "Cumhuriyet",
+    "tarih": "Thu, 10 Dec 2026 09:29:00 GMT",
+    "ozet": "Son dakika haberi... İBB soruşturmasında Murat Gülibrahimoğlu için kırmızı bülten talebi Cumhuriyet"
+   }
+  ]
+ }
+}
