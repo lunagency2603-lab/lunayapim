@@ -669,6 +669,73 @@ def nav_trend_cikar(s, p):
     return s
 
 
+
+# ------------------------------------------------------------------ 14.12.2026
+# Telefon araması almak için mobilde sabit "Hemen ara / WhatsApp" çubuğu ve
+# yılbaşı kampanya bandı. İkisi de işaretli bloklar: tekrar çalışınca çoğalmaz,
+# kaldırılınca temizce silinir. noindex sayfalara (trend/gündem/bülten) girmez.
+import datetime as _dt
+YB_SON = _dt.datetime(2027, 1, 1, 0, 0)          # TR saatiyle 31.12.2026 23:59 sonrası
+YB_SON_ISO = "2026-12-31T23:59:59+03:00"
+_ARA_BAS, _ARA_SON = "<!-- luna-ara -->", "<!-- /luna-ara -->"
+_YB_BAS, _YB_SON = "<!-- yb-bant -->", "<!-- /yb-bant -->"
+
+
+def _blok_sil(s, bas, son):
+    return re.sub(re.escape(bas) + r".*?" + re.escape(son) + r"\n?", "", s, flags=re.S)
+
+
+def _vitrin_disi(s, p):
+    p = (p or "").replace(os.sep, "/")
+    if p.startswith(ODAK_NOINDEX) or p in ("404.html", "admin.html", "matrix.html"):
+        return True
+    return bool(re.search(r'<meta[^>]+name="robots"[^>]+noindex', s, re.I))
+
+
+ARA_CUBUGU = "\n".join([
+    _ARA_BAS,
+    '<style>.luna-ara{display:none}',
+    '@media(max-width:760px){.luna-ara{position:fixed;left:0;right:0;bottom:0;z-index:98;display:grid;grid-template-columns:1fr 1fr;gap:8px;'
+    'padding:8px max(12px,env(safe-area-inset-right,0px)) calc(8px + env(safe-area-inset-bottom,0px)) max(12px,env(safe-area-inset-left,0px));'
+    'background:rgba(10,10,12,.96);border-top:1px solid rgba(239,237,232,.12)}',
+    '.luna-ara a{opacity:1;filter:none;letter-spacing:0;text-transform:none;display:flex;align-items:center;justify-content:center;gap:8px;min-height:48px;border-radius:10px;'
+    'font:600 16px/1 "Manrope",system-ui,sans-serif;text-decoration:none}',
+    '.luna-ara .ara{background:#E8452C;color:#fff}.luna-ara .wa{background:#1b1b20;color:#EFEDE8;border:1px solid rgba(239,237,232,.18)}',
+    '.luna-ara svg{width:18px;height:18px;flex:none}',
+    'body{padding-bottom:calc(72px + env(safe-area-inset-bottom,0px))}#luna-as{bottom:calc(84px + env(safe-area-inset-bottom,0px))!important}}</style>',
+    '<div class="luna-ara" role="navigation" aria-label="Hızlı iletişim"><a class="ara" href="tel:+905542182603">'
+    '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 '
+    '11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.6a1 1 0 0 1-.25 1z"/></svg>'
+    'Hemen ara</a><a class="wa" href="https://wa.me/905542182603">WhatsApp\'tan yaz</a></div>',
+    _ARA_SON, ""])
+
+
+def ara_cubugu(s, p):
+    s = _blok_sil(s, _ARA_BAS, _ARA_SON)
+    if _vitrin_disi(s, p) or "</body>" not in s:
+        return s
+    return s.replace("</body>", ARA_CUBUGU + "</body>", 1)
+
+
+YB_BANT = "\n".join([
+    _YB_BAS,
+    '<div class="yb-bant" id="yb-bant" style="position:relative;z-index:61;background:#E8452C;color:#fff;text-align:center;'
+    'font:600 14px/1.35 Manrope,system-ui,sans-serif;padding:9px 16px"><a href="/yilbasi" style="color:#fff;text-decoration:none">'
+    'Yılbaşı erken takvim: tanıtım filmi, drone ve klipte <b>%15</b> · 31 Aralık\'a kadar →</a></div>',
+    '<script>(function(){if(Date.now()>new Date("' + YB_SON_ISO + '").getTime()){var b=document.getElementById("yb-bant");if(b)b.remove();}})();</script>',
+    _YB_SON, ""])
+
+
+def yilbasi_bant(s, p, simdi=None):
+    s = _blok_sil(s, _YB_BAS, _YB_SON)
+    simdi = simdi or (_dt.datetime.utcnow() + _dt.timedelta(hours=3))
+    if simdi >= YB_SON or _vitrin_disi(s, p) or 'id="yb-bant"' in s:
+        return s
+    m = re.search(r"<body[^>]*>\n?", s)
+    if not m:
+        return s
+    return s[:m.end()] + YB_BANT + s[m.end():]
+
 def noindex_liste_uygula(s, p):
     """noindex_liste.txt'deki sayfalara <meta name="robots" content="noindex,follow"> koyar.
 
@@ -728,6 +795,8 @@ def calistir(kok, desen="**/*.html"):
         s = hakkimizda_bagla(s, on, p)
         s = noindex_liste_uygula(s, p)
         s = odak_noindex(s, p)
+        s = ara_cubugu(s, p)
+        s = yilbasi_bant(s, p)
         s = gizlilik_ekle(s, on)
         s = surumle(s)
         s = varlik_surumu(s, kok)
