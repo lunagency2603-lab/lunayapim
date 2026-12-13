@@ -1,46 +1,5 @@
 [
  {
-  "olay": "tur",
-  "tur": "konu",
-  "aday": 21,
-  "anahtar": {
-   "var": true,
-   "uzunluk": 108,
-   "bicim": true,
-   "kaynak": "ortam"
-  },
-  "model": "claude-sonnet-4-5",
-  "zaman": "2026-11-20 05:21"
- },
- {
-  "olay": "atlandi",
-  "tur": "konu",
-  "baslik": "tunç soyer tahliye",
-  "ayrinti": "bağımsız kaynak 0 (<2)",
-  "zaman": "2026-11-20 05:21"
- },
- {
-  "olay": "atlandi",
-  "tur": "konu",
-  "baslik": "gümüş",
-  "ayrinti": "bağımsız kaynak 0 (<2)",
-  "zaman": "2026-11-20 05:21"
- },
- {
-  "olay": "atlandi",
-  "tur": "konu",
-  "baslik": "muhtemel aşk fragman",
-  "ayrinti": "bağımsız kaynak 0 (<2)",
-  "zaman": "2026-11-20 05:21"
- },
- {
-  "olay": "atlandi",
-  "tur": "konu",
-  "baslik": "israil",
-  "ayrinti": "bağımsız kaynak 0 (<2)",
-  "zaman": "2026-11-20 05:21"
- },
- {
   "olay": "atlandi",
   "tur": "konu",
   "baslik": "adli tıp kurumu personel alımı",
@@ -2892,5 +2851,54 @@
   "kod": 400,
   "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChyDFmDNF8ACPKq7f7zGf\"}",
   "zaman": "2026-12-13 08:58"
+ },
+ {
+  "olay": "tur",
+  "tur": "gundem",
+  "madde": 5,
+  "anahtar": {
+   "var": true,
+   "uzunluk": 108,
+   "bicim": true,
+   "kaynak": "ortam"
+  },
+  "model": "claude-sonnet-4-5",
+  "zaman": "2026-12-13 23:11"
+ },
+ {
+  "olay": "api_hatasi",
+  "tur": "gundem",
+  "baslik": "Kocaeli’de konut projesinde 5 dairenin 10 kişiye satıldığı iddiası! Mü",
+  "kod": 400,
+  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChzLHRgFTJ792iT9Y3rLV\"}",
+  "zaman": "2026-12-13 23:11"
+ },
+ {
+  "olay": "tur",
+  "tur": "konu",
+  "aday": 18,
+  "anahtar": {
+   "var": true,
+   "uzunluk": 108,
+   "bicim": true,
+   "kaynak": "ortam"
+  },
+  "model": "claude-sonnet-4-5",
+  "zaman": "2026-12-13 23:11"
+ },
+ {
+  "olay": "atlandi",
+  "tur": "konu",
+  "baslik": "الريال ضد أوساسونا",
+  "ayrinti": "bağımsız kaynak 1 (<2)",
+  "zaman": "2026-12-13 23:11"
+ },
+ {
+  "olay": "api_hatasi",
+  "tur": "konu",
+  "baslik": "real madrid vs osasuna",
+  "kod": 400,
+  "ayrinti": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011ChzLKQ3psTG7spNwoKygL\"}",
+  "zaman": "2026-12-13 23:11"
  }
 ]
