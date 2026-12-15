@@ -1,8 +1,8 @@
 {
- "tarih": "2026-12-07T21:28:04",
+ "tarih": "2026-12-15T03:33:03",
  "site": "https://trendsaphiens.com",
  "canli": {
-  "tarih": "2026-12-07T21:28:04",
+  "tarih": "2026-12-15T03:33:03",
   "adres": 0,
   "iyi": 0,
   "sorun": [
@@ -75,7 +75,7 @@
   "w3c": [
    {
     "yol": "/",
-    "hata": 21,
+    "hata": 30,
     "uyari": 0,
     "ornek": [
      "Element “img” is missing one or more of the following attributes: “src”, “srcset”.",
@@ -87,18 +87,26 @@
    },
    {
     "yol": "/hizmetler/",
-    "hata": 1,
+    "hata": 10,
     "uyari": 0,
     "ornek": [
-     "The heading “h3” (with computed level 3) follows the heading “h1” (with computed level 1), skipping 1 heading level."
+     "A “style” element in “body” must be the first child of its parent.",
+     "Style rule “.luna-ara” not allowed outside an “@scope” rule in a “style” element in “body”.",
+     "Style rule “.luna-ara” not allowed outside an “@scope” rule in a “style” element in “body”.",
+     "Style rule “.luna-ara a” not allowed outside an “@scope” rule in a “style” element in “body”.",
+     "Style rule “.luna-ara .ara” not allowed outside an “@scope” rule in a “style” element in “body”."
     ]
    },
    {
     "yol": "/yazilim",
-    "hata": 1,
+    "hata": 10,
     "uyari": 0,
     "ornek": [
-     "The heading “h4” (with computed level 4) follows the heading “h2” (with computed level 2), skipping 1 heading level."
+     "A “style” element in “body” must be the first child of its parent.",
+     "Style rule “.luna-ara” not allowed outside an “@scope” rule in a “style” element in “body”.",
+     "Style rule “.luna-ara” not allowed outside an “@scope” rule in a “style” element in “body”.",
+     "Style rule “.luna-ara a” not allowed outside an “@scope” rule in a “style” element in “body”.",
+     "Style rule “.luna-ara .ara” not allowed outside an “@scope” rule in a “style” element in “body”."
     ]
    }
   ]
